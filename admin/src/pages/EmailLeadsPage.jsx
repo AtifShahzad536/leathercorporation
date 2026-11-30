@@ -35,6 +35,14 @@ export default function EmailLeadsPage() {
   const [showOauthSetup, setShowOauthSetup] = useState(false);
   const [previewModalTemplate, setPreviewModalTemplate] = useState(null);
 
+  // Throttled 1-minute delay dispatch runner state
+  const [throttledActive, setThrottledActive] = useState(false);
+  const [throttledPaused, setThrottledPaused] = useState(false);
+  const [throttledProgress, setThrottledProgress] = useState({ current: 0, total: 24, secondsLeft: 0, statusText: '' });
+  const [sendDelaySec, setSendDelaySec] = useState(60); // Default: 60s (1 minute) as requested by user
+  const throttledAbortRef = useRef(false);
+  const throttledPauseRef = useRef(false);
+
   // Live Dual Engine Runtime Console State
   const [liveEngineState, setLiveEngineState] = useState({
     isRunning: false,
@@ -182,10 +190,10 @@ export default function EmailLeadsPage() {
   // Poll live engine logs
   useEffect(() => {
     fetchLiveLogs();
-    const intervalTime = (sendingBatch || liveEngineState.isRunning) ? 1000 : 3500;
+    const intervalTime = (sendingBatch || throttledActive || liveEngineState.isRunning) ? 1000 : 3500;
     const interval = setInterval(fetchLiveLogs, intervalTime);
     return () => clearInterval(interval);
-  }, [sendingBatch, liveEngineState.isRunning]);
+  }, [sendingBatch, throttledActive, liveEngineState.isRunning]);
 
   // Auto-scroll terminal logs
   useEffect(() => {
@@ -237,6 +245,10 @@ export default function EmailLeadsPage() {
   }, [autoRunEnabled]);
 
   const handleSendBatchNow = async () => {
+    if (sendDelaySec > 0) {
+      startThrottledDispatch(24);
+      return;
+    }
     setSendingBatch(true);
     setBatchResult(null);
     setConsoleExpanded(true);
@@ -255,6 +267,149 @@ export default function EmailLeadsPage() {
       setSendingBatch(false);
       fetchLiveLogs();
     }
+  };
+
+  const startThrottledDispatch = async (targetTotal = 24) => {
+    if (throttledActive && !throttledPaused) return;
+
+    if (throttledPaused) {
+      throttledPauseRef.current = false;
+      setThrottledPaused(false);
+      try {
+        await api.post('/email/log', {
+          message: `▶️ Resumed throttled dispatch queue from lead ${throttledProgress.current + 1}/${targetTotal}`,
+          level: 'info'
+        });
+      } catch (e) {}
+      fetchLiveLogs();
+      return;
+    }
+
+    throttledAbortRef.current = false;
+    throttledPauseRef.current = false;
+    setThrottledActive(true);
+    setThrottledPaused(false);
+    setConsoleExpanded(true);
+    fetchLiveLogs();
+
+    try {
+      await api.post('/email/log', {
+        message: `🛡️ [THROTTLED DISPATCH INITIATED] Target: ${targetTotal} leads • Delay: ${sendDelaySec}s (1 minute) per lead • Anti-Spam Rate Limit Active`,
+        level: 'info'
+      });
+    } catch (e) {}
+
+    let current = 0;
+
+    for (let step = 1; step <= targetTotal; step++) {
+      if (throttledAbortRef.current) break;
+
+      setThrottledProgress({
+        current: step - 1,
+        total: targetTotal,
+        secondsLeft: 0,
+        statusText: `Dispatching Lead ${step} of ${targetTotal}...`
+      });
+
+      try {
+        const res = await api.post('/email/send-single');
+        fetchLiveLogs();
+        fetchData();
+
+        if (!res.data.success || !res.data.data?.success) {
+          await api.post('/email/log', {
+            message: `⚠️ Dispatch stopped: ${res.data.message || 'No pending leads remaining in queue.'}`,
+            level: 'warn'
+          });
+          break;
+        }
+
+        current = step;
+        setThrottledProgress({
+          current,
+          total: targetTotal,
+          secondsLeft: (step < targetTotal && sendDelaySec > 0) ? sendDelaySec : 0,
+          statusText: `Lead ${step} sent successfully! Waiting ${sendDelaySec}s before next email...`
+        });
+
+      } catch (err) {
+        await api.post('/email/log', {
+          message: `❌ Failed to send lead ${step}: ${err.response?.data?.message || err.message}`,
+          level: 'error'
+        });
+      }
+
+      if (step < targetTotal && !throttledAbortRef.current && sendDelaySec > 0) {
+        for (let s = sendDelaySec; s > 0; s--) {
+          if (throttledAbortRef.current) break;
+
+          while (throttledPauseRef.current) {
+            if (throttledAbortRef.current) break;
+            await new Promise(r => setTimeout(r, 500));
+          }
+
+          setThrottledProgress(prev => ({
+            ...prev,
+            secondsLeft: s,
+            statusText: `Waiting ${s}s before next email (Spam Filter Safe Rate Limit)...`
+          }));
+
+          if (s === sendDelaySec || s === 30 || s === 10) {
+            try {
+              await api.post('/email/log', {
+                message: `⏳ [RATE LIMIT DELAY] Waiting ${s}s before dispatching Lead ${step + 1}/${targetTotal} to prevent spam detection...`,
+                level: 'warn'
+              });
+            } catch (e) {}
+            fetchLiveLogs();
+          }
+
+          await new Promise(r => setTimeout(r, 1000));
+        }
+      }
+    }
+
+    try {
+      if (throttledAbortRef.current) {
+        await api.post('/email/log', {
+          message: `⏹️ Dispatch stopped by user. Total sent: ${current}/${targetTotal} leads.`,
+          level: 'warn'
+        });
+      } else {
+        await api.post('/email/log', {
+          message: `🎉 [SESSION COMPLETE] Successfully dispatched ${current} leads with ${sendDelaySec}s delay!`,
+          level: 'success'
+        });
+      }
+    } catch (e) {}
+
+    setThrottledActive(false);
+    setThrottledPaused(false);
+    setThrottledProgress({ current: 0, total: targetTotal, secondsLeft: 0, statusText: '' });
+    fetchData();
+    fetchLiveLogs();
+  };
+
+  const handlePauseThrottled = () => {
+    throttledPauseRef.current = true;
+    setThrottledPaused(true);
+    api.post('/email/log', {
+      message: '⏸️ Dispatch paused by user. Click Resume to continue.',
+      level: 'warn'
+    }).catch(() => {});
+    fetchLiveLogs();
+  };
+
+  const handleStopThrottled = () => {
+    throttledAbortRef.current = true;
+    throttledPauseRef.current = false;
+    setThrottledPaused(false);
+    setThrottledActive(false);
+    api.post('/email/log', {
+      message: '⏹️ Stopping dispatch runner...',
+      level: 'warn'
+    }).catch(() => {});
+    fetchLiveLogs();
   };
 
   const handleSeedDefaultTemplates = async () => {
@@ -673,27 +828,97 @@ export default function EmailLeadsPage() {
 
             {/* Right Column: Unified Primary Dispatch Action Button (lg:col-span-3) */}
             <div className="lg:col-span-3 flex flex-col items-stretch justify-center gap-2">
-              <button
-                onClick={handleSendBatchNow}
-                disabled={sendingBatch}
-                className="w-full py-3.5 px-5 bg-gradient-to-r from-[#F26522] to-orange-600 hover:from-[#d95316] hover:to-orange-700 text-white rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-md hover:shadow-lg transition cursor-pointer disabled:opacity-50"
-              >
-                {sendingBatch ? (
-                  <>
-                    <Loader2 size={18} className="animate-spin" />
-                    <span>Dispatching 24 Leads...</span>
-                  </>
-                ) : (
-                  <>
-                    <Zap size={18} className="fill-white" />
-                    <span>Dispatch 24 Leads Now</span>
-                  </>
-                )}
-              </button>
-              <div className="flex items-center justify-center gap-2 text-[10px] text-slate-500 font-medium">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-                <span>Dual Engine: 12 Hostinger + 12 Gmail • Fast Parallel</span>
-              </div>
+              {throttledActive ? (
+                <div className="flex flex-col gap-2 p-3 bg-slate-900 border border-slate-800 rounded-xl shadow-md">
+                  <div className="flex items-center justify-between text-xs font-bold">
+                    <span className="flex items-center gap-1.5 text-amber-400">
+                      <Loader2 size={13} className="animate-spin text-amber-400" />
+                      {throttledPaused ? 'PAUSED' : (throttledProgress.secondsLeft > 0 ? `Next Email: ${throttledProgress.secondsLeft}s` : 'Sending Lead...')}
+                    </span>
+                    <span className="font-mono text-slate-300">{throttledProgress.current} / {throttledProgress.total}</span>
+                  </div>
+
+                  <div className="w-full bg-slate-800 rounded-full h-2 overflow-hidden border border-slate-700/60">
+                    <div 
+                      className="bg-gradient-to-r from-[#F26522] to-amber-400 h-full transition-all duration-300 rounded-full" 
+                      style={{ width: `${Math.round((throttledProgress.current / throttledProgress.total) * 100)}%` }} 
+                    />
+                  </div>
+
+                  <div className="text-[10px] text-slate-400 font-medium truncate">
+                    {throttledProgress.statusText}
+                  </div>
+
+                  <div className="flex items-center gap-2 mt-1">
+                    {throttledPaused ? (
+                      <button
+                        onClick={() => startThrottledDispatch(24)}
+                        className="flex-1 py-1.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-[11px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition cursor-pointer shadow-xs"
+                      >
+                        <Play size={12} />
+                        <span>Resume</span>
+                      </button>
+                    ) : (
+                      <button
+                        onClick={handlePauseThrottled}
+                        className="flex-1 py-1.5 px-3 bg-amber-600 hover:bg-amber-700 text-white rounded-lg text-[11px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition cursor-pointer shadow-xs"
+                      >
+                        <Pause size={12} />
+                        <span>Pause</span>
+                      </button>
+                    )}
+                    <button
+                      onClick={handleStopThrottled}
+                      className="py-1.5 px-3 bg-rose-600 hover:bg-rose-700 text-white rounded-lg text-[11px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition cursor-pointer shadow-xs"
+                    >
+                      <X size={12} />
+                      <span>Stop</span>
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <>
+                  <button
+                    onClick={handleSendBatchNow}
+                    disabled={sendingBatch}
+                    className="w-full py-3.5 px-4 bg-gradient-to-r from-[#F26522] to-orange-600 hover:from-[#d95316] hover:to-orange-700 text-white rounded-xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition cursor-pointer disabled:opacity-50"
+                  >
+                    {sendingBatch ? (
+                      <>
+                        <Loader2 size={16} className="animate-spin" />
+                        <span>Dispatching...</span>
+                      </>
+                    ) : (
+                      <>
+                        <Zap size={16} className="fill-white" />
+                        <span>Start 24 Leads ({sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})</span>
+                      </>
+                    )}
+                  </button>
+
+                  <div className="flex items-center justify-between gap-1 text-[10px] text-slate-500 font-medium px-1">
+                    <div className="flex items-center gap-1">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
+                      <span>12 Hostinger + 12 Gmail</span>
+                    </div>
+
+                    <div className="flex items-center gap-1 text-slate-600 font-bold">
+                      <span>Delay:</span>
+                      <select 
+                        value={sendDelaySec} 
+                        onChange={(e) => setSendDelaySec(Number(e.target.value))}
+                        className="bg-white hover:bg-slate-50 border border-slate-300 rounded px-1.5 py-0.5 text-[10px] font-bold text-slate-700 cursor-pointer shadow-2xs"
+                      >
+                        <option value={60}>60s (1 min safe)</option>
+                        <option value={45}>45s</option>
+                        <option value={30}>30s</option>
+                        <option value={90}>90s</option>
+                        <option value={0}>0s (Instant)</option>
+                      </select>
+                    </div>
+                  </div>
+                </>
+              )}
             </div>
 
           </div>
@@ -1335,11 +1560,11 @@ export default function EmailLeadsPage() {
                   {pendingCount > 0 && (
                     <button
                       onClick={handleSendBatchNow}
-                      disabled={sendingBatch}
+                      disabled={sendingBatch || throttledActive}
                       className="px-3.5 py-1.5 bg-[#F26522] hover:bg-[#d95316] text-white rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 shadow cursor-pointer disabled:opacity-50"
                     >
-                      {sendingBatch ? <Loader2 size={13} className="animate-spin" /> : <Zap size={13} />}
-                      <span>Send 24 Leads Now</span>
+                      {sendingBatch || throttledActive ? <Loader2 size={13} className="animate-spin" /> : <Zap size={13} />}
+                      <span>{throttledActive ? 'Dispatching Queue...' : `Send 24 Leads (${sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})`}</span>
                     </button>
                   )}
                   <button

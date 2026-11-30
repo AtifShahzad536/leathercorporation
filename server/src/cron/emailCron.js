@@ -10,405 +10,336 @@ const GMAIL_QUOTA = parseInt(process.env.GMAIL_BATCH_SIZE || '12', 10);
 const TOTAL_DAILY_BATCH = HOSTINGER_QUOTA + GMAIL_QUOTA; // 24
 const BATCH_SIZE = TOTAL_DAILY_BATCH;
 
-// 10 Distinct, High-Converting Email Marketing Templates for Sports & Uniforms
+// 10 Clean, High-Deliverability, URL-Free Direct Manufacturer B2B Templates
 const DEFAULT_TEMPLATES = [
   {
-    name: 'Template 1: Free 3D Mockup & Factory Direct Pricing',
-    subject: 'Free 3D Mockup & Factory Direct Pricing for {{company}} — HAMLO SPORTS',
+    name: 'Template 1: Direct Custom Sportswear Manufacturer',
+    subject: 'Direct Custom Sportswear Manufacturer for {{company}} — Factory Direct',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #161250 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase;">HAMLO SPORTS</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Pro Performance Athletic Teamwear • Factory Direct</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Are you gearing up for your team's upcoming season at <strong>{{company}}</strong>? Cut out domestic broker markups and source <strong>100% dye-sublimated, pro-spec uniforms directly from our factory floor</strong>.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #F26522; padding: 16px 18px; margin: 22px 0; border-radius: 0 8px 8px 0;">
-      <h3 style="margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #1E1B6E; font-weight: 800;">
-        Why Athletic Programs Partner With Us:
-      </h3>
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li><strong>Low Minimum Order Quantity (MOQ: 12 Pieces)</strong> — flexible squad orders & full roster packages</li>
-        <li><strong>Free 12-Hour 3D Digital Mockup</strong> with your team colors, logos & fonts</li>
-        <li><strong>Factory Direct Turnaround</strong> — 2 to 3 weeks delivered to USA via DDP Air Cargo</li>
-        <li><strong>All-Inclusive Sublimation</strong> — unlimited colors, player names, numbers & sponsors included</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0 20px 0;">
-      <a href="https://www.hamlosportswear.site/?utm_source=email_leads&utm_medium=template_1" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
-        Explore Uniform Catalog & Products
-      </a>
-      <div style="margin-top: 10px;">
-        <a href="https://www.hamlosportswear.site/3d-builder/" style="display: inline-block; background-color: #1E1B6E; color: #ffffff; padding: 9px 20px; text-decoration: none; font-weight: 700; font-size: 12px; border-radius: 6px; text-transform: uppercase;">
-          Open 3D Uniform Studio
-        </a>
-      </div>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; line-height: 1.6; margin: 0;">
-      Best regards,<br>
-      <strong style="color: #1E1B6E;">HAMLO SPORTS Export Desk</strong><br>
-      Direct WhatsApp: +92 310 5464116 | sale@hamlosportswear.site<br>
-      Website: <a href="https://www.hamlosportswear.site" style="color: #F26522;">www.hamlosportswear.site</a>
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
+  <p>
+    I am reaching out directly from <strong>HAMLO SPORTS</strong>. We are a direct custom sportswear and team uniform manufacturer based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We manufacture pro-grade, 100% dye-sublimated jerseys, team uniforms, hoodies, and training gear directly for athletic programs like <strong>{{company}}</strong> — cutting out middleman and broker markups.
+  </p>
+  <p style="margin-bottom: 6px;"><strong>What we offer athletic programs:</strong></p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Direct factory wholesale pricing (cut out broker commissions)</li>
+    <li>Low Minimum Order Quantity (MOQ: 12 pieces per style)</li>
+    <li>Free 3D digital mockup with your team colors, logos, and roster</li>
+    <li>Guaranteed 2 to 3 weeks express delivery to your USA facility</li>
+  </ul>
+  <p>
+    Would you be open to reviewing a free 3D digital mockup and price list for {{company}}'s upcoming season? Simply reply to this email with your team details or uniform concept.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 2: Custom Baseball & Softball Uniforms',
-    subject: 'Pro-Grade Custom Baseball Uniforms for {{company}} — Factory Direct',
+    name: 'Template 2: Factory-Direct Custom Baseball Uniforms',
+    subject: 'Factory-Direct Custom Baseball Uniforms for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #0d0a3d 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO BASEBALL</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Custom Sublimated Baseball & Softball Gear</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Looking to upgrade your baseball uniforms for <strong>{{company}}</strong> this season? We manufacture pro-spec baseball jerseys, knicker pants, cage jackets, and dugouts that withstand intense sliding and dirt.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #1E1B6E; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <h3 style="margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; color: #1E1B6E; font-weight: 800;">
-        Baseball Collection Highlights:
-      </h3>
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>Full-Button & Two-Button Sublimated Baseball Jerseys</li>
-        <li>Reinforced Double-Knee Knicker & Open-Bottom Pants (14oz Warp Knit)</li>
-        <li>Wind Pullovers & Short-Sleeve Batting Cage Jackets</li>
-        <li>Sliding Compression Shorts with 4-Way Padded Zones</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/custom-baseball-uniforms/?utm_source=email_leads&utm_medium=baseball" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        View Custom Baseball Uniforms
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Baseball Teamwear • WhatsApp: +92 310 5464116 • <a href="https://www.hamlosportswear.site/custom-baseball-uniforms/" style="color: #F26522;">Explore Baseball</a>
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
+  <p>
+    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of custom sublimated baseball and softball team uniforms based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We manufacture pro-spec baseball jerseys (full-button and two-button), double-knee knicker pants, cage jackets, and dugouts directly in our factory for teams like <strong>{{company}}</strong>.
+  </p>
+  <p style="margin-bottom: 6px;"><strong>Why baseball programs work directly with our factory:</strong></p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Factory-direct pricing with zero middleman markups</li>
+    <li>Low 12-piece minimum order quantity (MOQ)</li>
+    <li>Pro-grade 14oz warp-knit & breathable moisture-wicking fabrics</li>
+    <li>Free digital 3D mockup created with your exact team colors and crest</li>
+  </ul>
+  <p>
+    If you have an upcoming season or tournament roster to outfit, reply to this email and I will prepare a free 3D mockup and factory direct price quote for {{company}}.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 3: Custom Basketball Kits & Shooting Shirts',
-    subject: 'Sublimated Basketball Uniforms & Reversible Kits — {{company}}',
+    name: 'Template 3: Custom Basketball Uniforms & Reversible Kits',
+    subject: 'Direct Manufacturer: Custom Basketball Uniforms for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #161250 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO BASKETBALL</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">High Breathability • Zero Weight Sublimation</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Give your roster at <strong>{{company}}</strong> an edge on the court with lightweight, moisture-wicking basketball uniforms engineered for rapid speed and airflow.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #F26522; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>160–180 GSM Micro-Mesh & Interlock Poly fabrics</li>
-        <li>Round-Neck & V-Neck pro cuts with ribbed armholes</li>
-        <li>1-Layer Reversible Sublimated Practice Pinnies & Shorts</li>
-        <li>Long-Sleeve & Short-Sleeve Pre-Game Shooting Shirts</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/custom-basketball-uniforms/?utm_source=email_leads&utm_medium=basketball" style="display: inline-block; background-color: #1E1B6E; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        Browse Basketball Uniforms
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS • Direct WhatsApp: +92 310 5464116 • <a href="https://www.hamlosportswear.site" style="color: #F26522;">www.hamlosportswear.site</a>
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
+  <p>
+    I am writing to you from <strong>HAMLO SPORTS</strong>. We are a direct athletic apparel manufacturer specializing in custom sublimated basketball uniforms, shooting shirts, and reversible practice kits.
+  </p>
+  <p>
+    Because you work directly with our manufacturing facility, <strong>{{company}}</strong> gets direct factory pricing with no distributor margins:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Lightweight, high-breathability micro-mesh & interlock poly fabrics</li>
+    <li>1-layer reversible sublimated practice pinnies & game shorts</li>
+    <li>Low minimum orders: only 12 pieces per style</li>
+    <li>2 to 3 weeks fast turnaround delivered directly to your USA facility</li>
+  </ul>
+  <p>
+    Would you like to see a free 3D design mockup with {{company}}'s logos and colors? Simply reply to this email and we will create one for you today.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 4: Custom Lacrosse Uniforms & Reversible Pinnies',
-    subject: 'High-Performance Custom Lacrosse Pinnies & Uniforms — {{company}}',
+    name: 'Template 4: Custom Soccer Kits & Training Tracksuits',
+    subject: 'Custom Soccer Team Kits & Training Wear for {{company}} — Factory Direct',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #0d0a3d 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO LACROSSE</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Heavy-Duty Tear-Resistant Lacrosse Gear</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Dear <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Lacrosse demand gear that can take brutal stick checks and physical contact without tearing or peeling. HAMLO SPORTS manufactures reinforced lacrosse game wear for <strong>{{company}}</strong>.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #1E1B6E; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>Heavyweight 220 GSM Tracing Mesh & Dazzle Poly</li>
-        <li>Reversible Game & Tournament Pinnies (Zero Bleed Through)</li>
-        <li>Deep-Pocket Lacrosse Shorts with Elastic Drawstrings</li>
-        <li>Team Travel Backpacks, Cinch Bags & Windbreaker Jackets</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/custom-lacrosse-uniforms/?utm_source=email_leads&utm_medium=lacrosse" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        Explore Lacrosse Collection
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Lacrosse Outfitters • WhatsApp: +92 310 5464116
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    I hope you are doing well. I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct sportswear manufacturer producing custom soccer match kits, goalkeeper sets, and poly-fleece training tracksuits.
+  </p>
+  <p>
+    We partner directly with clubs, academies, and schools to supply high-performance sublimated soccer gear:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Factory-direct wholesale pricing (no dealer markup)</li>
+    <li>Custom dye-sublimation with unlimited colors, player names, and numbers included</li>
+    <li>Low MOQ: starting from just 12 pieces per style</li>
+    <li>Fast 2 to 3 week turnaround delivered to the USA</li>
+  </ul>
+  <p>
+    Can I put together a free 3D design concept and factory price list for {{company}}? Just reply with your team colors or crest.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 5: Custom Wrestling Singlets & Compression Gear',
-    subject: 'Custom Sublimated Wrestling Singlets (4-Way Stretch) — {{company}}',
+    name: 'Template 5: Custom Lacrosse Uniforms & Reversible Pinnies',
+    subject: 'Factory Direct Custom Lacrosse Uniforms & Pinnies — {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #161250 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO WRESTLING</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">NFHS & Collegiate Compliant Custom Singlets</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hi Coach <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Equip the wrestlers of <strong>{{company}}</strong> with singlets designed for maximum mobility, comfort, and zero chafing on the mat.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #F26522; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>250–280 GSM Poly-Spandex with 4-Way Elastic Recovery</li>
-        <li>Flatlock Anti-Chafe Heavy Seaming (Double Needle Reinforced)</li>
-        <li>Silicone Leg Grippers to Prevent Riding During Matches</li>
-        <li>Youth, High School, and Men's/Women's Collegiate Cuts</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/custom-wrestling-singlets/?utm_source=email_leads&utm_medium=wrestling" style="display: inline-block; background-color: #1E1B6E; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        View Wrestling Singlets
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Wrestling Desk • WhatsApp: +92 310 5464116
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty, tear-resistant lacrosse game uniforms and reversible tournament pinnies based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We manufacture reinforced lacrosse teamwear directly in our facility for clubs and schools like <strong>{{company}}</strong>:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Heavyweight 220 GSM tear-resistant mesh & dazzle poly</li>
+    <li>Zero bleed-through reversible game & practice pinnies</li>
+    <li>Direct factory pricing with low 12-piece minimum order quantity</li>
+    <li>Free 3D design mockup tailored to your school or club identity</li>
+  </ul>
+  <p>
+    If you are planning team gear for the upcoming season, reply to this email and I will send over our lacrosse catalog and a complimentary 3D mockup.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 6: Custom Soccer Kits & Training Tracksuits',
-    subject: 'Custom Soccer Teamwear & Training Tracksuits — {{company}}',
+    name: 'Template 6: Custom Wrestling Singlets & Compression Gear',
+    subject: 'Pro-Grade Wrestling Singlets & Compression Gear for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #0d0a3d 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO SOCCER</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Club Match Kits • Training Warmups • Goalkeeper Sets</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Looking to kit out your soccer club or school team at <strong>{{company}}</strong>? From European-style slim fit match jerseys to sideline rain jackets and tracksuits, we manufacture it all.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #1E1B6E; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>Dye-Sublimated Match Shirts & Contrast Shorts</li>
-        <li>Padded Goalkeeper Kits with Elbow and Hip Protection</li>
-        <li>Poly-Fleece Slim-Fit Training Tracksuits & 1/4 Zip Tops</li>
-        <li>Custom Sublimated Soccer Socks & Gear Bags</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/custom-soccer-uniforms/?utm_source=email_leads&utm_medium=soccer" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        View Soccer Teamwear Catalog
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Soccer Division • WhatsApp: +92 310 5464116
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hi Coach <strong>{{name}}</strong>,</p>
+  <p>
+    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of NFHS-compliant custom sublimated wrestling singlets, fight shorts, and compression warmups.
+  </p>
+  <p>
+    We craft competition-ready wrestling gear directly at our manufacturing facility:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>250–280 GSM poly-spandex with 4-way elastic recovery</li>
+    <li>Flatlock anti-chafe heavy seaming & silicone leg grippers</li>
+    <li>Low minimum orders (MOQ: 12 pieces) with factory direct pricing</li>
+    <li>2 to 3 weeks express delivery to your USA facility</li>
+  </ul>
+  <p>
+    Would you like a free 3D mockup featuring {{company}}'s colors and mascot? Just reply to this email and our design desk will take care of it.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 7: Factory Direct Bulk Team Uniform Packages',
-    subject: 'Factory Direct Team Uniforms & Package Pricing for {{company}}',
+    name: 'Template 7: Factory Direct Team Uniform Packages',
+    subject: 'Direct Factory Uniform Packages for {{company}} Athletic Department',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #161250 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">HAMLO SPORTS</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Wholesale Team Packages • Minimum Order: 12 Pieces</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Dear <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Why pay domestic distributor markups of 40–60% when you can order your program's gear directly from the manufacturing source?
-    </p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Whether ordering for a varsity squad, travel club, or recreational league at <strong>{{company}}</strong>, our <strong>minimum order is only 12 pieces per style</strong>, giving you maximum flexibility with tier-1 factory direct pricing.
-    </p>
-
-    <div style="background-color: #f1f5f9; border-left: 4px solid #1E1B6E; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <h3 style="margin: 0 0 8px 0; font-size: 14px; color: #1E1B6E; font-weight: 800;">
-        Pro-Spec Fabrics • ISO 9001 & OEKO-TEX Certified
-      </h3>
-      <p style="margin: 0; font-size: 13px; line-height: 1.6; color: #475569;">
-        Moisture-wicking, breathable 4-way stretch fabrics engineered specifically for Baseball, Basketball, Football, Soccer, Wrestling, Track & Volleyball.
-      </p>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/?utm_source=email_leads&utm_medium=team_packages" style="display: inline-block; background-color: #1E1B6E; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        Browse Products & Team Packages
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Customer Desk • WhatsApp: +92 310 5464116 • sale@hamlosportswear.site
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Dear Athletic Director <strong>{{name}}</strong>,</p>
+  <p>
+    I am reaching out from <strong>HAMLO SPORTS</strong>. We are an overseas custom sportswear manufacturer supplying athletic departments, schools, and multi-sport clubs directly from our production facility.
+  </p>
+  <p>
+    Instead of purchasing through expensive brand re-sellers, we allow you to order directly from the manufacturer:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Complete squad packages (game jerseys, shorts, warm-up tracksuits, and bags)</li>
+    <li>Factory direct pricing with substantial savings for your athletic budget</li>
+    <li>Consistent Pantone color matching across all your teams</li>
+    <li>Low 12-piece minimum order quantity per design</li>
+  </ul>
+  <p>
+    If {{company}} has any uniform or teamwear requirements coming up, reply to this email and I would be glad to provide a factory quotation and free digital sample mockups.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
     name: 'Template 8: Low Minimum Orders (MOQ: 12 Pieces)',
-    subject: 'Low 12-Piece Minimum Order: Custom Team Uniforms for {{company}}',
+    subject: 'Low 12-Piece Minimum Orders: Custom Teamwear for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #0d0a3d 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">MINIMUM ORDER: 12 PIECES</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Flexible Squad & Roster Uniform Orders</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Big retail athletic brands often demand 50 to 100 piece minimums, locking out smaller programs or charging massive surcharges.
-    </p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      At HAMLO SPORTS, our standard minimum order quantity is <strong>only 12 pieces per style</strong>! You get 100% bespoke dye-sublimation, custom player names, numbers, and sponsor logos with low minimums for <strong>{{company}}</strong>.
-    </p>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/about-us/?utm_source=email_leads&utm_medium=moq_12" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        View 12-Piece MOQ Guidelines & Catalog
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS • WhatsApp: +92 310 5464116 • <a href="https://www.hamlosportswear.site" style="color: #F26522;">www.hamlosportswear.site</a>
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
+  <p>
+    Many athletic gear suppliers enforce high 50 to 100 piece minimums or charge steep penalty fees for small rosters.
+  </p>
+  <p>
+    At <strong>HAMLO SPORTS</strong>, we are a direct sportswear manufacturer, and our policy is simple: our minimum order quantity is <strong>only 12 pieces per style</strong> with full factory direct pricing.
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Full custom dye-sublimation with player names, numbers, and logos included</li>
+    <li>Low MOQ: 12 pieces for easy squad orders and late-roster re-orders</li>
+    <li>Direct factory pricing with zero retail markup</li>
+    <li>2 to 3 weeks delivered directly to your doorstep in the USA</li>
+  </ul>
+  <p>
+    Would you like to see a free 3D mockup for your team? Simply reply to this email with your team name or colors.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 9: 2–3 Week Fast Delivery Guarantee (DDP Air to USA)',
-    subject: 'Guaranteed 2-3 Week Turnaround for {{company}} Uniforms',
+    name: 'Template 9: Fast 2-3 Week USA Delivery Guarantee',
+    subject: 'Fast 2-3 Week Uniform Production & Delivery for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #161250 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">FAST TURNAROUND</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Delivered Directly To Your USA Doorstep</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Tired of waiting 8 to 12 weeks for your team uniforms to arrive? HAMLO SPORTS operates 24/7 laser cutting and digital sublimation print production with:
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #F26522; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li><strong>Rapid 10–14 Day Production</strong> after digital mock approval</li>
-        <li><strong>Express Air Cargo via DHL / FedEx DDP</strong> (Delivered Duty Paid)</li>
-        <li>Zero customs forms or surprise import duties for your school or club</li>
-        <li>Live shipment tracking links delivered right to your email</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/contact/?utm_source=email_leads&utm_medium=fast_turnaround" style="display: inline-block; background-color: #1E1B6E; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        Request Delivery Quote & Timeline
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Logistics • WhatsApp: +92 310 5464116
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    Are you tired of waiting 8 to 10 weeks for team uniforms to be delivered?
+  </p>
+  <p>
+    At <strong>HAMLO SPORTS</strong>, we are a direct custom sportswear manufacturer. We operate digital sublimation print and cut facilities 24/7, enabling us to deliver custom team uniforms to the USA in just 2 to 3 weeks via express air cargo.
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>10 to 14 days manufacturing turnaround</li>
+    <li>Express DDP air shipping (delivered directly to your door, all customs handled)</li>
+    <li>Low MOQ of only 12 pieces per style</li>
+    <li>Free 3D digital mockup before production begins</li>
+  </ul>
+  <p>
+    Reply to this email with your upcoming uniform schedule for {{company}}, and we will ensure your gear arrives on time.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
   },
   {
-    name: 'Template 10: Athletic Directors & Club Wholesale Partnership',
-    subject: 'Wholesale Factory Partnership for {{company}} Athletic Department',
+    name: 'Template 10: Club & League Wholesale Manufacturer Partnership',
+    subject: 'Wholesale Factory Manufacturing Partnership for {{company}}',
     htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 620px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
-  <div style="background: linear-gradient(135deg, #1E1B6E 0%, #0d0a3d 100%); padding: 26px 22px; text-align: center;">
-    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 900; text-transform: uppercase;">CLUB & VARSITY PARTNERSHIP</h1>
-    <p style="color: #F26522; margin: 6px 0 0; font-weight: 700; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">Dedicated Manufacturing Partner for Athletic Directors</p>
-  </div>
-  <div style="padding: 30px 26px; color: #334155;">
-    <p style="font-size: 16px; color: #0f172a; margin-top: 0;">Dear Athletic Director <strong>{{name}}</strong>,</p>
-    <p style="font-size: 15px; line-height: 1.65; color: #475569;">
-      Outfit all sports under your organization at <strong>{{company}}</strong> with unified team branding, standardized Pantone color matching, and preferred tier-1 factory pricing.
-    </p>
-
-    <div style="background-color: #f8fafc; border-left: 4px solid #1E1B6E; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0;">
-      <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: #334155;">
-        <li>Dedicated Account Production Manager on WhatsApp</li>
-        <li>Complimentary Physical Sample Fabric & Sublimation Swatch Box</li>
-        <li>Customized Team Web-Store for Parents & Athletes</li>
-        <li>Consolidated Season Billing & Net School Terms Available</li>
-      </ul>
-    </div>
-
-    <div style="text-align: center; margin: 28px 0;">
-      <a href="https://www.hamlosportswear.site/register-club/?utm_source=email_leads&utm_medium=club_partner" style="display: inline-block; background-color: #F26522; color: #ffffff; padding: 13px 26px; text-decoration: none; font-weight: 800; font-size: 13px; border-radius: 8px; text-transform: uppercase;">
-        Apply for Club Wholesale Account
-      </a>
-    </div>
-
-    <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0 18px 0;" />
-    <p style="font-size: 12px; color: #64748b; margin: 0;">
-      HAMLO SPORTS Global Uniforms • Sialkot, Pakistan • WhatsApp: +92 310 5464116
-    </p>
-  </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    I am contacting you from <strong>HAMLO SPORTS</strong> regarding a direct manufacturing partnership for {{company}}'s club and athletic programs.
+  </p>
+  <p>
+    As a direct sports apparel factory, we partner with clubs and leagues to provide custom team uniforms, sideline apparel, and merchandise at wholesale manufacturer rates:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Direct factory tier pricing (saving your club 30% to 50% vs retail brokers)</li>
+    <li>Standardized team branding and exact Pantone color matching</li>
+    <li>Low 12-piece minimum order quantity on all initial and fill-in orders</li>
+    <li>Dedicated export production manager on WhatsApp for seamless communication</li>
+  </ul>
+  <p>
+    Would you be open to reviewing our wholesale price list and sample mockups? Please reply to this email and I will send them over.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
 </div>
     `,
     isActive: true,
@@ -418,24 +349,29 @@ const DEFAULT_TEMPLATES = [
 // Helper to ensure all 10 templates exist in the database with up-to-date content
 const ensureDefaultTemplates = async () => {
   try {
-    // 1. Remove old/deprecated $500 templates and legacy templates from DB
+    // 1. Remove old/deprecated $500 templates, legacy templates, or previous formatted versions
     await EmailTemplate.deleteMany({
       $or: [
         { name: { $regex: /500/i } },
         { subject: { $regex: /500/i } },
         { name: { $regex: /zero moq/i } },
-        { name: 'Template 1: Free 3D Mockup Offer' },
-        { name: 'Template 2: $500 Program Discount' },
-        { name: 'Template 7: $500 Team & Club Outfitter Credit' },
-        { name: 'Template 8: Zero MOQ Replacement & Late-Roster Guarantee' }
+        { name: 'Template 1: Free 3D Mockup & Factory Direct Pricing' },
+        { name: 'Template 2: Custom Baseball & Softball Uniforms' },
+        { name: 'Template 3: Custom Basketball Kits & Shooting Shirts' },
+        { name: 'Template 4: Custom Lacrosse Uniforms & Reversible Pinnies' },
+        { name: 'Template 5: Custom Wrestling Singlets & Compression Gear' },
+        { name: 'Template 6: Custom Soccer Kits & Training Tracksuits' },
+        { name: 'Template 7: Factory Direct Bulk Team Uniform Packages' },
+        { name: 'Template 9: 2–3 Week Fast Delivery Guarantee (DDP Air to USA)' },
+        { name: 'Template 10: Athletic Directors & Club Wholesale Partnership' }
       ]
     });
 
-    // 2. Upsert each standard template so content stays fresh
+    // 2. Upsert each clean, URL-free manufacturer template
     for (const t of DEFAULT_TEMPLATES) {
       await EmailTemplate.findOneAndUpdate(
         { name: t.name },
-        { $set: t },
+        { $set: { subject: t.subject, htmlBody: t.htmlBody, isActive: true } },
         { upsert: true, new: true }
       );
     }
@@ -587,7 +523,14 @@ const sendDailyEmails = async (options = {}) => {
         // Alternate channels when both ready: even index -> Hostinger, odd index -> Gmail
         let channel = 'hostinger';
         if (hostingerReady && gmailReady) {
-          channel = (i % 2 === 0) ? 'hostinger' : 'gmail';
+          if (options.channel) {
+            channel = options.channel;
+          } else if (targetLimit === 1) {
+            const lastLog = await EmailLog.findOne().sort({ createdAt: -1 });
+            channel = (lastLog && lastLog.senderChannel === 'hostinger') ? 'gmail' : 'hostinger';
+          } else {
+            channel = (i % 2 === 0) ? 'hostinger' : 'gmail';
+          }
         } else if (hostingerReady && !gmailReady) {
           channel = 'hostinger';
         } else if (!hostingerReady && gmailReady) {
@@ -596,7 +539,18 @@ const sendDailyEmails = async (options = {}) => {
 
         const senderConfig = channel === 'hostinger' ? hostingerConfig : gmailConfig;
         const transporter = channel === 'hostinger' ? hostingerTransporter : gmailTransporter;
-        const template = templates[i % templates.length];
+
+        let templateIndex = (i % templates.length);
+        if (targetLimit === 1) {
+          const lastLog = await EmailLog.findOne().sort({ createdAt: -1 });
+          if (lastLog && lastLog.templateId) {
+            const prevIdx = templates.findIndex(t => String(t._id) === String(lastLog.templateId));
+            if (prevIdx !== -1) {
+              templateIndex = (prevIdx + 1) % templates.length;
+            }
+          }
+        }
+        const template = templates[templateIndex];
 
         addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] Preparing: ${entry.email} (Template: "${template.name}")`, channel);
 
@@ -778,6 +732,9 @@ const sendDailyEmails = async (options = {}) => {
         email: gmailConfig.user,
       },
       listName: activeList.fileName,
+      lead: pendingEmails[0]?.email,
+      channel: hostingerSent > 0 ? 'hostinger' : (gmailSent > 0 ? 'gmail' : 'unknown'),
+      remainingPending: activeList.pendingCount,
       message: `Dual batch processed: ${hostingerSent} sent via Hostinger (${hostingerConfig.user}), ${gmailSent} sent via Gmail (${gmailConfig.user}). Total: ${totalSent} sent, ${totalFailed} failed.`,
     };
   } catch (error) {

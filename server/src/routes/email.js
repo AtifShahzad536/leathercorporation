@@ -9,7 +9,7 @@ const EmailLog = require('../models/EmailLog');
 const parseExcelFile = require('../utils/parseExcel');
 const SiteSetting = require('../models/SiteSetting');
 const { createTransporter, createTransporterFromConfig, getChannelConfig, SENDER_ACCOUNTS, getActiveChannels, getGmailAccessToken } = require('../config/email');
-const { sendDailyEmails, ensureDefaultTemplates, getLiveExecutionState, clearLiveExecutionLogs } = require('../cron/emailCron');
+const { sendDailyEmails, ensureDefaultTemplates, getLiveExecutionState, clearLiveExecutionLogs, addLiveLog } = require('../cron/emailCron');
 const { protect } = require('../middleware/auth');
 
 const router = express.Router();
@@ -639,6 +639,35 @@ router.all('/cron-trigger', async (req, res) => {
   } catch (error) {
     console.error('[CRON TRIGGER] Fatal error:', error.message);
     res.status(500).json({ success: false, message: error.message });
+  }
+});
+
+// POST /api/email/send-single - Admin trigger: immediately dispatch the next single lead (alternating channel)
+router.post('/send-single', protect, async (req, res) => {
+  try {
+    const channel = req.body?.channel;
+    const result = await sendDailyEmails({ limit: 1, channel });
+    res.json({
+      success: result.success !== false,
+      message: result.message || 'Single lead dispatched successfully',
+      data: result,
+    });
+  } catch (error) {
+    console.error('[SEND SINGLE ERROR]:', error.message);
+    res.status(500).json({ success: false, message: error.message });
+  }
+});
+
+// POST /api/email/log - Append a live message to the console buffer
+router.post('/log', protect, (req, res) => {
+  try {
+    const { message, level = 'info', meta = {} } = req.body;
+    if (message) {
+      addLiveLog(message, level, meta);
+    }
+    res.json({ success: true });
+  } catch (err) {
+    res.status(500).json({ success: false, message: err.message });
   }
 });
 
