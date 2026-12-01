@@ -10,475 +10,173 @@ const GMAIL_QUOTA = parseInt(process.env.GMAIL_BATCH_SIZE || '12', 10);
 const TOTAL_DAILY_BATCH = HOSTINGER_QUOTA + GMAIL_QUOTA; // 24
 const BATCH_SIZE = TOTAL_DAILY_BATCH;
 
-// 10 Clean, High-Deliverability, URL-Free Direct Manufacturer B2B Templates
+// Short, High-Converting 3-4 Line B2B Cold Outreach Templates (No URLs, Direct Pain-Point + Factory Goal)
+const wrapShortEmail = (greeting, bodyParagraphs) => `
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; line-height: 1.55; color: #1e293b; max-width: 580px;">
+  <p style="margin-top: 0;">${greeting}</p>
+  ${bodyParagraphs.map(p => `<p style="margin: 10px 0;">${p}</p>`).join('\n  ')}
+  <p style="margin-top: 18px; color: #475569; font-size: 13.5px; line-height: 1.45;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> — HAMLO SPORTS<br>
+    Direct Team Uniform Manufacturer (Sialkot, Pakistan)<br>
+    WhatsApp: +92 310 5464116 | sale@hamlosportswear.site
+  </p>
+</div>
+`;
+
 const DEFAULT_TEMPLATES = [
   {
     name: 'Template 1: Direct Custom Sportswear Manufacturer',
-    subject: 'Direct Custom Sportswear Manufacturer for {{company}} — Factory Direct',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-  <p>
-    I am reaching out directly from <strong>HAMLO SPORTS</strong>. We are a direct custom sportswear and team uniform manufacturer based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We manufacture pro-grade, 100% dye-sublimated jerseys, team uniforms, hoodies, and training gear directly for athletic programs like <strong>{{company}}</strong> — cutting out middleman and broker markups.
-  </p>
-  <p style="margin-bottom: 6px;"><strong>What we offer athletic programs:</strong></p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Direct factory wholesale pricing (cut out broker commissions)</li>
-    <li>Low Minimum Order Quantity (MOQ: 12 pieces per style)</li>
-    <li>Free 3D digital mockup with your team colors, logos, and roster</li>
-    <li>Guaranteed 2 to 3 weeks express delivery to your USA facility</li>
-  </ul>
-  <p>
-    Would you be open to reviewing a free 3D digital mockup and price list for {{company}}'s upcoming season? Simply reply to this email with your team details or uniform concept.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'general',
+    subject: 'Cutting uniform costs & wait times for {{company}}',
+    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
+      'Most clubs end up overpaying middlemen 40–50% or waiting 8+ weeks for custom uniforms.',
+      'We are a direct custom sportswear manufacturer in Sialkot, Pakistan. You get pro-grade sublimated uniforms with a low <strong>12-piece minimum</strong> and <strong>2–3 week delivery</strong> directly to the USA.',
+      'Open to seeing a free 3D mockup and factory price sheet for <strong>{{company}}</strong>? Just reply here and I will send one over.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 2: Factory-Direct Custom Baseball Uniforms',
-    subject: 'Factory-Direct Custom Baseball Uniforms for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
-  <p>
-    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of custom sublimated baseball and softball team uniforms based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We manufacture pro-spec baseball jerseys (full-button and two-button), double-knee knicker pants, cage jackets, and dugouts directly in our factory for teams like <strong>{{company}}</strong>.
-  </p>
-  <p style="margin-bottom: 6px;"><strong>Why baseball programs work directly with our factory:</strong></p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Factory-direct pricing with zero middleman markups</li>
-    <li>Low 12-piece minimum order quantity (MOQ)</li>
-    <li>Pro-grade 14oz warp-knit & breathable moisture-wicking fabrics</li>
-    <li>Free digital 3D mockup created with your exact team colors and crest</li>
-  </ul>
-  <p>
-    If you have an upcoming season or tournament roster to outfit, reply to this email and I will prepare a free 3D mockup and factory direct price quote for {{company}}.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'baseball',
+    subject: 'Custom Baseball Uniforms for {{company}} (Direct Manufacturer)',
+    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
+      'Tired of domestic baseball vendors charging high broker markups or holding up team orders for months?',
+      'As a direct sportswear manufacturer in Sialkot, we produce full-button jerseys, reinforced double-knee knickers, and cage jackets at factory rates — <strong>12-piece minimum</strong> and <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup in <strong>{{company}}</strong>’s colors? Reply to this email and we will put it together today.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 3: Custom Basketball Uniforms & Reversible Kits',
-    subject: 'Direct Manufacturer: Custom Basketball Uniforms for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-  <p>
-    I am writing to you from <strong>HAMLO SPORTS</strong>. We are a direct athletic apparel manufacturer specializing in custom sublimated basketball uniforms, shooting shirts, and reversible practice kits.
-  </p>
-  <p>
-    Because you work directly with our manufacturing facility, <strong>{{company}}</strong> gets direct factory pricing with no distributor margins:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Lightweight, high-breathability micro-mesh & interlock poly fabrics</li>
-    <li>1-layer reversible sublimated practice pinnies & game shorts</li>
-    <li>Low minimum orders: only 12 pieces per style</li>
-    <li>2 to 3 weeks fast turnaround delivered directly to your USA facility</li>
-  </ul>
-  <p>
-    Would you like to see a free 3D design mockup with {{company}}'s logos and colors? Simply reply to this email and we will create one for you today.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'basketball',
+    subject: 'Lightweight Basketball Kits for {{company}} — Factory Direct',
+    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
+      'Heavy, peeling jerseys and overpriced dealer quotes shouldn’t slow down <strong>{{company}}</strong> this season.',
+      'We are a direct athletic manufacturer supplying breathable micro-mesh basketball kits and reversible pinnies straight from our factory — <strong>MOQ is just 12 pieces</strong> with <strong>2–3 week delivery</strong>.',
+      'Can I send over a free 3D mockup and factory price quote for your team? Simply hit reply.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 4: Custom Soccer Kits & Training Tracksuits',
-    subject: 'Custom Soccer Team Kits & Training Wear for {{company}} — Factory Direct',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    I hope you are doing well. I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct sportswear manufacturer producing custom soccer match kits, goalkeeper sets, and poly-fleece training tracksuits.
-  </p>
-  <p>
-    We partner directly with clubs, academies, and schools to supply high-performance sublimated soccer gear:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Factory-direct wholesale pricing (no dealer markup)</li>
-    <li>Custom dye-sublimation with unlimited colors, player names, and numbers included</li>
-    <li>Low MOQ: starting from just 12 pieces per style</li>
-    <li>Fast 2 to 3 week turnaround delivered to the USA</li>
-  </ul>
-  <p>
-    Can I put together a free 3D design concept and factory price list for {{company}}? Just reply with your team colors or crest.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'soccer',
+    subject: 'Direct Factory Soccer Kits for {{company}} (MOQ 12)',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Paying middleman prices or dealing with 6–8 week delays for match kits and tracksuits eats directly into your club budget.',
+      'We manufacture custom sublimated soccer kits, goalkeeper sets, and training wear directly in our factory — <strong>only 12-piece minimum</strong>, unlimited custom designs, and <strong>2–3 week USA delivery</strong>.',
+      'Would you like a free 3D design mockup and factory pricing for <strong>{{company}}</strong>? Just reply with your club colors.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 5: Custom Lacrosse Uniforms & Reversible Pinnies',
-    subject: 'Factory Direct Custom Lacrosse Uniforms & Pinnies — {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty, tear-resistant lacrosse game uniforms and reversible tournament pinnies based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We manufacture reinforced lacrosse teamwear directly in our facility for clubs and schools like <strong>{{company}}</strong>:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Heavyweight 220 GSM tear-resistant mesh & dazzle poly</li>
-    <li>Zero bleed-through reversible game & practice pinnies</li>
-    <li>Direct factory pricing with low 12-piece minimum order quantity</li>
-    <li>Free 3D design mockup tailored to your school or club identity</li>
-  </ul>
-  <p>
-    If you are planning team gear for the upcoming season, reply to this email and I will send over our lacrosse catalog and a complimentary 3D mockup.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'lacrosse',
+    subject: 'Tear-Resistant Lacrosse Gear for {{company}} — Direct Factory',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Thin jerseys tear quickly under heavy stick checks, and retail suppliers charge huge markups for replacements.',
+      'We are a direct manufacturer producing 220 GSM tear-resistant lacrosse uniforms and zero-bleed reversible pinnies at factory cost — <strong>12-piece MOQ</strong> and <strong>2–3 week delivery</strong>.',
+      'Open to a free 3D mockup and quote for <strong>{{company}}</strong>? Reply here and we will handle the rest.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 6: Custom Wrestling Singlets & Compression Gear',
-    subject: 'Pro-Grade Wrestling Singlets & Compression Gear for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hi Coach <strong>{{name}}</strong>,</p>
-  <p>
-    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of NFHS-compliant custom sublimated wrestling singlets, fight shorts, and compression warmups.
-  </p>
-  <p>
-    We craft competition-ready wrestling gear directly at our manufacturing facility:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>250–280 GSM poly-spandex with 4-way elastic recovery</li>
-    <li>Flatlock anti-chafe heavy seaming & silicone leg grippers</li>
-    <li>Low minimum orders (MOQ: 12 pieces) with factory direct pricing</li>
-    <li>2 to 3 weeks express delivery to your USA facility</li>
-  </ul>
-  <p>
-    Would you like a free 3D mockup featuring {{company}}'s colors and mascot? Just reply to this email and our design desk will take care of it.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'wrestling',
+    subject: 'NFHS Custom Wrestling Singlets for {{company}} (Factory Direct)',
+    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
+      'Cheap singlets ride up, chafe, or fade fast — while big-name distributors charge double and enforce high minimums.',
+      'As a direct sportswear manufacturer, we craft 4-way stretch NFHS-compliant singlets with anti-slip leg grippers straight from our factory — <strong>MOQ 12 pieces</strong> and <strong>2–3 week USA delivery</strong>.',
+      'Want to see a free 3D singlet mockup with <strong>{{company}}</strong>’s logo? Just reply to this email.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 7: Factory Direct Team Uniform Packages',
-    subject: 'Direct Factory Uniform Packages for {{company}} Athletic Department',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Dear Athletic Director <strong>{{name}}</strong>,</p>
-  <p>
-    I am reaching out from <strong>HAMLO SPORTS</strong>. We are an overseas custom sportswear manufacturer supplying athletic departments, schools, and multi-sport clubs directly from our production facility.
-  </p>
-  <p>
-    Instead of purchasing through expensive brand re-sellers, we allow you to order directly from the manufacturer:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Complete squad packages (game jerseys, shorts, warm-up tracksuits, and bags)</li>
-    <li>Factory direct pricing with substantial savings for your athletic budget</li>
-    <li>Consistent Pantone color matching across all your teams</li>
-    <li>Low 12-piece minimum order quantity per design</li>
-  </ul>
-  <p>
-    If {{company}} has any uniform or teamwear requirements coming up, reply to this email and I would be glad to provide a factory quotation and free digital sample mockups.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'general',
+    subject: 'Save 30–50% on {{company}} Team Uniforms (Direct Factory)',
+    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
+      'Ordering uniforms through local re-sellers means paying 40%+ extra just for middleman commissions.',
+      'We are a direct custom uniform manufacturer supplying schools and clubs straight from our factory floor — <strong>12-piece minimum order</strong>, free 3D mockups, and <strong>2–3 week delivery to the USA</strong>.',
+      'Can I send a quick factory price comparison and free mockup for <strong>{{company}}</strong>? Simply reply here.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 8: Low Minimum Orders (MOQ: 12 Pieces)',
-    subject: 'Low 12-Piece Minimum Orders: Custom Teamwear for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hi <strong>{{name}}</strong>,</p>
-  <p>
-    Many athletic gear suppliers enforce high 50 to 100 piece minimums or charge steep penalty fees for small rosters.
-  </p>
-  <p>
-    At <strong>HAMLO SPORTS</strong>, we are a direct sportswear manufacturer, and our policy is simple: our minimum order quantity is <strong>only 12 pieces per style</strong> with full factory direct pricing.
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Full custom dye-sublimation with player names, numbers, and logos included</li>
-    <li>Low MOQ: 12 pieces for easy squad orders and late-roster re-orders</li>
-    <li>Direct factory pricing with zero retail markup</li>
-    <li>2 to 3 weeks delivered directly to your doorstep in the USA</li>
-  </ul>
-  <p>
-    Would you like to see a free 3D mockup for your team? Simply reply to this email with your team name or colors.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'general',
+    subject: 'Only 12-Piece Minimum for {{company}} Custom Uniforms',
+    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
+      'Most suppliers lock teams into 50–100 piece minimums or charge heavy penalty fees for smaller rosters and fill-in orders.',
+      'We are a direct sportswear manufacturer with a strict <strong>12-piece minimum order</strong> at full wholesale factory rates — custom names, numbers, and <strong>2–3 week USA delivery</strong> included.',
+      'Need uniforms for an upcoming squad at <strong>{{company}}</strong>? Reply here for a free 3D mockup.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 9: Fast 2-3 Week USA Delivery Guarantee',
-    subject: 'Fast 2-3 Week Uniform Production & Delivery for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    Are you tired of waiting 8 to 10 weeks for team uniforms to be delivered?
-  </p>
-  <p>
-    At <strong>HAMLO SPORTS</strong>, we are a direct custom sportswear manufacturer. We operate digital sublimation print and cut facilities 24/7, enabling us to deliver custom team uniforms to the USA in just 2 to 3 weeks via express air cargo.
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>10 to 14 days manufacturing turnaround</li>
-    <li>Express DDP air shipping (delivered directly to your door, all customs handled)</li>
-    <li>Low MOQ of only 12 pieces per style</li>
-    <li>Free 3D digital mockup before production begins</li>
-  </ul>
-  <p>
-    Reply to this email with your upcoming uniform schedule for {{company}}, and we will ensure your gear arrives on time.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    sportCategory: 'general',
+    subject: 'Need {{company}} uniforms in 2–3 weeks? (Direct Manufacturer)',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Waiting 8 to 10 weeks for custom uniforms puts coaches and players in a bind right before opening day.',
+      'We manufacture custom team uniforms directly in our 24/7 facility and ship via express air DDP directly to your USA door in <strong>2 to 3 weeks total</strong> — starting at just <strong>12 pieces</strong>.',
+      'Want a free 3D mockup and delivery timeline for <strong>{{company}}</strong>? Just hit reply.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 10: Club & League Wholesale Manufacturer Partnership',
     sportCategory: 'general',
-    subject: 'Wholesale Factory Manufacturing Partnership for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    I am contacting you from <strong>HAMLO SPORTS</strong> regarding a direct manufacturing partnership for {{company}}'s club and athletic programs.
-  </p>
-  <p>
-    As a direct sports apparel factory, we partner with clubs and leagues to provide custom team uniforms, sideline apparel, and merchandise at wholesale manufacturer rates:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Direct factory tier pricing (saving your club 30% to 50% vs retail brokers)</li>
-    <li>Standardized team branding and exact Pantone color matching</li>
-    <li>Low 12-piece minimum order quantity on all initial and fill-in orders</li>
-    <li>Dedicated export production manager on WhatsApp for seamless communication</li>
-  </ul>
-  <p>
-    Would you be open to reviewing our wholesale price list and sample mockups? Please reply to this email and I will send them over.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    subject: 'Direct Factory Partnership for {{company}}?',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Working with inconsistent vendors and high broker markups makes outfitting an entire club expensive and stressful.',
+      'We are a direct sportswear manufacturer offering clubs like <strong>{{company}}</strong> locked-in factory wholesale pricing, exact color matching, <strong>12-piece minimums</strong>, and <strong>2–3 week USA delivery</strong>.',
+      'Open to reviewing a wholesale price list and free 3D mockup? Reply here and I will send it over.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 11: Custom Softball & Fastpitch Uniforms',
     sportCategory: 'softball',
-    subject: 'Factory-Direct Custom Softball & Fastpitch Uniforms for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
-  <p>
-    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of custom sublimated fastpitch softball uniforms, racerback jerseys, and fitted softball pants based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We manufacture durable, tournament-ready softball gear directly in our factory for teams like <strong>{{company}}</strong>:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Full-dye sublimated fastpitch jerseys (V-neck, full-button, and sleeveless)</li>
-    <li>Reinforced double-knee softball knickers & compression sliding shorts</li>
-    <li>Low Minimum Order Quantity (MOQ: 12 pieces per style)</li>
-    <li>Free 3D digital mockup and 2 to 3 weeks delivery to the USA</li>
-  </ul>
-  <p>
-    Would you like a complimentary 3D mockup and factory price quote for {{company}}? Simply reply to this email with your team colors or logo.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    subject: 'Custom Fastpitch Uniforms for {{company}} — Direct Factory',
+    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
+      'Finding durable fastpitch jerseys and reinforced pants without inflated dealer prices or long wait times shouldn’t be a headache.',
+      'We manufacture custom sublimated softball jerseys, racerbacks, and double-knee pants directly in our factory — <strong>only 12-piece MOQ</strong> and <strong>2–3 week delivery</strong> straight to the USA.',
+      'Would you like a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply to this email.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 12: Custom American Football & Flag Football Uniforms',
     sportCategory: 'football',
-    subject: 'Direct Manufacturer: Custom Football & Flag Football Kits for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
-  <p>
-    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty tackle football and lightweight 7v7 / flag football uniforms based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We supply youth leagues, high schools, and clubs like <strong>{{company}}</strong> directly from our factory floor:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Pro-weight stretch cowl & mesh tackle jerseys and integrated pad pants</li>
-    <li>Lightweight breathable 7v7 & flag football kits with matching shorts</li>
-    <li>Factory direct wholesale pricing with low 12-piece minimum order (MOQ)</li>
-    <li>Free 3D mockup and fast 2 to 3 week delivery across the USA</li>
-  </ul>
-  <p>
-    If you are planning uniforms for {{company}}'s upcoming football season, reply to this email and we will prepare a free 3D mockup for your squad.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    subject: 'Custom Football & 7v7 Kits for {{company}} — Factory Direct',
+    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
+      'Retail football suppliers charge sky-high markups and often delay deliveries right into preseason.',
+      'As a direct sportswear manufacturer, we produce heavy-duty tackle jerseys and lightweight 7v7 / flag football kits at direct factory prices — <strong>12-piece minimum</strong> and <strong>2–3 week USA delivery</strong>.',
+      'Can I create a free 3D mockup for <strong>{{company}}</strong>? Simply reply with your team colors.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 13: Custom Volleyball Jerseys & Teamwear',
     sportCategory: 'volleyball',
-    subject: 'Factory-Direct Custom Volleyball Uniforms for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct sportswear manufacturer producing custom sublimated volleyball jerseys, libero kits, spandex shorts, and warmup pullovers.
-  </p>
-  <p>
-    We manufacture tailored, ultra-comfortable volleyball teamwear directly for clubs like <strong>{{company}}</strong>:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>4-way stretch moisture-wicking fabric for unrestricted court movement</li>
-    <li>Sleeveless, cap-sleeve, and long-sleeve pro cuts + libero jerseys</li>
-    <li>Low Minimum Order Quantity (MOQ: 12 pieces) at direct factory rates</li>
-    <li>Free 3D digital mockup and 2 to 3 weeks express delivery to the USA</li>
-  </ul>
-  <p>
-    Would you like to see a free 3D design mockup and factory pricing for {{company}}? Just reply to this email with your club colors.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    subject: 'Factory-Direct Volleyball Kits for {{company}} (MOQ 12)',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Stiff fabric, poor fits, and overpriced middleman quotes hold teams back when ordering custom volleyball gear.',
+      'We manufacture 4-way stretch sublimated volleyball jerseys and libero kits directly in our factory — <strong>MOQ is just 12 pieces</strong> with <strong>2–3 week delivery</strong> directly to the USA.',
+      'Want a free 3D mockup and wholesale price list for <strong>{{company}}</strong>? Just reply here.'
+    ]),
     isActive: true,
   },
   {
     name: 'Template 14: Custom Ice Hockey Jerseys & Socks',
     sportCategory: 'hockey',
-    subject: 'Factory-Direct Custom Ice Hockey Jerseys & Socks for {{company}}',
-    htmlBody: `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
-  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
-  <p>
-    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty sublimated and tackle-twill ice hockey jerseys, shells, and knit/sublimated socks based in Sialkot, Pakistan.
-  </p>
-  <p>
-    We manufacture reinforced hockey sweaters directly in our factory for associations and clubs like <strong>{{company}}</strong>:
-  </p>
-  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
-    <li>Heavyweight air-knit & pro-mesh hockey fabrics with double elbows & shoulders</li>
-    <li>Fight straps, lace-up collars, and matching sublimated hockey socks</li>
-    <li>Direct factory pricing with low 12-piece minimum order quantity (MOQ)</li>
-    <li>Free 3D mockup and fast 2 to 3 week delivery across the USA</li>
-  </ul>
-  <p>
-    If {{company}} needs jerseys or warmups for the upcoming ice season, reply to this email and I will prepare a free 3D mockup and factory quote.
-  </p>
-  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
-    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
-    Sialkot, Pakistan<br>
-    Direct WhatsApp: +92 310 5464116<br>
-    Email: sale@hamlosportswear.site
-  </p>
-</div>
-    `,
+    subject: 'Custom Ice Hockey Sweaters for {{company}} — Direct Factory',
+    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
+      'Traditional hockey suppliers charge huge markups for tackle-twill sweaters and take 8+ weeks to deliver.',
+      'We are a direct manufacturer producing heavyweight reinforced hockey jerseys and matching socks straight from our factory — <strong>12-piece MOQ</strong> and <strong>2–3 week USA turnaround</strong>.',
+      'Would you like a free 3D mockup and factory quote for <strong>{{company}}</strong>? Reply to this email and we will send it today.'
+    ]),
     isActive: true,
   }
 ];
