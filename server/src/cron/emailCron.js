@@ -10,15 +10,13 @@ const GMAIL_QUOTA = parseInt(process.env.GMAIL_BATCH_SIZE || '12', 10);
 const TOTAL_DAILY_BATCH = HOSTINGER_QUOTA + GMAIL_QUOTA; // 24
 const BATCH_SIZE = TOTAL_DAILY_BATCH;
 
-// Short, High-Converting 3-4 Line B2B Cold Outreach Templates (No URLs, Direct Pain-Point + Factory Goal)
+// Ultra-Short 2-3 Line B2B Cold Outreach Templates (No URLs, Direct Pain-Point + Factory Goal)
 const wrapShortEmail = (greeting, bodyParagraphs) => `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; line-height: 1.55; color: #1e293b; max-width: 580px;">
-  <p style="margin-top: 0;">${greeting}</p>
-  ${bodyParagraphs.map(p => `<p style="margin: 10px 0;">${p}</p>`).join('\n  ')}
-  <p style="margin-top: 18px; color: #475569; font-size: 13.5px; line-height: 1.45;">
-    Best regards,<br>
-    <strong style="color: #0f172a;">Atif Shahzad</strong> — HAMLO SPORTS<br>
-    Direct Team Uniform Manufacturer (Sialkot, Pakistan)<br>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; line-height: 1.5; color: #1e293b; max-width: 560px;">
+  <p style="margin: 0 0 8px 0;">${greeting}</p>
+  ${bodyParagraphs.map(p => `<p style="margin: 0 0 8px 0;">${p}</p>`).join('\n  ')}
+  <p style="margin: 14px 0 0 0; color: #475569; font-size: 13px; line-height: 1.4;">
+    <strong>Atif Shahzad</strong> | HAMLO SPORTS (Direct Manufacturer, Pakistan)<br>
     WhatsApp: +92 310 5464116 | sale@hamlosportswear.site
   </p>
 </div>
@@ -28,33 +26,30 @@ const DEFAULT_TEMPLATES = [
   {
     name: 'Template 1: Direct Custom Sportswear Manufacturer',
     sportCategory: 'general',
-    subject: 'Cutting uniform costs & wait times for {{company}}',
+    subject: 'Direct uniform pricing for {{company}}?',
     htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Most clubs end up overpaying middlemen 40–50% or waiting 8+ weeks for custom uniforms.',
-      'We are a direct custom sportswear manufacturer in Sialkot, Pakistan. You get pro-grade sublimated uniforms with a low <strong>12-piece minimum</strong> and <strong>2–3 week delivery</strong> directly to the USA.',
-      'Open to seeing a free 3D mockup and factory price sheet for <strong>{{company}}</strong>? Just reply here and I will send one over.'
+      'Still paying 40% middleman markups or waiting 8+ weeks for custom uniforms? We manufacture custom teamwear directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup and price list for <strong>{{company}}</strong>? Just reply here.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 2: Factory-Direct Custom Baseball Uniforms',
     sportCategory: 'baseball',
-    subject: 'Custom Baseball Uniforms for {{company}} (Direct Manufacturer)',
+    subject: 'Custom Baseball Kits for {{company}} (MOQ 12)',
     htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Tired of domestic baseball vendors charging high broker markups or holding up team orders for months?',
-      'As a direct sportswear manufacturer in Sialkot, we produce full-button jerseys, reinforced double-knee knickers, and cage jackets at factory rates — <strong>12-piece minimum</strong> and <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup in <strong>{{company}}</strong>’s colors? Reply to this email and we will put it together today.'
+      'Domestic baseball suppliers overcharge and delay opening-day gear. We manufacture sublimated jerseys, knickers & cage jackets factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Can I send a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 3: Custom Basketball Uniforms & Reversible Kits',
     sportCategory: 'basketball',
-    subject: 'Lightweight Basketball Kits for {{company}} — Factory Direct',
+    subject: 'Factory-direct Basketball Kits for {{company}}?',
     htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Heavy, peeling jerseys and overpriced dealer quotes shouldn’t slow down <strong>{{company}}</strong> this season.',
-      'We are a direct athletic manufacturer supplying breathable micro-mesh basketball kits and reversible pinnies straight from our factory — <strong>MOQ is just 12 pieces</strong> with <strong>2–3 week delivery</strong>.',
-      'Can I send over a free 3D mockup and factory price quote for your team? Simply hit reply.'
+      'Tired of heavy, peeling jerseys and high dealer markups? We manufacture breathable micro-mesh basketball kits & reversible pinnies factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Open to a free 3D mockup for <strong>{{company}}</strong>? Reply here.'
     ]),
     isActive: true,
   },
@@ -63,119 +58,108 @@ const DEFAULT_TEMPLATES = [
     sportCategory: 'soccer',
     subject: 'Direct Factory Soccer Kits for {{company}} (MOQ 12)',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Paying middleman prices or dealing with 6–8 week delays for match kits and tracksuits eats directly into your club budget.',
-      'We manufacture custom sublimated soccer kits, goalkeeper sets, and training wear directly in our factory — <strong>only 12-piece minimum</strong>, unlimited custom designs, and <strong>2–3 week USA delivery</strong>.',
-      'Would you like a free 3D design mockup and factory pricing for <strong>{{company}}</strong>? Just reply with your club colors.'
+      'Middleman markups and 6–8 week wait times drain club budgets. We manufacture custom soccer kits & tracksuits directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup for <strong>{{company}}</strong>? Just reply with your colors.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 5: Custom Lacrosse Uniforms & Reversible Pinnies',
     sportCategory: 'lacrosse',
-    subject: 'Tear-Resistant Lacrosse Gear for {{company}} — Direct Factory',
+    subject: 'Tear-resistant Lacrosse Kits for {{company}}',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Thin jerseys tear quickly under heavy stick checks, and retail suppliers charge huge markups for replacements.',
-      'We are a direct manufacturer producing 220 GSM tear-resistant lacrosse uniforms and zero-bleed reversible pinnies at factory cost — <strong>12-piece MOQ</strong> and <strong>2–3 week delivery</strong>.',
-      'Open to a free 3D mockup and quote for <strong>{{company}}</strong>? Reply here and we will handle the rest.'
+      'Thin jerseys tear fast and retail brokers charge double. We manufacture 220 GSM tear-resistant lacrosse uniforms & reversible pinnies factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Can I send a free 3D mockup for <strong>{{company}}</strong>? Just reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 6: Custom Wrestling Singlets & Compression Gear',
     sportCategory: 'wrestling',
-    subject: 'NFHS Custom Wrestling Singlets for {{company}} (Factory Direct)',
+    subject: 'NFHS Wrestling Singlets for {{company}} (Direct Factory)',
     htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Cheap singlets ride up, chafe, or fade fast — while big-name distributors charge double and enforce high minimums.',
-      'As a direct sportswear manufacturer, we craft 4-way stretch NFHS-compliant singlets with anti-slip leg grippers straight from our factory — <strong>MOQ 12 pieces</strong> and <strong>2–3 week USA delivery</strong>.',
-      'Want to see a free 3D singlet mockup with <strong>{{company}}</strong>’s logo? Just reply to this email.'
+      'Cheap singlets ride up or fade, while distributors charge double. We manufacture 4-way stretch NFHS singlets with anti-slip grippers factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup with <strong>{{company}}</strong>’s logo? Just reply here.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 7: Factory Direct Team Uniform Packages',
     sportCategory: 'general',
-    subject: 'Save 30–50% on {{company}} Team Uniforms (Direct Factory)',
+    subject: 'Save 30–50% on {{company}} Uniforms (Direct Factory)',
     htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Ordering uniforms through local re-sellers means paying 40%+ extra just for middleman commissions.',
-      'We are a direct custom uniform manufacturer supplying schools and clubs straight from our factory floor — <strong>12-piece minimum order</strong>, free 3D mockups, and <strong>2–3 week delivery to the USA</strong>.',
-      'Can I send a quick factory price comparison and free mockup for <strong>{{company}}</strong>? Simply reply here.'
+      'Ordering through brokers adds 40%+ in hidden markups. We manufacture custom team uniforms directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a quick factory quote and free 3D mockup for <strong>{{company}}</strong>? Just reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 8: Low Minimum Orders (MOQ: 12 Pieces)',
     sportCategory: 'general',
-    subject: 'Only 12-Piece Minimum for {{company}} Custom Uniforms',
+    subject: 'Only 12-piece minimum for {{company}} uniforms',
     htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Most suppliers lock teams into 50–100 piece minimums or charge heavy penalty fees for smaller rosters and fill-in orders.',
-      'We are a direct sportswear manufacturer with a strict <strong>12-piece minimum order</strong> at full wholesale factory rates — custom names, numbers, and <strong>2–3 week USA delivery</strong> included.',
-      'Need uniforms for an upcoming squad at <strong>{{company}}</strong>? Reply here for a free 3D mockup.'
+      'Most suppliers force 50–100 piece minimums or charge penalty fees for small rosters. As a direct manufacturer, our minimum is <strong>only 12 pieces</strong> at factory rates with <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup for <strong>{{company}}</strong>? Simply reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 9: Fast 2-3 Week USA Delivery Guarantee',
     sportCategory: 'general',
-    subject: 'Need {{company}} uniforms in 2–3 weeks? (Direct Manufacturer)',
+    subject: '{{company}} uniforms delivered in 2–3 weeks?',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Waiting 8 to 10 weeks for custom uniforms puts coaches and players in a bind right before opening day.',
-      'We manufacture custom team uniforms directly in our 24/7 facility and ship via express air DDP directly to your USA door in <strong>2 to 3 weeks total</strong> — starting at just <strong>12 pieces</strong>.',
-      'Want a free 3D mockup and delivery timeline for <strong>{{company}}</strong>? Just hit reply.'
+      'Waiting 8–10 weeks for uniforms puts teams in a bind before season start. We manufacture and deliver custom uniforms straight to the USA in <strong>2–3 weeks</strong> — starting at <strong>12 pieces</strong>.',
+      'Open to a free 3D mockup for <strong>{{company}}</strong>? Hit reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 10: Club & League Wholesale Manufacturer Partnership',
     sportCategory: 'general',
-    subject: 'Direct Factory Partnership for {{company}}?',
+    subject: 'Factory partnership for {{company}}?',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Working with inconsistent vendors and high broker markups makes outfitting an entire club expensive and stressful.',
-      'We are a direct sportswear manufacturer offering clubs like <strong>{{company}}</strong> locked-in factory wholesale pricing, exact color matching, <strong>12-piece minimums</strong>, and <strong>2–3 week USA delivery</strong>.',
-      'Open to reviewing a wholesale price list and free 3D mockup? Reply here and I will send it over.'
+      'High vendor markups and late deliveries hurt club budgets. We supply clubs factory-direct with locked-in wholesale pricing, <strong>12-piece MOQ</strong>, and <strong>2–3 week USA delivery</strong>.',
+      'Can I send a wholesale price list and free 3D mockup for <strong>{{company}}</strong>? Just reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 11: Custom Softball & Fastpitch Uniforms',
     sportCategory: 'softball',
-    subject: 'Custom Fastpitch Uniforms for {{company}} — Direct Factory',
+    subject: 'Custom Fastpitch Uniforms for {{company}} (MOQ 12)',
     htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Finding durable fastpitch jerseys and reinforced pants without inflated dealer prices or long wait times shouldn’t be a headache.',
-      'We manufacture custom sublimated softball jerseys, racerbacks, and double-knee pants directly in our factory — <strong>only 12-piece MOQ</strong> and <strong>2–3 week delivery</strong> straight to the USA.',
-      'Would you like a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply to this email.'
+      'Stop overpaying dealers or waiting months for fastpitch gear. We manufacture sublimated softball jerseys & double-knee pants factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 12: Custom American Football & Flag Football Uniforms',
     sportCategory: 'football',
-    subject: 'Custom Football & 7v7 Kits for {{company}} — Factory Direct',
+    subject: 'Custom Football & 7v7 Kits for {{company}} — Direct Factory',
     htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Retail football suppliers charge sky-high markups and often delay deliveries right into preseason.',
-      'As a direct sportswear manufacturer, we produce heavy-duty tackle jerseys and lightweight 7v7 / flag football kits at direct factory prices — <strong>12-piece minimum</strong> and <strong>2–3 week USA delivery</strong>.',
-      'Can I create a free 3D mockup for <strong>{{company}}</strong>? Simply reply with your team colors.'
+      'Retail football suppliers charge huge markups and miss preseason deadlines. We manufacture tackle & 7v7 flag kits directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Can I make a free 3D mockup for <strong>{{company}}</strong>? Reply with your colors.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 13: Custom Volleyball Jerseys & Teamwear',
     sportCategory: 'volleyball',
-    subject: 'Factory-Direct Volleyball Kits for {{company}} (MOQ 12)',
+    subject: 'Factory-direct Volleyball Kits for {{company}} (MOQ 12)',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Stiff fabric, poor fits, and overpriced middleman quotes hold teams back when ordering custom volleyball gear.',
-      'We manufacture 4-way stretch sublimated volleyball jerseys and libero kits directly in our factory — <strong>MOQ is just 12 pieces</strong> with <strong>2–3 week delivery</strong> directly to the USA.',
-      'Want a free 3D mockup and wholesale price list for <strong>{{company}}</strong>? Just reply here.'
+      'Stiff fabric and middleman markups shouldn’t hold <strong>{{company}}</strong> back. We manufacture 4-way stretch volleyball jerseys & libero kits factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup and factory quote? Just reply here.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 14: Custom Ice Hockey Jerseys & Socks',
     sportCategory: 'hockey',
-    subject: 'Custom Ice Hockey Sweaters for {{company}} — Direct Factory',
+    subject: 'Custom Hockey Sweaters for {{company}} — Direct Factory',
     htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Traditional hockey suppliers charge huge markups for tackle-twill sweaters and take 8+ weeks to deliver.',
-      'We are a direct manufacturer producing heavyweight reinforced hockey jerseys and matching socks straight from our factory — <strong>12-piece MOQ</strong> and <strong>2–3 week USA turnaround</strong>.',
-      'Would you like a free 3D mockup and factory quote for <strong>{{company}}</strong>? Reply to this email and we will send it today.'
+      'Traditional hockey vendors take 8+ weeks and charge double. We manufacture heavyweight reinforced hockey jerseys & socks directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
+      'Want a free 3D mockup for <strong>{{company}}</strong>? Reply here.'
     ]),
     isActive: true,
   }
