@@ -32,6 +32,7 @@ const parseExcelFile = (input) => {
     let email = '';
     let name = '';
     let company = '';
+    let sport = '';
 
     // Pass 1: Look by known column header keywords (case-insensitive & stripped)
     for (const key of keys) {
@@ -74,6 +75,15 @@ const parseExcelFile = (input) => {
         normalizedKey === 'school'
       )) {
         company = val;
+      } else if (!sport && (
+        normalizedKey === 'sport' ||
+        normalizedKey === 'sports' ||
+        normalizedKey === 'category' ||
+        normalizedKey === 'niche' ||
+        normalizedKey === 'division' ||
+        normalizedKey === 'league'
+      )) {
+        sport = val;
       }
     }
 
@@ -100,6 +110,7 @@ const parseExcelFile = (input) => {
         email,
         name: name.slice(0, 100),
         company: company.slice(0, 100),
+        sport: sport.slice(0, 60),
         status: 'pending'
       });
     }

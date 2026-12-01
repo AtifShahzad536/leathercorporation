@@ -313,6 +313,7 @@ const DEFAULT_TEMPLATES = [
   },
   {
     name: 'Template 10: Club & League Wholesale Manufacturer Partnership',
+    sportCategory: 'general',
     subject: 'Wholesale Factory Manufacturing Partnership for {{company}}',
     htmlBody: `
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
@@ -343,10 +344,232 @@ const DEFAULT_TEMPLATES = [
 </div>
     `,
     isActive: true,
+  },
+  {
+    name: 'Template 11: Custom Softball & Fastpitch Uniforms',
+    sportCategory: 'softball',
+    subject: 'Factory-Direct Custom Softball & Fastpitch Uniforms for {{company}}',
+    htmlBody: `
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
+  <p>
+    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of custom sublimated fastpitch softball uniforms, racerback jerseys, and fitted softball pants based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We manufacture durable, tournament-ready softball gear directly in our factory for teams like <strong>{{company}}</strong>:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Full-dye sublimated fastpitch jerseys (V-neck, full-button, and sleeveless)</li>
+    <li>Reinforced double-knee softball knickers & compression sliding shorts</li>
+    <li>Low Minimum Order Quantity (MOQ: 12 pieces per style)</li>
+    <li>Free 3D digital mockup and 2 to 3 weeks delivery to the USA</li>
+  </ul>
+  <p>
+    Would you like a complimentary 3D mockup and factory price quote for {{company}}? Simply reply to this email with your team colors or logo.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
+</div>
+    `,
+    isActive: true,
+  },
+  {
+    name: 'Template 12: Custom American Football & Flag Football Uniforms',
+    sportCategory: 'football',
+    subject: 'Direct Manufacturer: Custom Football & Flag Football Kits for {{company}}',
+    htmlBody: `
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello Coach <strong>{{name}}</strong>,</p>
+  <p>
+    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty tackle football and lightweight 7v7 / flag football uniforms based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We supply youth leagues, high schools, and clubs like <strong>{{company}}</strong> directly from our factory floor:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Pro-weight stretch cowl & mesh tackle jerseys and integrated pad pants</li>
+    <li>Lightweight breathable 7v7 & flag football kits with matching shorts</li>
+    <li>Factory direct wholesale pricing with low 12-piece minimum order (MOQ)</li>
+    <li>Free 3D mockup and fast 2 to 3 week delivery across the USA</li>
+  </ul>
+  <p>
+    If you are planning uniforms for {{company}}'s upcoming football season, reply to this email and we will prepare a free 3D mockup for your squad.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
+</div>
+    `,
+    isActive: true,
+  },
+  {
+    name: 'Template 13: Custom Volleyball Jerseys & Teamwear',
+    sportCategory: 'volleyball',
+    subject: 'Factory-Direct Custom Volleyball Uniforms for {{company}}',
+    htmlBody: `
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    I am reaching out from <strong>HAMLO SPORTS</strong>. We are a direct sportswear manufacturer producing custom sublimated volleyball jerseys, libero kits, spandex shorts, and warmup pullovers.
+  </p>
+  <p>
+    We manufacture tailored, ultra-comfortable volleyball teamwear directly for clubs like <strong>{{company}}</strong>:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>4-way stretch moisture-wicking fabric for unrestricted court movement</li>
+    <li>Sleeveless, cap-sleeve, and long-sleeve pro cuts + libero jerseys</li>
+    <li>Low Minimum Order Quantity (MOQ: 12 pieces) at direct factory rates</li>
+    <li>Free 3D digital mockup and 2 to 3 weeks express delivery to the USA</li>
+  </ul>
+  <p>
+    Would you like to see a free 3D design mockup and factory pricing for {{company}}? Just reply to this email with your club colors.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
+</div>
+    `,
+    isActive: true,
+  },
+  {
+    name: 'Template 14: Custom Ice Hockey Jerseys & Socks',
+    sportCategory: 'hockey',
+    subject: 'Factory-Direct Custom Ice Hockey Jerseys & Socks for {{company}}',
+    htmlBody: `
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1e293b; max-width: 600px;">
+  <p style="margin-top: 0;">Hello <strong>{{name}}</strong>,</p>
+  <p>
+    I am contacting you from <strong>HAMLO SPORTS</strong>. We are a direct manufacturer of heavy-duty sublimated and tackle-twill ice hockey jerseys, shells, and knit/sublimated socks based in Sialkot, Pakistan.
+  </p>
+  <p>
+    We manufacture reinforced hockey sweaters directly in our factory for associations and clubs like <strong>{{company}}</strong>:
+  </p>
+  <ul style="margin-top: 4px; padding-left: 20px; color: #334155;">
+    <li>Heavyweight air-knit & pro-mesh hockey fabrics with double elbows & shoulders</li>
+    <li>Fight straps, lace-up collars, and matching sublimated hockey socks</li>
+    <li>Direct factory pricing with low 12-piece minimum order quantity (MOQ)</li>
+    <li>Free 3D mockup and fast 2 to 3 week delivery across the USA</li>
+  </ul>
+  <p>
+    If {{company}} needs jerseys or warmups for the upcoming ice season, reply to this email and I will prepare a free 3D mockup and factory quote.
+  </p>
+  <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 14px; line-height: 1.5;">
+    Best regards,<br>
+    <strong style="color: #0f172a;">Atif Shahzad</strong> | Export Director<br>
+    <strong>HAMLO SPORTS</strong> — Factory Direct Sportswear Manufacturer<br>
+    Sialkot, Pakistan<br>
+    Direct WhatsApp: +92 310 5464116<br>
+    Email: sale@hamlosportswear.site
+  </p>
+</div>
+    `,
+    isActive: true,
   }
 ];
 
-// Helper to ensure all 10 templates exist in the database with up-to-date content
+/**
+ * Detects the sport of a lead accurately from explicit sport field, company name, or email domain/handle.
+ * Ensures e.g. Wrestling clubs never receive Soccer templates and Soccer clubs never receive Baseball templates.
+ */
+const detectLeadSport = (entry = {}) => {
+  const explicit = (entry.sport || '').toLowerCase().trim();
+  const text = `${explicit} ${entry.company || ''} ${entry.name || ''} ${entry.email || ''}`.toLowerCase();
+
+  if (/wrestl|singlet|grappling|mat\s*club/.test(text)) return 'wrestling';
+  if (/lacrosse|\blax\b/.test(text)) return 'lacrosse';
+  if (/volleyball|\bvbc\b|\bvball\b/.test(text)) return 'volleyball';
+  if (/softball|fastpitch/.test(text)) return 'softball';
+  if (/baseball|little\s*league|slugger|marucci|dirtbag/.test(text)) return 'baseball';
+  if (/basketball|\bhoops\b|\baau\b/.test(text)) return 'basketball';
+  if (/hockey|ice\s*club|skating/.test(text)) return 'hockey';
+
+  if (/soccer|futbol|futsal/.test(text)) return 'soccer';
+  if (/(flag\s*football|pop\s*warner|gridiron|tackle\s*football|nfl\s*flag)/.test(text)) return 'football';
+  if (/football/.test(text)) {
+    if (/\bfc\b|footballclub/.test(text) && !/flag|tackle|pop|youth\s*football/.test(text)) {
+      return 'soccer';
+    }
+    return 'football';
+  }
+
+  if (/\bfc\b|fc\.|fc@|\bsc\b|sc\.|sc@|sc\.org|sc\.com|sporting|\bsurf\b|\brush\b|united\s*(fc|sc|academy)?/.test(text)) {
+    return 'soccer';
+  }
+
+  return 'general';
+};
+
+/**
+ * Resolves the sport category of an EmailTemplate (from stored sportCategory or title/subject).
+ */
+const getTemplateSport = (tpl = {}) => {
+  if (tpl.sportCategory && tpl.sportCategory !== 'general') return tpl.sportCategory.toLowerCase();
+  const meta = `${tpl.name || ''} ${tpl.subject || ''}`.toLowerCase();
+  if (/wrestl|singlet/.test(meta)) return 'wrestling';
+  if (/lacrosse/.test(meta)) return 'lacrosse';
+  if (/volleyball/.test(meta)) return 'volleyball';
+  if (/softball|fastpitch/.test(meta)) return 'softball';
+  if (/baseball/.test(meta)) return 'baseball';
+  if (/basketball/.test(meta)) return 'basketball';
+  if (/hockey/.test(meta)) return 'hockey';
+  if (/soccer/.test(meta)) return 'soccer';
+  if (/football/.test(meta)) return 'football';
+  return 'general';
+};
+
+/**
+ * Selects the exact sport-matched template for a lead.
+ * - If the lead's sport is identified (e.g. 'wrestling', 'soccer', 'softball'), strictly returns that sport's template (or falls back to 'general' — NEVER another sport!).
+ * - If the lead is 'general' (multi-sport / athletic dept), rotates strictly across 'general' templates.
+ */
+const selectTemplateForLead = (entry, templates, rotationOffset = 0) => {
+  const leadSport = detectLeadSport(entry);
+
+  if (leadSport !== 'general') {
+    const sportMatches = templates.filter(t => getTemplateSport(t) === leadSport);
+    if (sportMatches.length > 0) {
+      return {
+        template: sportMatches[rotationOffset % sportMatches.length],
+        detectedSport: leadSport,
+        matchType: 'exact_sport',
+      };
+    }
+    const generalTemplates = templates.filter(t => getTemplateSport(t) === 'general');
+    if (generalTemplates.length > 0) {
+      return {
+        template: generalTemplates[rotationOffset % generalTemplates.length],
+        detectedSport: leadSport,
+        matchType: 'general_fallback',
+      };
+    }
+  }
+
+  const generalTemplates = templates.filter(t => getTemplateSport(t) === 'general');
+  const pool = generalTemplates.length > 0 ? generalTemplates : templates;
+  return {
+    template: pool[rotationOffset % pool.length],
+    detectedSport: leadSport,
+    matchType: 'general_rotation',
+  };
+};
+
+// Helper to ensure all sport-matched templates exist in the database with up-to-date content
 const ensureDefaultTemplates = async () => {
   try {
     // 1. Remove old/deprecated $500 templates, legacy templates, or previous formatted versions
@@ -367,11 +590,12 @@ const ensureDefaultTemplates = async () => {
       ]
     });
 
-    // 2. Upsert each clean, URL-free manufacturer template
+    // 2. Upsert each clean, URL-free, sport-matched manufacturer template
     for (const t of DEFAULT_TEMPLATES) {
+      const sportCat = t.sportCategory || getTemplateSport(t);
       await EmailTemplate.findOneAndUpdate(
         { name: t.name },
-        { $set: { subject: t.subject, htmlBody: t.htmlBody, isActive: true } },
+        { $set: { subject: t.subject, htmlBody: t.htmlBody, sportCategory: sportCat, isActive: true } },
         { upsert: true, new: true }
       );
     }
@@ -540,19 +764,14 @@ const sendDailyEmails = async (options = {}) => {
         const senderConfig = channel === 'hostinger' ? hostingerConfig : gmailConfig;
         const transporter = channel === 'hostinger' ? hostingerTransporter : gmailTransporter;
 
-        let templateIndex = (i % templates.length);
+        let rotationOffset = i;
         if (targetLimit === 1) {
-          const lastLog = await EmailLog.findOne().sort({ createdAt: -1 });
-          if (lastLog && lastLog.templateId) {
-            const prevIdx = templates.findIndex(t => String(t._id) === String(lastLog.templateId));
-            if (prevIdx !== -1) {
-              templateIndex = (prevIdx + 1) % templates.length;
-            }
-          }
+          const totalLogs = await EmailLog.countDocuments();
+          rotationOffset = totalLogs;
         }
-        const template = templates[templateIndex];
+        const { template, detectedSport, matchType } = selectTemplateForLead(entry, templates, rotationOffset);
 
-        addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] Preparing: ${entry.email} (Template: "${template.name}")`, channel);
+        addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] [SPORT: ${detectedSport.toUpperCase()}] Preparing: ${entry.email} (${entry.company || 'Club'}) → "${template.name}"`, channel);
 
         let effectiveChannel = channel;
         let effectiveSenderConfig = senderConfig;
@@ -757,6 +976,8 @@ module.exports = {
   startEmailCron, 
   sendDailyEmails, 
   ensureDefaultTemplates, 
+  detectLeadSport,
+  selectTemplateForLead,
   getLiveExecutionState,
   clearLiveExecutionLogs,
   addLiveLog,

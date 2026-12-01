@@ -637,7 +637,7 @@ export default function EmailLeadsPage() {
                 Email Marketing & Leads Management
               </h1>
               <p className="text-xs text-slate-500 font-medium">
-                Dual Dispatch Engine • Hostinger (12/day) + Gmail (12/day) = 24 Leads/Day • 10 Pro Templates
+                Dual Dispatch Engine • Hostinger (12/day) + Gmail (12/day) = 24 Leads/Day • Sport-Matched Templates
               </p>
             </div>
           </div>
@@ -751,7 +751,7 @@ export default function EmailLeadsPage() {
                   Next Automated Dual Batch Dispatch (24 Leads)
                 </h3>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                  Rozana Subha <strong>24 leads</strong> ko automatically emails dispatch hoti hain: 12 leads via Hostinger + 12 leads via Gmail alternating 10 pro marketing templates.
+                  Rozana Subha <strong>24 leads</strong> ko automatically emails dispatch hoti hain: 12 leads via Hostinger + 12 leads via Gmail har club ke apnay exact sport ke mutabiq template ke sath.
                 </p>
               </div>
 

@@ -4,6 +4,7 @@ const emailEntrySchema = new mongoose.Schema({
   email: { type: String, required: true },
   name: { type: String, default: '' },
   company: { type: String, default: '' },
+  sport: { type: String, default: '' },
   status: { type: String, enum: ['pending', 'sent', 'failed', 'skipped'], default: 'pending' },
   sentAt: Date,
   senderEmail: String,
