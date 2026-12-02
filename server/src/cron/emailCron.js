@@ -2,7 +2,10 @@ const cron = require('node-cron');
 const EmailList = require('../models/EmailList');
 const EmailTemplate = require('../models/EmailTemplate');
 const EmailLog = require('../models/EmailLog');
+const SiteSetting = require('../models/SiteSetting');
 const { getDynamicTransporter, SENDER_ACCOUNTS } = require('../config/email');
+
+const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
 // Dual Channel Quotas: 12 from Hostinger + 12 from Gmail = 24 Leads / Day
 const HOSTINGER_QUOTA = parseInt(process.env.HOSTINGER_BATCH_SIZE || '12', 10);
@@ -335,8 +338,87 @@ const clearLiveExecutionLogs = () => {
   return true;
 };
 
+/**
+ * Picks a diverse, mixed-sport batch of pending leads (round-robin across all sports in the queue)
+ * so daily sends NEVER hit 12 or 24 clubs of the same sport (e.g. Softball/Baseball) consecutively.
+ */
+const pickDiversifiedLeads = (pendingPool, count, recentSports = []) => {
+  if (!pendingPool || pendingPool.length === 0 || count <= 0) return [];
+
+  const buckets = new Map();
+  for (const entry of pendingPool) {
+    const sport = detectLeadSport(entry);
+    if (!buckets.has(sport)) buckets.set(sport, []);
+    buckets.get(sport).push(entry);
+  }
+
+  // Order sport buckets so sports NOT sent recently go first, keeping maximum variety
+  const allSports = Array.from(buckets.keys());
+  const preferredOrder = [
+    ...allSports.filter(s => !recentSports.includes(s)),
+    ...recentSports.filter((s, idx, arr) => buckets.has(s) && arr.indexOf(s) === idx),
+  ];
+
+  const selected = [];
+  const cursors = new Map(preferredOrder.map(s => [s, 0]));
+
+  while (selected.length < count) {
+    let addedInRound = false;
+    for (const sport of preferredOrder) {
+      if (selected.length >= count) break;
+      const list = buckets.get(sport) || [];
+      const idx = cursors.get(sport) || 0;
+      if (idx < list.length) {
+        selected.push(list[idx]);
+        cursors.set(sport, idx + 1);
+        addedInRound = true;
+      }
+    }
+    if (!addedInRound) break;
+  }
+
+  return selected;
+};
+
 const sendDailyEmails = async (options = {}) => {
   const sessionStart = new Date();
+  const lockKey = 'email_dispatch_lock';
+  const lockOwner = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+  const lockTtlMs = 90000; // 90 seconds mutex TTL so stale locks auto-expire
+
+  // Acquire distributed MongoDB mutex lock to prevent concurrent cron / browser double-triggers
+  try {
+    const now = new Date();
+    const expiredBefore = new Date(now.getTime() - lockTtlMs);
+    await SiteSetting.findOneAndUpdate(
+      { key: lockKey },
+      { $setOnInsert: { key: lockKey, value: { lockedAt: null, owner: null } } },
+      { upsert: true }
+    );
+    const acquired = await SiteSetting.findOneAndUpdate(
+      {
+        key: lockKey,
+        $or: [
+          { 'value.owner': null },
+          { 'value.lockedAt': { $lt: expiredBefore } },
+          { 'value.lockedAt': null },
+        ],
+      },
+      { $set: { value: { lockedAt: now, owner: lockOwner } } },
+      { new: true }
+    );
+    if (!acquired) {
+      addLiveLog('🔒 [LOCKED] Another dispatch session is currently active. Skipping duplicate trigger to prevent over-sending.', 'warn');
+      return {
+        success: false,
+        locked: true,
+        message: 'Dispatch already running in another process. Duplicate trigger blocked safely.',
+      };
+    }
+  } catch (lockErr) {
+    console.warn('[DISPATCH LOCK WARNING]:', lockErr.message);
+  }
+
   liveExecutionState.isRunning = true;
   liveExecutionState.startTime = sessionStart.toISOString();
   liveExecutionState.completedTime = null;
@@ -344,54 +426,13 @@ const sendDailyEmails = async (options = {}) => {
   liveExecutionState.sent = 0;
   liveExecutionState.failed = 0;
 
-  const targetLimit = parseInt(options.limit || process.env.DISPATCH_BATCH_SIZE || '24', 10);
+  const requestedLimit = parseInt(options.limit || process.env.DISPATCH_BATCH_SIZE || String(TOTAL_DAILY_BATCH), 10);
 
-  addLiveLog(`🚀 [DUAL-ENGINE] Initialized automated dispatch run at ${sessionStart.toLocaleTimeString('en-US')}`, 'info');
-  addLiveLog(`Dispatch Batch Size: ${targetLimit} leads (${Math.round(targetLimit / 2)} Hostinger + ${Math.round(targetLimit / 2)} Gmail • Parallel Concurrency Mode)`, 'info');
+  addLiveLog(`🚀 [DUAL-ENGINE] Initialized dispatch run at ${sessionStart.toLocaleTimeString('en-US')}`, 'info');
 
   try {
-    // 1. Find the first active list that has pending emails
-    addLiveLog('🔍 Scanning MongoDB for active lead batches with pending contacts...', 'info');
-    const activeList = await EmailList.findOne({ status: 'active', pendingCount: { $gt: 0 } });
-
-    if (!activeList) {
-      addLiveLog('⚠️ No active lead batches with pending leads found! Status: NEEDS LEADS LIST', 'warn');
-      liveExecutionState.isRunning = false;
-      return { success: false, message: 'All email lists completed or none active. Please upload a new leads list.' };
-    }
-
-    addLiveLog(`📁 Active Lead Batch Selected: "${activeList.fileName}" (${activeList.pendingCount} pending leads in list)`, 'info');
-
-    // 2. Ensure active templates exist (at least 10)
-    await ensureDefaultTemplates();
-    let templates = await EmailTemplate.find({ isActive: true });
-
-    if (templates.length === 0) {
-      addLiveLog('❌ No active email templates found in database!', 'error');
-      liveExecutionState.isRunning = false;
-      return { success: false, message: 'No active email templates found.' };
-    }
-
-    addLiveLog(`✨ Active Templates Synced: ${templates.length} alternating pro templates loaded`, 'info');
-
-    // 3. Pick next batch of pending emails (e.g. 12 leads per fast batch to prevent Vercel 504 timeouts)
-    const pendingEmails = activeList.emails
-      .filter(e => e.status === 'pending')
-      .slice(0, targetLimit);
-
-    if (pendingEmails.length === 0) {
-      activeList.recalcCounts();
-      await activeList.save();
-      addLiveLog(`⚠️ List "${activeList.fileName}" has 0 pending emails to send.`, 'warn');
-      liveExecutionState.isRunning = false;
-      return { success: false, message: `List "${activeList.fileName}" has no pending leads.` };
-    }
-
-    liveExecutionState.total = pendingEmails.length;
-    addLiveLog(`⚡ Queued ${pendingEmails.length} leads for current dispatch cycle`, 'info');
-
-    // 4. Create Nodemailer transporters from dynamic DB / env settings
-    addLiveLog('🔌 Verifying SMTP / OAuth channels...', 'info');
+    // 1. Verify transporters first so we know which channels are active
+    addLiveLog('🔌 Verifying SMTP / OAuth channels & Daily Quota...', 'info');
     const { transporter: hostingerTransporter, config: hostingerConfig } = await getDynamicTransporter('hostinger');
     const { transporter: gmailTransporter, config: gmailConfig } = await getDynamicTransporter('gmail');
 
@@ -404,6 +445,142 @@ const sendDailyEmails = async (options = {}) => {
       return { success: false, message: 'No email channels connected. Please connect Hostinger or Gmail in Admin Panel.' };
     }
 
+    // 2. STRICT DAILY PER-CHANNEL QUOTA CHECK (12 Hostinger + 12 Gmail = 24 Max/Day)
+    const todayStart = new Date();
+    todayStart.setUTCHours(0, 0, 0, 0);
+
+    const [hostingerSentToday, gmailSentToday] = await Promise.all([
+      EmailLog.countDocuments({ status: 'sent', senderChannel: 'hostinger', createdAt: { $gte: todayStart } }),
+      EmailLog.countDocuments({ status: 'sent', senderChannel: 'gmail', createdAt: { $gte: todayStart } }),
+    ]);
+
+    const hostingerRemaining = hostingerReady ? Math.max(0, HOSTINGER_QUOTA - hostingerSentToday) : 0;
+    const gmailRemaining = gmailReady ? Math.max(0, GMAIL_QUOTA - gmailSentToday) : 0;
+    const totalRemainingToday = hostingerRemaining + gmailRemaining;
+
+    addLiveLog(
+      `🛡️ Daily Quota Status: Hostinger ${hostingerSentToday}/${HOSTINGER_QUOTA} (${hostingerRemaining} left) • Gmail ${gmailSentToday}/${GMAIL_QUOTA} (${gmailRemaining} left)`,
+      totalRemainingToday > 0 ? 'info' : 'warn'
+    );
+
+    if (totalRemainingToday <= 0) {
+      addLiveLog(`🛑 [QUOTA CAP REACHED] Already sent ${hostingerSentToday} Hostinger + ${gmailSentToday} Gmail today. Halting to prevent account block!`, 'warn');
+      liveExecutionState.isRunning = false;
+      return {
+        success: false,
+        quotaReached: true,
+        hostingerSentToday,
+        gmailSentToday,
+        message: `Daily safe quota already reached (${hostingerSentToday}/${HOSTINGER_QUOTA} Hostinger + ${gmailSentToday}/${GMAIL_QUOTA} Gmail = ${hostingerSentToday + gmailSentToday} sent today). Resets tomorrow at 00:00 UTC.`,
+      };
+    }
+
+    // Build exact channel schedule capped strictly to remaining daily quota
+    let targetCount = Math.min(requestedLimit, totalRemainingToday);
+    const channelSchedule = [];
+
+    if (options.channel === 'hostinger') {
+      if (hostingerRemaining <= 0) {
+        liveExecutionState.isRunning = false;
+        return { success: false, quotaReached: true, message: `Hostinger daily quota reached (${hostingerSentToday}/${HOSTINGER_QUOTA}).` };
+      }
+      for (let k = 0; k < Math.min(targetCount, hostingerRemaining); k++) channelSchedule.push('hostinger');
+    } else if (options.channel === 'gmail') {
+      if (gmailRemaining <= 0) {
+        liveExecutionState.isRunning = false;
+        return { success: false, quotaReached: true, message: `Gmail daily quota reached (${gmailSentToday}/${GMAIL_QUOTA}).` };
+      }
+      for (let k = 0; k < Math.min(targetCount, gmailRemaining); k++) channelSchedule.push('gmail');
+    } else {
+      // Interleave Hostinger & Gmail strictly within each channel's remaining quota
+      let hLeft = hostingerRemaining;
+      let gLeft = gmailRemaining;
+      // If limit === 1, pick whichever channel has more remaining quota (or alternate vs last sent)
+      let preferHostingerFirst = hLeft >= gLeft;
+      if (targetCount === 1 && hLeft > 0 && gLeft > 0) {
+        const lastSentLog = await EmailLog.findOne({ status: 'sent' }).sort({ createdAt: -1 });
+        if (lastSentLog?.senderChannel === 'hostinger') preferHostingerFirst = false;
+      }
+
+      let turn = preferHostingerFirst ? 0 : 1;
+      while (channelSchedule.length < targetCount && (hLeft > 0 || gLeft > 0)) {
+        if (turn % 2 === 0 && hLeft > 0) {
+          channelSchedule.push('hostinger');
+          hLeft--;
+        } else if (turn % 2 === 1 && gLeft > 0) {
+          channelSchedule.push('gmail');
+          gLeft--;
+        } else if (hLeft > 0) {
+          channelSchedule.push('hostinger');
+          hLeft--;
+        } else if (gLeft > 0) {
+          channelSchedule.push('gmail');
+          gLeft--;
+        }
+        turn++;
+      }
+    }
+
+    targetCount = channelSchedule.length;
+
+    // 3. Find first active list with pending leads
+    addLiveLog('🔍 Scanning MongoDB for active lead batches with pending contacts...', 'info');
+    const activeList = await EmailList.findOne({ status: 'active', pendingCount: { $gt: 0 } });
+
+    if (!activeList) {
+      addLiveLog('⚠️ No active lead batches with pending leads found! Status: NEEDS LEADS LIST', 'warn');
+      liveExecutionState.isRunning = false;
+      return { success: false, message: 'All email lists completed or none active. Please upload a new leads list.' };
+    }
+
+    addLiveLog(`📁 Active Lead Batch Selected: "${activeList.fileName}" (${activeList.pendingCount} pending leads in list)`, 'info');
+
+    // 4. Ensure active sport-matched templates exist
+    await ensureDefaultTemplates();
+    let templates = await EmailTemplate.find({ isActive: true });
+
+    if (templates.length === 0) {
+      addLiveLog('❌ No active email templates found in database!', 'error');
+      liveExecutionState.isRunning = false;
+      return { success: false, message: 'No active email templates found.' };
+    }
+
+    // 5. Look at last 6 sent emails so single-mode & round-robin avoid repeating the same sport consecutively
+    const recentLogs = await EmailLog.find({ status: 'sent' }).sort({ createdAt: -1 }).limit(6);
+    const recentSports = recentLogs.map(log => {
+      const tMeta = log.templateName || '';
+      if (/wrestl/i.test(tMeta)) return 'wrestling';
+      if (/soccer/i.test(tMeta)) return 'soccer';
+      if (/softball|fastpitch/i.test(tMeta)) return 'softball';
+      if (/baseball/i.test(tMeta)) return 'baseball';
+      if (/basketball/i.test(tMeta)) return 'basketball';
+      if (/lacrosse/i.test(tMeta)) return 'lacrosse';
+      if (/football/i.test(tMeta)) return 'football';
+      if (/volleyball/i.test(tMeta)) return 'volleyball';
+      if (/hockey/i.test(tMeta)) return 'hockey';
+      return 'general';
+    });
+
+    // 6. Pick DIVERSIFIED mixed-sport batch (never all baseball or all softball!)
+    const allPending = activeList.emails.filter(e => e.status === 'pending');
+    const pendingEmails = pickDiversifiedLeads(allPending, targetCount, recentSports);
+
+    if (pendingEmails.length === 0) {
+      activeList.recalcCounts();
+      await activeList.save();
+      addLiveLog(`⚠️ List "${activeList.fileName}" has 0 pending emails to send.`, 'warn');
+      liveExecutionState.isRunning = false;
+      return { success: false, message: `List "${activeList.fileName}" has no pending leads.` };
+    }
+
+    const sportMixSummary = pendingEmails.reduce((acc, e) => {
+      const s = detectLeadSport(e);
+      acc[s] = (acc[s] || 0) + 1;
+      return acc;
+    }, {});
+
+    liveExecutionState.total = pendingEmails.length;
+    addLiveLog(`🎯 Mixed Sport Selection (${pendingEmails.length} leads): ${Object.entries(sportMixSummary).map(([k, v]) => `${k}:${v}`).join(' • ')}`, 'info');
     addLiveLog(`  • Channel 1 [HOSTINGER]: ${hostingerConfig.user} (${hostingerReady ? 'CONNECTED ✓' : 'OFFLINE'})`, hostingerReady ? 'hostinger' : 'warn');
     addLiveLog(`  • Channel 2 [GMAIL]: ${gmailConfig.user} (${gmailReady ? 'CONNECTED ✓' : 'OFFLINE'})`, gmailReady ? 'gmail' : 'warn');
 
@@ -412,183 +589,129 @@ const sendDailyEmails = async (options = {}) => {
     let gmailSent = 0;
     let gmailFailed = 0;
 
-    // 5. Partition and send emails in parallel chunks of 6 concurrent sends (super fast dual throughput)
-    const CHUNK_SIZE = 6;
-    const deadline = Date.now() + 12000; // 12 seconds safety window for 24 emails (takes ~3s total)
+    // 7. Sequential paced dispatch (1 by 1 — NO burst connections & NO Mongoose parallel .save() collisions!)
+    const deadline = Date.now() + 50000; // 50s safe ceiling within Vercel 60s maxDuration
 
-    for (let offset = 0; offset < pendingEmails.length; offset += CHUNK_SIZE) {
+    for (let i = 0; i < pendingEmails.length; i++) {
       if (Date.now() >= deadline) {
-        addLiveLog(`⏱️ Vercel execution window safeguard triggered. Successfully concluded batch cycle with ${hostingerSent + gmailSent} leads dispatched.`, 'info');
+        addLiveLog(`⏱️ Vercel execution window safeguard triggered at ${i}/${pendingEmails.length}. Concluded cleanly with ${hostingerSent + gmailSent} leads dispatched.`, 'info');
         break;
       }
-      const chunk = pendingEmails.slice(offset, offset + CHUNK_SIZE);
-      await Promise.all(chunk.map(async (entry, chunkIdx) => {
-        const i = offset + chunkIdx;
-        liveExecutionState.currentLead = entry.email;
 
-        // Alternate channels when both ready: even index -> Hostinger, odd index -> Gmail
-        let channel = 'hostinger';
-        if (hostingerReady && gmailReady) {
-          if (options.channel) {
-            channel = options.channel;
-          } else if (targetLimit === 1) {
-            const lastLog = await EmailLog.findOne().sort({ createdAt: -1 });
-            channel = (lastLog && lastLog.senderChannel === 'hostinger') ? 'gmail' : 'hostinger';
-          } else {
-            channel = (i % 2 === 0) ? 'hostinger' : 'gmail';
+      const entry = pendingEmails[i];
+      const channel = channelSchedule[i];
+      liveExecutionState.currentLead = entry.email;
+
+      const senderConfig = channel === 'hostinger' ? hostingerConfig : gmailConfig;
+      const transporter = channel === 'hostinger' ? hostingerTransporter : gmailTransporter;
+
+      const rotationOffset = recentLogs.length + i;
+      const { template, detectedSport } = selectTemplateForLead(entry, templates, rotationOffset);
+
+      addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] [SPORT: ${detectedSport.toUpperCase()}] Preparing: ${entry.email} (${entry.company || 'Club'}) → "${template.name}"`, channel);
+
+      let html = template.htmlBody
+        .replace(/{{name}}/gi, entry.name || 'Team Director')
+        .replace(/{{email}}/gi, entry.email)
+        .replace(/{{company}}/gi, entry.company || 'Athletic Program');
+
+      let subject = template.subject
+        .replace(/{{name}}/gi, entry.name || 'Team Director')
+        .replace(/{{company}}/gi, entry.company || 'Athletic Program');
+
+      try {
+        await transporter.sendMail({
+          from: senderConfig.from,
+          replyTo: senderConfig.replyTo,
+          to: entry.email,
+          subject,
+          html,
+        });
+
+        // Atomically update lead status in MongoDB
+        await EmailList.updateOne(
+          { _id: activeList._id, 'emails._id': entry._id },
+          {
+            $set: {
+              'emails.$.status': 'sent',
+              'emails.$.sentAt': new Date(),
+              'emails.$.templateUsed': template.name,
+              'emails.$.senderEmail': senderConfig.user,
+              'emails.$.senderChannel': channel,
+            },
+            $inc: { sentCount: 1, pendingCount: -1 }
           }
-        } else if (hostingerReady && !gmailReady) {
-          channel = 'hostinger';
-        } else if (!hostingerReady && gmailReady) {
-          channel = 'gmail';
+        );
+
+        await EmailLog.create({
+          to: entry.email,
+          from: senderConfig.user,
+          senderChannel: channel,
+          subject,
+          templateId: template._id,
+          templateName: template.name,
+          status: 'sent',
+          listId: activeList._id,
+        });
+
+        // Atomic non-blocking template counter increment (eliminates Mongoose parallel save errors)
+        await EmailTemplate.updateOne({ _id: template._id }, { $inc: { sendCount: 1 } }).catch(() => {});
+
+        if (channel === 'hostinger') {
+          hostingerSent++;
+        } else {
+          gmailSent++;
         }
 
-        const senderConfig = channel === 'hostinger' ? hostingerConfig : gmailConfig;
-        const transporter = channel === 'hostinger' ? hostingerTransporter : gmailTransporter;
+        liveExecutionState.processed = liveExecutionState.processed + 1;
+        liveExecutionState.sent = hostingerSent + gmailSent;
 
-        let rotationOffset = i;
-        if (targetLimit === 1) {
-          const totalLogs = await EmailLog.countDocuments();
-          rotationOffset = totalLogs;
+        addLiveLog(`  ✅ [${channel.toUpperCase()}] DELIVERED to ${entry.email} via ${senderConfig.user} (250 OK)`, 'success', { lead: entry.email, channel });
+      } catch (sendError) {
+        if (channel === 'hostinger') {
+          hostingerFailed++;
+        } else {
+          gmailFailed++;
         }
-        const { template, detectedSport, matchType } = selectTemplateForLead(entry, templates, rotationOffset);
 
-        addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] [SPORT: ${detectedSport.toUpperCase()}] Preparing: ${entry.email} (${entry.company || 'Club'}) → "${template.name}"`, channel);
-
-        let effectiveChannel = channel;
-        let effectiveSenderConfig = senderConfig;
-        let effectiveTransporter = transporter;
-
-        try {
-          let html = template.htmlBody
-            .replace(/{{name}}/gi, entry.name || 'Team Director')
-            .replace(/{{email}}/gi, entry.email)
-            .replace(/{{company}}/gi, entry.company || 'Athletic Program');
-
-          let subject = template.subject
-            .replace(/{{name}}/gi, entry.name || 'Team Director')
-            .replace(/{{company}}/gi, entry.company || 'Athletic Program');
-
-          let delivered = false;
-          let lastError = null;
-
-          // Try primary channel
-          try {
-            await effectiveTransporter.sendMail({
-              from: effectiveSenderConfig.from,
-              replyTo: effectiveSenderConfig.replyTo,
-              to: entry.email,
-              subject,
-              html,
-            });
-            delivered = true;
-          } catch (primaryErr) {
-            lastError = primaryErr;
-            // Smart fallback: If Gmail fails (e.g. Gmail API disabled or OAuth expired), auto-route via Hostinger!
-            if (effectiveChannel === 'gmail' && hostingerReady) {
-              addLiveLog(`  ⚠️ [GMAIL RE-ROUTE] ${primaryErr.message}. Automatically routing via Hostinger for ${entry.email}...`, 'warn');
-              try {
-                effectiveChannel = 'hostinger';
-                effectiveSenderConfig = hostingerConfig;
-                effectiveTransporter = hostingerTransporter;
-                await effectiveTransporter.sendMail({
-                  from: effectiveSenderConfig.from,
-                  replyTo: effectiveSenderConfig.replyTo,
-                  to: entry.email,
-                  subject,
-                  html,
-                });
-                delivered = true;
-              } catch (fallbackErr) {
-                lastError = fallbackErr;
-              }
-            }
+        await EmailList.updateOne(
+          { _id: activeList._id, 'emails._id': entry._id },
+          {
+            $set: {
+              'emails.$.status': 'failed',
+              'emails.$.errorMessage': sendError.message,
+              'emails.$.senderChannel': channel,
+              'emails.$.senderEmail': senderConfig.user,
+            },
+            $inc: { failedCount: 1, pendingCount: -1 }
           }
+        );
 
-          if (!delivered) {
-            throw lastError || new Error('Delivery failed on all channels');
-          }
+        await EmailLog.create({
+          to: entry.email,
+          from: senderConfig.user,
+          senderChannel: channel,
+          subject,
+          templateId: template._id,
+          templateName: template.name,
+          status: 'failed',
+          error: sendError.message,
+          listId: activeList._id,
+        });
 
-          // Atomically update in MongoDB
-          await EmailList.updateOne(
-            { _id: activeList._id, 'emails._id': entry._id },
-            {
-              $set: {
-                'emails.$.status': 'sent',
-                'emails.$.sentAt': new Date(),
-                'emails.$.templateUsed': template.name,
-                'emails.$.senderEmail': effectiveSenderConfig.user,
-                'emails.$.senderChannel': effectiveChannel,
-              },
-              $inc: { sentCount: 1, pendingCount: -1 }
-            }
-          );
+        liveExecutionState.processed = liveExecutionState.processed + 1;
+        liveExecutionState.failed = hostingerFailed + gmailFailed;
 
-          await EmailLog.create({
-            to: entry.email,
-            from: effectiveSenderConfig.user,
-            senderChannel: effectiveChannel,
-            subject,
-            templateId: template._id,
-            templateName: template.name,
-            status: 'sent',
-            listId: activeList._id,
-          });
+        addLiveLog(`  ❌ [${channel.toUpperCase()}] FAILED for ${entry.email}: ${sendError.message}`, 'error', { lead: entry.email, channel, error: sendError.message });
+      }
 
-          template.sendCount = (template.sendCount || 0) + 1;
-          await template.save();
-
-          if (effectiveChannel === 'hostinger') {
-            hostingerSent++;
-          } else {
-            gmailSent++;
-          }
-
-          liveExecutionState.processed = liveExecutionState.processed + 1;
-          liveExecutionState.sent = hostingerSent + gmailSent;
-
-          addLiveLog(`  ✅ [${effectiveChannel.toUpperCase()}] DELIVERED to ${entry.email} via ${effectiveSenderConfig.user} (250 OK)`, 'success', { lead: entry.email, channel: effectiveChannel });
-        } catch (sendError) {
-          if (effectiveChannel === 'hostinger') {
-            hostingerFailed++;
-          } else {
-            gmailFailed++;
-          }
-
-          await EmailList.updateOne(
-            { _id: activeList._id, 'emails._id': entry._id },
-            {
-              $set: {
-                'emails.$.status': 'failed',
-                'emails.$.errorMessage': sendError.message,
-                'emails.$.senderChannel': effectiveChannel,
-                'emails.$.senderEmail': effectiveSenderConfig.user,
-              },
-              $inc: { failedCount: 1, pendingCount: -1 }
-            }
-          );
-
-          await EmailLog.create({
-            to: entry.email,
-            from: effectiveSenderConfig.user,
-            senderChannel: effectiveChannel,
-            subject: template.subject,
-            templateId: template._id,
-            templateName: template.name,
-            status: 'failed',
-            error: sendError.message,
-            listId: activeList._id,
-          });
-
-          liveExecutionState.processed = liveExecutionState.processed + 1;
-          liveExecutionState.failed = hostingerFailed + gmailFailed;
-
-          addLiveLog(`  ❌ [${effectiveChannel.toUpperCase()}] FAILED for ${entry.email}: ${sendError.message}`, 'error', { lead: entry.email, channel: effectiveChannel, error: sendError.message });
-        }
-      }));
+      // Gentle 1.4s pacing between consecutive sends in multi-lead batch mode to avoid burst spam triggers
+      if (i < pendingEmails.length - 1 && Date.now() + 2000 < deadline) {
+        await sleep(1400);
+      }
     }
 
-    // 6. Recalculate counts and sync final state
+    // 8. Recalculate counts and sync final state
     const syncedList = await EmailList.findById(activeList._id);
     if (syncedList) {
       syncedList.recalcCounts();
@@ -601,10 +724,10 @@ const sendDailyEmails = async (options = {}) => {
 
     addLiveLog(`🏁 [DUAL-ENGINE] Batch Cycle Complete!`, 'info');
     addLiveLog(`  📊 Summary: ${totalSent} Sent, ${totalFailed} Failed (Hostinger: ${hostingerSent}, Gmail: ${gmailSent})`, totalSent > 0 ? 'success' : 'warn');
-    addLiveLog(`  📈 List "${activeList.fileName}" Progress: ${activeList.sentCount}/${activeList.totalEmails} total leads completed`, 'info');
+    addLiveLog(`  📈 Today Total: Hostinger ${hostingerSentToday + hostingerSent}/${HOSTINGER_QUOTA} • Gmail ${gmailSentToday + gmailSent}/${GMAIL_QUOTA}`, 'info');
 
-    // 7. Check if list is completed and if any other active list exists
-    if (activeList.status === 'completed') {
+    // 9. Check if list is completed and if any other active list exists
+    if (syncedList?.status === 'completed') {
       const nextActive = await EmailList.findOne({ status: 'active', pendingCount: { $gt: 0 } });
       if (!nextActive) {
         addLiveLog('🚨 ALERT: ALL LEADS IN BATCH COMPLETED! Please upload new leads Excel file.', 'warn');
@@ -624,25 +747,34 @@ const sendDailyEmails = async (options = {}) => {
         sent: hostingerSent,
         failed: hostingerFailed,
         quota: HOSTINGER_QUOTA,
+        sentToday: hostingerSentToday + hostingerSent,
         email: hostingerConfig.user,
       },
       gmail: {
         sent: gmailSent,
         failed: gmailFailed,
         quota: GMAIL_QUOTA,
+        sentToday: gmailSentToday + gmailSent,
         email: gmailConfig.user,
       },
+      sportMix: sportMixSummary,
       listName: activeList.fileName,
       lead: pendingEmails[0]?.email,
       channel: hostingerSent > 0 ? 'hostinger' : (gmailSent > 0 ? 'gmail' : 'unknown'),
-      remainingPending: activeList.pendingCount,
-      message: `Dual batch processed: ${hostingerSent} sent via Hostinger (${hostingerConfig.user}), ${gmailSent} sent via Gmail (${gmailConfig.user}). Total: ${totalSent} sent, ${totalFailed} failed.`,
+      remainingPending: syncedList ? syncedList.pendingCount : activeList.pendingCount,
+      message: `Dispatched ${totalSent} mixed-sport leads (Hostinger: ${hostingerSent}, Gmail: ${gmailSent}). Today: ${hostingerSentToday + hostingerSent}/${HOSTINGER_QUOTA} Hostinger + ${gmailSentToday + gmailSent}/${GMAIL_QUOTA} Gmail.`,
     };
   } catch (error) {
     liveExecutionState.isRunning = false;
     addLiveLog(`💥 Fatal Batch Execution Error: ${error.message}`, 'error');
     console.error('[EMAIL CRON] Fatal batch error:', error.message);
     return { success: false, message: error.message };
+  } finally {
+    // Always release distributed lock if owned by this execution
+    await SiteSetting.updateOne(
+      { key: lockKey, 'value.owner': lockOwner },
+      { $set: { value: { lockedAt: null, owner: null } } }
+    ).catch(() => {});
   }
 };
 
@@ -660,6 +792,7 @@ module.exports = {
   ensureDefaultTemplates, 
   detectLeadSport,
   selectTemplateForLead,
+  pickDiversifiedLeads,
   getLiveExecutionState,
   clearLiveExecutionLogs,
   addLiveLog,

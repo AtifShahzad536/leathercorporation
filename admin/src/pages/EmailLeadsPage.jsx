@@ -230,12 +230,14 @@ export default function EmailLeadsPage() {
         totalMs: diff,
       });
 
-      // When timer hits 0 (diff <= 1000 ms), auto-trigger batch execution
+      // Refresh live dashboard when automated 14:00 UTC Vercel Cron runs (no duplicate browser-side fire!)
       const todayStr = now.toISOString().slice(0, 10);
-      if (diff <= 1000 && autoRunEnabled && lastTriggeredDateRef.current !== todayStr) {
+      if (diff <= 1500 && lastTriggeredDateRef.current !== todayStr) {
         lastTriggeredDateRef.current = todayStr;
-        console.log('[AUTO-DISPATCH] ⏰ Daily timer reached 00:00:00! Automatically firing daily 24-lead batch (12 Hostinger + 12 Gmail)...');
-        handleSendBatchNow();
+        setTimeout(() => {
+          fetchData();
+          fetchLiveLogs();
+        }, 4000);
       }
     };
 
@@ -244,9 +246,19 @@ export default function EmailLeadsPage() {
     return () => clearInterval(timerInterval);
   }, [autoRunEnabled]);
 
+  const dailyQuotaReached = Boolean(stats?.dailyQuotaReached || ((stats?.sentToday || 0) >= (stats?.dailyQuota || 24)));
+  const remainingToday = Math.max(0, (stats?.dailyQuota || 24) - (stats?.sentToday || 0));
+
   const handleSendBatchNow = async () => {
+    if (dailyQuotaReached || remainingToday <= 0) {
+      setBatchResult({
+        type: 'error',
+        text: `Daily safe quota already reached (${stats?.sentToday || 24}/24 sent today). Campaign is locked until tomorrow to prevent Gmail/Hostinger blocks.`,
+      });
+      return;
+    }
     if (sendDelaySec > 0) {
-      startThrottledDispatch(24);
+      startThrottledDispatch(remainingToday);
       return;
     }
     setSendingBatch(true);
@@ -254,7 +266,7 @@ export default function EmailLeadsPage() {
     setConsoleExpanded(true);
     fetchLiveLogs();
     try {
-      const res = await api.post('/email/send-batch', { limit: 24 });
+      const res = await api.post('/email/send-batch', { limit: remainingToday });
       setBatchResult({ type: res.data.success ? 'success' : 'error', text: res.data.message });
       fetchData();
       fetchLiveLogs();
@@ -880,26 +892,35 @@ export default function EmailLeadsPage() {
                 <>
                   <button
                     onClick={handleSendBatchNow}
-                    disabled={sendingBatch}
-                    className="w-full py-3.5 px-4 bg-gradient-to-r from-[#F26522] to-orange-600 hover:from-[#d95316] hover:to-orange-700 text-white rounded-xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition cursor-pointer disabled:opacity-50"
+                    disabled={sendingBatch || dailyQuotaReached}
+                    className={`w-full py-3.5 px-4 rounded-xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition ${
+                      dailyQuotaReached
+                        ? 'bg-slate-200 text-slate-500 cursor-not-allowed'
+                        : 'bg-gradient-to-r from-[#F26522] to-orange-600 hover:from-[#d95316] hover:to-orange-700 text-white hover:shadow-lg cursor-pointer disabled:opacity-50'
+                    }`}
                   >
                     {sendingBatch ? (
                       <>
                         <Loader2 size={16} className="animate-spin" />
                         <span>Dispatching...</span>
                       </>
+                    ) : dailyQuotaReached ? (
+                      <>
+                        <ShieldCheck size={16} className="text-emerald-600" />
+                        <span>Daily Quota Full ({stats?.sentToday || 24}/24)</span>
+                      </>
                     ) : (
                       <>
                         <Zap size={16} className="fill-white" />
-                        <span>Start 24 Leads ({sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})</span>
+                        <span>Start {remainingToday} Leads ({sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})</span>
                       </>
                     )}
                   </button>
 
                   <div className="flex items-center justify-between gap-1 text-[10px] text-slate-500 font-medium px-1">
                     <div className="flex items-center gap-1">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-                      <span>12 Hostinger + 12 Gmail</span>
+                      <span className={`w-2 h-2 rounded-full ${dailyQuotaReached ? 'bg-slate-400' : 'bg-emerald-500 animate-ping'}`} />
+                      <span>H:{stats?.hostingerSentToday ?? 0}/12 • G:{stats?.gmailSentToday ?? 0}/12</span>
                     </div>
 
                     <div className="flex items-center gap-1 text-slate-600 font-bold">
@@ -1066,8 +1087,12 @@ export default function EmailLeadsPage() {
             <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Emails Sent Today</span>
             <Send size={18} className="text-[#F26522]" />
           </div>
-          <div className="text-2xl font-black text-slate-900">{stats?.sentToday || 0} / {stats?.dailyQuota || 24}</div>
-          <span className="text-[11px] text-slate-500 mt-1 block">Dual Quota (12 Hostinger + 12 Gmail)</span>
+          <div className={`text-2xl font-black ${dailyQuotaReached ? 'text-emerald-600' : 'text-slate-900'}`}>
+            {stats?.sentToday || 0} / {stats?.dailyQuota || 24}
+          </div>
+          <span className="text-[11px] text-slate-500 mt-1 block">
+            Hostinger: <strong>{stats?.hostingerSentToday ?? 0}/12</strong> • Gmail: <strong>{stats?.gmailSentToday ?? 0}/12</strong>
+          </span>
         </div>
 
         <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs">
@@ -1560,11 +1585,21 @@ export default function EmailLeadsPage() {
                   {pendingCount > 0 && (
                     <button
                       onClick={handleSendBatchNow}
-                      disabled={sendingBatch || throttledActive}
-                      className="px-3.5 py-1.5 bg-[#F26522] hover:bg-[#d95316] text-white rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 shadow cursor-pointer disabled:opacity-50"
+                      disabled={sendingBatch || throttledActive || dailyQuotaReached}
+                      className={`px-3.5 py-1.5 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 shadow transition ${
+                        dailyQuotaReached
+                          ? 'bg-slate-200 text-slate-500 cursor-not-allowed'
+                          : 'bg-[#F26522] hover:bg-[#d95316] text-white cursor-pointer disabled:opacity-50'
+                      }`}
                     >
-                      {sendingBatch || throttledActive ? <Loader2 size={13} className="animate-spin" /> : <Zap size={13} />}
-                      <span>{throttledActive ? 'Dispatching Queue...' : `Send 24 Leads (${sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})`}</span>
+                      {sendingBatch || throttledActive ? <Loader2 size={13} className="animate-spin" /> : dailyQuotaReached ? <ShieldCheck size={13} /> : <Zap size={13} />}
+                      <span>
+                        {dailyQuotaReached
+                          ? `Daily Quota Full (${stats?.sentToday || 24}/24)`
+                          : throttledActive
+                            ? 'Dispatching Queue...'
+                            : `Send ${remainingToday} Leads (${sendDelaySec > 0 ? `${sendDelaySec}s Delay` : 'Instant'})`}
+                      </span>
                     </button>
                   )}
                   <button

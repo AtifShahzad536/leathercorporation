@@ -244,11 +244,22 @@ router.get('/logs', protect, async (req, res) => {
 router.get('/stats', protect, async (req, res) => {
   try {
     const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    today.setUTCHours(0, 0, 0, 0);
 
     const totalSent = await EmailLog.countDocuments({ status: 'sent' });
-    const sentToday = await EmailLog.countDocuments({ status: 'sent', createdAt: { $gte: today } });
+    const [sentToday, hostingerSentToday, gmailSentToday] = await Promise.all([
+      EmailLog.countDocuments({ status: 'sent', createdAt: { $gte: today } }),
+      EmailLog.countDocuments({ status: 'sent', senderChannel: 'hostinger', createdAt: { $gte: today } }),
+      EmailLog.countDocuments({ status: 'sent', senderChannel: 'gmail', createdAt: { $gte: today } }),
+    ]);
     const totalFailed = await EmailLog.countDocuments({ status: 'failed' });
+
+    const hostingerQuota = 12;
+    const gmailQuota = 12;
+    const dailyQuota = hostingerQuota + gmailQuota;
+    const hostingerRemaining = Math.max(0, hostingerQuota - hostingerSentToday);
+    const gmailRemaining = Math.max(0, gmailQuota - gmailSentToday);
+    const dailyQuotaReached = hostingerRemaining === 0 && gmailRemaining === 0;
 
     const activeLists = await EmailList.find({ status: 'active' });
     const totalPending = activeLists.reduce((sum, l) => sum + l.pendingCount, 0);
@@ -272,13 +283,18 @@ router.get('/stats', protect, async (req, res) => {
       data: {
         totalSent,
         sentToday,
+        hostingerSentToday,
+        gmailSentToday,
+        hostingerRemaining,
+        gmailRemaining,
+        dailyQuotaReached,
         totalFailed,
         totalPending,
         needsLeadsList,
         dailySends,
-        dailyQuota: 24,
-        hostingerQuota: 12,
-        gmailQuota: 12,
+        dailyQuota,
+        hostingerQuota,
+        gmailQuota,
         channels: await getActiveChannels(),
         schedule: 'Daily at 9:00 AM EST (USA Morning) • Dual Channels (24 Leads/Day)',
       },
