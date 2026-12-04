@@ -9,7 +9,7 @@ const EmailLog = require('../models/EmailLog');
 const parseExcelFile = require('../utils/parseExcel');
 const SiteSetting = require('../models/SiteSetting');
 const { createTransporter, createTransporterFromConfig, getChannelConfig, SENDER_ACCOUNTS, getActiveChannels, getGmailAccessToken } = require('../config/email');
-const { sendDailyEmails, ensureDefaultTemplates, getLiveExecutionState, clearLiveExecutionLogs, addLiveLog } = require('../cron/emailCron');
+const { sendDailyEmails, ensureDefaultTemplates, getLiveExecutionState, clearLiveExecutionLogs, addLiveLog, htmlToPlainText } = require('../cron/emailCron');
 const { protect } = require('../middleware/auth');
 
 const router = express.Router();
@@ -721,34 +721,26 @@ router.post('/test-send', protect, async (req, res) => {
       });
     }
 
-    let subject = customSubject || `HAMLO SPORTS • ${senderConfig.displayName} Delivery Verification`;
+    let subject = customSubject || `${senderConfig.displayName} Delivery Check`;
     let html = customBody;
+    let text = null;
 
     if (templateId) {
       const tpl = await EmailTemplate.findById(templateId);
       if (tpl) {
-        subject = tpl.subject.replace(/{{name}}/gi, 'Valued Partner').replace(/{{company}}/gi, 'Hamlo Athletic');
-        html = tpl.htmlBody.replace(/{{name}}/gi, 'Valued Partner').replace(/{{email}}/gi, to).replace(/{{company}}/gi, 'Hamlo Athletic');
+        subject = tpl.subject.replace(/{{name}}/gi, 'Alex').replace(/{{company}}/gi, 'Hamlo Athletic');
+        const rendered = tpl.htmlBody
+          .replace(/{{greeting}}/gi, 'Hi Alex,')
+          .replace(/{{name}}/gi, 'Alex')
+          .replace(/{{email}}/gi, to)
+          .replace(/{{company}}/gi, 'Hamlo Athletic');
+        text = htmlToPlainText(rendered);
+        html = null;
       }
     }
 
-    if (!html) {
-      html = `
-        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e2e8f0; border-radius: 8px;">
-          <h2 style="color: #1E1B6E; margin-bottom: 8px;">HAMLO SPORTS • Delivery Verification</h2>
-          <p style="color: #475569; font-size: 14px; line-height: 1.6;">
-            This is a real-time verification email confirming that your <strong>${senderConfig.displayName}</strong> (${senderConfig.user}) is configured and functioning correctly.
-          </p>
-          <div style="background: #f8fafc; padding: 12px; border-left: 4px solid #F26522; margin: 16px 0; font-size: 12px; font-family: monospace;">
-            Channel: ${selectedChannel.toUpperCase()}<br/>
-            Sender Account: ${senderConfig.user}<br/>
-            Gateway: ${senderConfig.host}:${senderConfig.port}<br/>
-            Delivered To: ${to}<br/>
-            Timestamp: ${new Date().toISOString()}
-          </div>
-          <p style="color: #64748b; font-size: 12px;">HAMLO SPORTS • Sialkot, Pakistan • High Performance Custom Teamwear</p>
-        </div>
-      `;
+    if (!html && !text) {
+      text = `Hi there,\n\nThis is a quick test verifying ${senderConfig.displayName} (${senderConfig.user}) is configured cleanly.\n\nBest,\nAtif Shahzad\nHamlo Sportswear`;
     }
 
     const transporter = createTransporterFromConfig(senderConfig);
@@ -758,7 +750,7 @@ router.post('/test-send', protect, async (req, res) => {
       replyTo: senderConfig.replyTo,
       to,
       subject,
-      html,
+      ...(html ? { html } : { text }),
     });
 
     await EmailLog.create({

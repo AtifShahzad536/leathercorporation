@@ -11,8 +11,8 @@ const SENDER_ACCOUNTS = {
     host: process.env.HOSTINGER_SMTP_HOST || 'smtp.hostinger.com',
     port: parseInt(process.env.HOSTINGER_SMTP_PORT || '465', 10),
     secure: String(process.env.HOSTINGER_SMTP_SECURE || 'true') === 'true',
-    from: `"HAMLO SPORTS" <${process.env.HOSTINGER_SMTP_USER || 'sale@hamlosportswear.site'}>`,
-    replyTo: 'sale@hamlosportswear.site',
+    from: `"Atif Shahzad - Hamlo Sportswear" <${process.env.HOSTINGER_SMTP_USER || 'sale@hamlosportswear.site'}>`,
+    replyTo: process.env.HOSTINGER_SMTP_USER || 'sale@hamlosportswear.site',
     dailyQuota: 12,
     authType: 'smtp',
   },
@@ -24,8 +24,8 @@ const SENDER_ACCOUNTS = {
     host: process.env.GMAIL_SMTP_HOST || 'smtp.gmail.com',
     port: parseInt(process.env.GMAIL_SMTP_PORT || '587', 10),
     secure: false,
-    from: `"HAMLO SPORTS" <${process.env.GMAIL_SMTP_USER || 'hamlosportswear@gmail.com'}>`,
-    replyTo: 'sale@hamlosportswear.site',
+    from: `"Atif Shahzad" <${process.env.GMAIL_SMTP_USER || 'hamlosportswear@gmail.com'}>`,
+    replyTo: process.env.GMAIL_SMTP_USER || 'hamlosportswear@gmail.com',
     dailyQuota: 12,
     authType: 'smtp',
   }
@@ -78,16 +78,33 @@ const sendViaGmailRestApi = async ({ user, clientId, clientSecret, refreshToken,
   const accessToken = await getGmailAccessToken(clientId, clientSecret, refreshToken);
 
   const utf8Subject = `=?utf-8?B?${Buffer.from(subject).toString('base64')}?=`;
-  const messageParts = [
-    `From: ${from || `"HAMLO SPORTS" <${user}>`}`,
-    `To: ${to}`,
-    replyTo ? `Reply-To: ${replyTo}` : '',
-    `Subject: ${utf8Subject}`,
-    'MIME-Version: 1.0',
-    'Content-Type: text/html; charset=utf-8',
-    '',
-    html || text || '',
-  ].filter(Boolean).join('\r\n');
+  const includeReplyTo = replyTo && !replyTo.toLowerCase().includes(user.toLowerCase()) ? `Reply-To: ${replyTo}` : '';
+
+  let messageParts;
+  if (text && !html) {
+    // Pure conversational plain-text message (highest inbox deliverability, zero HTML spam triggers)
+    messageParts = [
+      `From: ${from || `"Atif Shahzad" <${user}>`}`,
+      `To: ${to}`,
+      includeReplyTo,
+      `Subject: ${utf8Subject}`,
+      'MIME-Version: 1.0',
+      'Content-Type: text/plain; charset=utf-8',
+      '',
+      text,
+    ].filter((line, idx, arr) => line !== '' || idx === arr.length - 2).join('\r\n');
+  } else {
+    messageParts = [
+      `From: ${from || `"Atif Shahzad" <${user}>`}`,
+      `To: ${to}`,
+      includeReplyTo,
+      `Subject: ${utf8Subject}`,
+      'MIME-Version: 1.0',
+      'Content-Type: text/html; charset=utf-8',
+      '',
+      html || text || '',
+    ].filter((line, idx, arr) => line !== '' || idx === arr.length - 2).join('\r\n');
+  }
 
   const rawBase64Url = Buffer.from(messageParts)
     .toString('base64')
@@ -121,15 +138,16 @@ const saveToHostingerSentFolder = ({ user, pass, to, subject, html, text, from }
   return new Promise((resolve) => {
     try {
       const utf8Subject = `=?utf-8?B?${Buffer.from(subject || '').toString('base64')}?=`;
+      const isPlainOnly = Boolean(text && !html);
       const rawMsg = [
-        `From: ${from || `"HAMLO SPORTS" <${user}>`}`,
+        `From: ${from || `"Atif Shahzad - Hamlo Sportswear" <${user}>`}`,
         `To: ${to}`,
         `Subject: ${utf8Subject}`,
         `Date: ${new Date().toUTCString()}`,
         'MIME-Version: 1.0',
-        'Content-Type: text/html; charset=utf-8',
+        `Content-Type: ${isPlainOnly ? 'text/plain' : 'text/html'}; charset=utf-8`,
         '',
-        html || text || '',
+        isPlainOnly ? text : (html || text || ''),
       ].join('\r\n');
 
       const rawBuffer = Buffer.from(rawMsg, 'utf-8');
@@ -196,11 +214,15 @@ const getChannelConfig = async (channel = 'hostinger') => {
       }
     }
 
+    const senderLabel = channel === 'gmail'
+      ? `"Atif Shahzad" <${resolved.user}>`
+      : `"Atif Shahzad - Hamlo Sportswear" <${resolved.user}>`;
+
     return {
       ...resolved,
       key: channel,
-      from: `"HAMLO SPORTS" <${resolved.user}>`,
-      replyTo: 'sale@hamlosportswear.site',
+      from: senderLabel,
+      replyTo: resolved.user, // Same-domain Reply-To prevents cross-domain phishing / suspicious flags
     };
   } catch (err) {
     console.warn(`[EMAIL CONFIG] Database read warning for ${channel}:`, err.message);

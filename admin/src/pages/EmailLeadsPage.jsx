@@ -2253,10 +2253,11 @@ export default function EmailLeadsPage() {
             </div>
 
             <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-slate-100">
-              <div className="bg-white rounded-xl shadow-xs border border-slate-200 p-2 overflow-hidden">
+              <div className="bg-white rounded-xl shadow-xs border border-slate-200 p-5 text-sm text-slate-800 space-y-3 overflow-hidden">
                 <div 
                   dangerouslySetInnerHTML={{ 
                     __html: previewModalTemplate.htmlBody
+                      .replace(/{{greeting}}/gi, 'Hi Coach John,')
                       .replace(/{{name}}/gi, 'John Coach')
                       .replace(/{{company}}/gi, 'Varsity Athletic Program')
                       .replace(/{{email}}/gi, 'coach@varsity.com')

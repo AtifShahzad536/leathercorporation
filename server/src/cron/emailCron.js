@@ -13,156 +13,189 @@ const GMAIL_QUOTA = parseInt(process.env.GMAIL_BATCH_SIZE || '12', 10);
 const TOTAL_DAILY_BATCH = HOSTINGER_QUOTA + GMAIL_QUOTA; // 24
 const BATCH_SIZE = TOTAL_DAILY_BATCH;
 
-// Ultra-Short 2-3 Line B2B Cold Outreach Templates (No URLs, Direct Pain-Point + Factory Goal)
-const wrapShortEmail = (greeting, bodyParagraphs) => `
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; line-height: 1.5; color: #1e293b; max-width: 560px;">
-  <p style="margin: 0 0 8px 0;">${greeting}</p>
-  ${bodyParagraphs.map(p => `<p style="margin: 0 0 8px 0;">${p}</p>`).join('\n  ')}
-  <p style="margin: 14px 0 0 0; color: #475569; font-size: 13px; line-height: 1.4;">
-    <strong>Atif Shahzad</strong> | HAMLO SPORTS (Direct Manufacturer, Pakistan)<br>
-    WhatsApp: +92 310 5464116 | sale@hamlosportswear.site
-  </p>
-</div>
-`;
+// Conversational, Spam-Safe, Plain-Text First Outreach Templates (Zero links, zero hype words, natural 1-on-1 tone)
+const wrapShortEmail = (bodyParagraphs) => `<p>{{greeting}}</p>
+${bodyParagraphs.map(p => `<p>${p}</p>`).join('\n')}
+<p>Best,<br>Atif Shahzad<br>Hamlo Sportswear</p>`;
+
+const buildPersonalGreeting = (entry = {}, isCoachSport = false) => {
+  const rawName = (entry.name || '').trim();
+  if (rawName && !/^(team\s*director|coach|director|admin|info|contact)$/i.test(rawName)) {
+    const firstName = rawName.split(/\s+/)[0];
+    return isCoachSport ? `Hi Coach ${firstName},` : `Hi ${firstName},`;
+  }
+  const company = (entry.company || '').trim();
+  if (company) {
+    return `Hi ${company} team,`;
+  }
+  return 'Hi there,';
+};
+
+const htmlToPlainText = (html = '') => {
+  return html
+    .replace(/<\/p>/gi, '\n\n')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&rsquo;/g, "'")
+    .replace(/&ndash;/g, '-')
+    .replace(/&mdash;/g, '-')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+};
 
 const DEFAULT_TEMPLATES = [
   {
     name: 'Template 1: Direct Custom Sportswear Manufacturer',
     sportCategory: 'general',
-    subject: 'Direct uniform pricing for {{company}}?',
-    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Still paying 40% middleman markups or waiting 8+ weeks for custom uniforms? We manufacture custom teamwear directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup and price list for <strong>{{company}}</strong>? Just reply here.'
+    subject: 'Quick question about {{company}} uniforms',
+    htmlBody: wrapShortEmail([
+      'I hope your season prep is going smoothly. I oversee custom team apparel manufacturing and wanted to see if {{company}} already has a supplier lined up for upcoming uniforms or warmups.',
+      'We produce custom sublimated team gear directly in our workshop starting at 12 pieces with 2 to 3 week delivery, so programs avoid long lead times and large minimums.',
+      'Happy to put together a sample design or pricing sheet for {{company}} if it would be useful.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 2: Factory-Direct Custom Baseball Uniforms',
     sportCategory: 'baseball',
-    subject: 'Custom Baseball Kits for {{company}} (MOQ 12)',
-    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Domestic baseball suppliers overcharge and delay opening-day gear. We manufacture sublimated jerseys, knickers & cage jackets factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Can I send a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply.'
+    subject: '{{company}} baseball uniforms for the upcoming season',
+    htmlBody: wrapShortEmail([
+      'I hope everything is going well with {{company}}. I run custom baseball apparel manufacturing and wanted to check if you are still finalizing jerseys or pants for the upcoming season.',
+      'We sew and sublimate full-button jerseys, double-knee knickers, and cage jackets directly in-house starting at 12 pieces with a 2 to 3 week turnaround.',
+      'Let me know if you would like to look at sample mockups or a quick quote for your roster.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 3: Custom Basketball Uniforms & Reversible Kits',
     sportCategory: 'basketball',
-    subject: 'Factory-direct Basketball Kits for {{company}}?',
-    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Tired of heavy, peeling jerseys and high dealer markups? We manufacture breathable micro-mesh basketball kits & reversible pinnies factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Open to a free 3D mockup for <strong>{{company}}</strong>? Reply here.'
+    subject: 'Custom basketball uniforms for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope things are going well at {{company}}. I manage custom basketball uniform manufacturing and wanted to reach out ahead of your next roster order.',
+      'We make breathable micro-mesh game kits and reversible practice pinnies directly in our production workshop starting at 12 pieces with 2 to 3 week delivery.',
+      'If you ever want to compare samples or pricing for {{company}}, just reply here.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 4: Custom Soccer Kits & Training Tracksuits',
     sportCategory: 'soccer',
-    subject: 'Direct Factory Soccer Kits for {{company}} (MOQ 12)',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Middleman markups and 6–8 week wait times drain club budgets. We manufacture custom soccer kits & tracksuits directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup for <strong>{{company}}</strong>? Just reply with your colors.'
+    subject: 'Upcoming season kits for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope the season prep is going well. I work with custom soccer apparel production and wanted to check if {{company}} already has a supplier set for upcoming match kits or warmups.',
+      'We make sublimated soccer jerseys, goalkeeper kits, and training tracksuits directly in our workshop starting at 12 pieces with 2 to 3 week delivery.',
+      'Happy to share a couple sample designs or pricing for {{company}} if helpful.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 5: Custom Lacrosse Uniforms & Reversible Pinnies',
     sportCategory: 'lacrosse',
-    subject: 'Tear-resistant Lacrosse Kits for {{company}}',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Thin jerseys tear fast and retail brokers charge double. We manufacture 220 GSM tear-resistant lacrosse uniforms & reversible pinnies factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Can I send a free 3D mockup for <strong>{{company}}</strong>? Just reply.'
+    subject: '{{company}} lacrosse uniforms & pinnies',
+    htmlBody: wrapShortEmail([
+      'I hope your planning for the next lacrosse season is going well. I handle custom lacrosse apparel manufacturing and wanted to connect with {{company}}.',
+      'We produce heavyweight tear-resistant mesh uniforms and reversible tournament pinnies directly in-house starting at 12 pieces with a 2 to 3 week turnaround.',
+      'Let me know if you would like to review fabric specs or sample pricing for your squads.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 6: Custom Wrestling Singlets & Compression Gear',
     sportCategory: 'wrestling',
-    subject: 'NFHS Wrestling Singlets for {{company}} (Direct Factory)',
-    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Cheap singlets ride up or fade, while distributors charge double. We manufacture 4-way stretch NFHS singlets with anti-slip grippers factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup with <strong>{{company}}</strong>’s logo? Just reply here.'
+    subject: 'Custom wrestling singlets for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope training is going strong for {{company}}. I oversee custom wrestling apparel manufacturing and wanted to check if you need singlets or warmups this season.',
+      'We craft 4-way stretch NFHS-compliant singlets with silicone leg grippers directly in our workshop starting at 12 pieces with 2 to 3 week delivery.',
+      'Would you like me to send over sample singlet designs or sizing details for {{company}}?'
     ]),
     isActive: true,
   },
   {
     name: 'Template 7: Factory Direct Team Uniform Packages',
     sportCategory: 'general',
-    subject: 'Save 30–50% on {{company}} Uniforms (Direct Factory)',
-    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Ordering through brokers adds 40%+ in hidden markups. We manufacture custom team uniforms directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a quick factory quote and free 3D mockup for <strong>{{company}}</strong>? Just reply.'
+    subject: '{{company}} team apparel for next season',
+    htmlBody: wrapShortEmail([
+      'I hope you are having a good week. I work directly in custom team uniform manufacturing and wanted to introduce myself to {{company}}.',
+      'We handle full-dye jerseys, shorts, and warmups directly in-house starting around 12 pieces per style with 2 to 3 week delivery across the US.',
+      'Happy to send a few sample mockups or a quick quote whenever you next review team gear.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 8: Low Minimum Orders (MOQ: 12 Pieces)',
     sportCategory: 'general',
-    subject: 'Only 12-piece minimum for {{company}} uniforms',
-    htmlBody: wrapShortEmail('Hi <strong>{{name}}</strong>,', [
-      'Most suppliers force 50–100 piece minimums or charge penalty fees for small rosters. As a direct manufacturer, our minimum is <strong>only 12 pieces</strong> at factory rates with <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup for <strong>{{company}}</strong>? Simply reply.'
+    subject: 'Small-batch custom uniforms (12+ pcs) for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope things are going well with {{company}}. Many coaches tell us it is tough finding suppliers who handle smaller roster orders without steep fees.',
+      'We manufacture custom team uniforms directly in our workshop with orders starting at just 12 pieces and 2 to 3 week delivery, including player names and numbers.',
+      'Let me know if it would help to keep our pricing sheet on file for upcoming teams.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 9: Fast 2-3 Week USA Delivery Guarantee',
     sportCategory: 'general',
-    subject: '{{company}} uniforms delivered in 2–3 weeks?',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Waiting 8–10 weeks for uniforms puts teams in a bind before season start. We manufacture and deliver custom uniforms straight to the USA in <strong>2–3 weeks</strong> — starting at <strong>12 pieces</strong>.',
-      'Open to a free 3D mockup for <strong>{{company}}</strong>? Hit reply.'
+    subject: 'Quick question on {{company}} uniform timeline',
+    htmlBody: wrapShortEmail([
+      'I hope your season schedule is coming together nicely. Waiting 8 to 10 weeks for custom gear can put programs in a tight spot right before opening day.',
+      'We manufacture custom uniforms directly in our workshop and ship air-express to the US in 2 to 3 weeks total, starting at 12 pieces per style.',
+      'Let me know if {{company}} has any upcoming deadlines you want a quick quote for.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 10: Club & League Wholesale Manufacturer Partnership',
     sportCategory: 'general',
-    subject: 'Factory partnership for {{company}}?',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'High vendor markups and late deliveries hurt club budgets. We supply clubs factory-direct with locked-in wholesale pricing, <strong>12-piece MOQ</strong>, and <strong>2–3 week USA delivery</strong>.',
-      'Can I send a wholesale price list and free 3D mockup for <strong>{{company}}</strong>? Just reply.'
+    subject: 'Apparel question for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope your club planning is going well. I manage custom teamwear manufacturing and wanted to see how {{company}} currently sources uniforms across your squads.',
+      'Working directly with our workshop gives clubs consistent color matching, 12-piece minimums, and predictable 2 to 3 week delivery.',
+      'Open to seeing a couple sample designs or pricing for {{company}}?'
     ]),
     isActive: true,
   },
   {
     name: 'Template 11: Custom Softball & Fastpitch Uniforms',
     sportCategory: 'softball',
-    subject: 'Custom Fastpitch Uniforms for {{company}} (MOQ 12)',
-    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Stop overpaying dealers or waiting months for fastpitch gear. We manufacture sublimated softball jerseys & double-knee pants factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup in <strong>{{company}}</strong>’s colors? Just reply.'
+    subject: '{{company}} softball uniforms for upcoming season',
+    htmlBody: wrapShortEmail([
+      'I hope everything is going well with {{company}}. I handle custom fastpitch apparel manufacturing and wanted to check if you are still ordering jerseys or pants for the upcoming schedule.',
+      'We produce sublimated softball jerseys, racerbacks, and reinforced double-knee pants directly in-house starting at 12 pieces with 2 to 3 week delivery.',
+      'Happy to send a sample mockup in {{company}} colors if you would like to take a look.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 12: Custom American Football & Flag Football Uniforms',
     sportCategory: 'football',
-    subject: 'Custom Football & 7v7 Kits for {{company}} — Direct Factory',
-    htmlBody: wrapShortEmail('Coach <strong>{{name}}</strong>,', [
-      'Retail football suppliers charge huge markups and miss preseason deadlines. We manufacture tackle & 7v7 flag kits directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Can I make a free 3D mockup for <strong>{{company}}</strong>? Reply with your colors.'
+    subject: 'Custom football uniforms for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope offseason prep is going well for {{company}}. I run custom football uniform production and wanted to reach out before you finalize gear for next season.',
+      'We manufacture both padded tackle uniforms and lightweight 7v7 flag kits directly in our workshop starting at 12 pieces with 2 to 3 week delivery.',
+      'Let me know if you want to review a couple mockup ideas or pricing for your squads.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 13: Custom Volleyball Jerseys & Teamwear',
     sportCategory: 'volleyball',
-    subject: 'Factory-direct Volleyball Kits for {{company}} (MOQ 12)',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Stiff fabric and middleman markups shouldn’t hold <strong>{{company}}</strong> back. We manufacture 4-way stretch volleyball jerseys & libero kits factory-direct — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup and factory quote? Just reply here.'
+    subject: '{{company}} volleyball jerseys',
+    htmlBody: wrapShortEmail([
+      'I hope the club season is going well at {{company}}. I oversee custom volleyball uniform production and wanted to introduce myself.',
+      'We make 4-way stretch sublimated jerseys, libero tops, and warmups directly in our workshop starting at 12 pieces with 2 to 3 week US delivery.',
+      'Happy to share sample pricing or a design mockup if you are still planning kits.'
     ]),
     isActive: true,
   },
   {
     name: 'Template 14: Custom Ice Hockey Jerseys & Socks',
     sportCategory: 'hockey',
-    subject: 'Custom Hockey Sweaters for {{company}} — Direct Factory',
-    htmlBody: wrapShortEmail('Hello <strong>{{name}}</strong>,', [
-      'Traditional hockey vendors take 8+ weeks and charge double. We manufacture heavyweight reinforced hockey jerseys & socks directly in our factory — <strong>12-piece MOQ</strong> & <strong>2–3 week USA delivery</strong>.',
-      'Want a free 3D mockup for <strong>{{company}}</strong>? Reply here.'
+    subject: 'Custom hockey jerseys for {{company}}',
+    htmlBody: wrapShortEmail([
+      'I hope the ice schedule is going smoothly for {{company}}. I manage custom hockey jersey manufacturing and wanted to reach out for your upcoming team orders.',
+      'We produce heavyweight reinforced hockey jerseys and matching socks directly in-house starting at 12 pieces with 2 to 3 week turnaround.',
+      'Let me know if you would like to see sample specs or pricing for your association.'
     ]),
     isActive: true,
   }
@@ -610,14 +643,22 @@ const sendDailyEmails = async (options = {}) => {
 
       addLiveLog(`[${i + 1}/${pendingEmails.length}] [${channel.toUpperCase()}] [SPORT: ${detectedSport.toUpperCase()}] Preparing: ${entry.email} (${entry.company || 'Club'}) → "${template.name}"`, channel);
 
-      let html = template.htmlBody
-        .replace(/{{name}}/gi, entry.name || 'Team Director')
-        .replace(/{{email}}/gi, entry.email)
-        .replace(/{{company}}/gi, entry.company || 'Athletic Program');
+      const isCoachSport = ['baseball', 'softball', 'football', 'wrestling'].includes(detectedSport);
+      const greeting = buildPersonalGreeting(entry, isCoachSport);
+      const companyDisplay = (entry.company || '').trim() || 'your program';
+      const firstNameDisplay = (entry.name || '').trim().split(/\s+/)[0] || 'there';
 
-      let subject = template.subject
-        .replace(/{{name}}/gi, entry.name || 'Team Director')
-        .replace(/{{company}}/gi, entry.company || 'Athletic Program');
+      const renderedHtml = template.htmlBody
+        .replace(/{{greeting}}/gi, greeting)
+        .replace(/{{name}}/gi, firstNameDisplay)
+        .replace(/{{email}}/gi, entry.email)
+        .replace(/{{company}}/gi, companyDisplay);
+
+      const plainText = htmlToPlainText(renderedHtml);
+
+      const subject = template.subject
+        .replace(/{{name}}/gi, firstNameDisplay)
+        .replace(/{{company}}/gi, companyDisplay);
 
       try {
         await transporter.sendMail({
@@ -625,7 +666,7 @@ const sendDailyEmails = async (options = {}) => {
           replyTo: senderConfig.replyTo,
           to: entry.email,
           subject,
-          html,
+          text: plainText,
         });
 
         // Atomically update lead status in MongoDB
@@ -793,6 +834,8 @@ module.exports = {
   detectLeadSport,
   selectTemplateForLead,
   pickDiversifiedLeads,
+  buildPersonalGreeting,
+  htmlToPlainText,
   getLiveExecutionState,
   clearLiveExecutionLogs,
   addLiveLog,
