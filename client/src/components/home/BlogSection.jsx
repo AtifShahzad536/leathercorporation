@@ -94,13 +94,13 @@ export default function BlogSection() {
     }
     if (id === 2) {
       return [
-        "Factory-direct team uniforms eliminate distributor markups. Initial custom team orders start at a 15-set minimum order quantity (15–24, 25–50, 51–100, and 101+ volume tiers) with zero hidden artwork fees — 3D digital mockups are delivered within 12 business hours.",
-        "Jerseys start from $38.99 to $54.99 depending on sport and fabric GSM (from 160 GSM soccer/baseball/volleyball kits up to 220–280 GSM football, rugby, and ice hockey gear).",
+        "Factory-direct team uniforms eliminate distributor markups. Initial custom team orders start at a 15-set minimum order quantity (15-24, 25-50, 51-100, and 101+ volume tiers) with zero hidden artwork fees: 3D digital mockups are delivered within 12 business hours.",
+        "Jerseys start from $38.99 to $54.99 depending on sport and fabric GSM (from 160 GSM soccer/baseball/volleyball kits up to 220-280 GSM football, rugby, and ice hockey gear).",
         "All orders ship internationally via DHL/FedEx express air in 3 to 5 business days after 2 to 3 weeks of Sialkot manufacturing. Calculated shipping charges and applicable local import duties apply."
       ];
     }
     return [
-      "Accurate roster sizing starts with chest circumference (1 inch below the underarm) and jersey length rather than relying on retail t-shirt sizes. For padded sports like American Football (220–260 GSM) or Ice Hockey (240–280 GSM), always measure over shoulder pads.",
+      "Accurate roster sizing starts with chest circumference (1 inch below the underarm) and jersey length rather than relying on retail t-shirt sizes. For padded sports like American Football (220-260 GSM) or Ice Hockey (240-280 GSM), always measure over shoulder pads.",
       "Once your initial 15-set team order is produced, your club patterns and Pantone colors are archived in our Sialkot facility so single-piece replacement or mid-season call-up re-orders match seamlessly."
     ];
   };
@@ -163,7 +163,7 @@ export default function BlogSection() {
                 ))}
               </div>
               <div className="pt-4 border-t border-neutral-100 flex flex-wrap items-center justify-between gap-3 text-xs text-neutral-500">
-                <span>MOQ: 15 Sets • 2–3 Wk Production • 3–5 Day Air (Shipping Applies)</span>
+                <span>MOQ: 15 Sets • 2-3 Wk Production • 3-5 Day Air (Shipping Applies)</span>
                 <button
                   onClick={() => setActiveBlog(null)}
                   className="px-4 py-2 bg-[var(--secondary)] text-white font-bold uppercase tracking-wider rounded-[2px] hover:bg-[var(--accent)] transition-colors cursor-pointer"

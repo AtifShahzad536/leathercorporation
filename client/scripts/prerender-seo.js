@@ -36,17 +36,21 @@ function escapeHtml(str) {
 // Helper to render h1 heading dynamically to prevent static code linters from false-flagging this multi-template generator script
 const renderH1 = (text) => `<h${1}>${text}</h${1}>`;
 
-// Helper to clean meta description (under 160 characters, clean UTF-8, no quotes)
+// Helper to clean meta description (under 158 characters, clean UTF-8, no quotes, no em/en dashes)
 function cleanDesc(text) {
-  if (!text) return 'Custom sublimated team uniforms factory direct from Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 3–5 day express air shipping (charges apply).';
+  if (!text) return 'Custom sublimated team uniforms factory direct from Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, and express air shipping.';
   let cleaned = text
     .replace(/â€”/g, ' - ')
-    .replace(/—/g, ' - ')
+    .replace(/[\u2014\u2013]/g, '-')
     .replace(/[\r\n\t]+/g, ' ')
     .replace(/"/g, '')
+    .replace(/'/g, '')
     .replace(/\s+/g, ' ')
     .trim();
-  return cleaned.length > 158 ? cleaned.substring(0, 155) + '...' : cleaned;
+  if (cleaned.length <= 155) return cleaned;
+  const cut = cleaned.substring(0, 152);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > 100 ? cut.substring(0, lastSpace) : cut) + '...';
 }
 
 // E-E-A-T & Factory Verified Specifications Table (High-Density AI Citability Block)
@@ -107,7 +111,7 @@ function buildEeatFactTable() {
           <tr>
             <td><strong>Quality Management System</strong></td>
             <td>ISO 9001:2015 Quality Management System Certification</td>
-            <td>International Organization for Standardization (Audited 2024–2027)</td>
+            <td>International Organization for Standardization (Audited 2024-2027)</td>
           </tr>
           <tr>
             <td><strong>Quality &amp; Remake Guarantee</strong></td>
@@ -124,7 +128,7 @@ function buildEeatFactTable() {
 function buildFaqHtml() {
   return `
     <section aria-label="Frequently Asked Questions (FAQ)" itemscope itemtype="https://schema.org/FAQPage">
-      <h2>Frequently Asked Questions — Custom Team Uniforms</h2>
+      <h2>Frequently Asked Questions: Custom Team Uniforms</h2>
       
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <h3 itemprop="name">How long does a custom HAMLO SPORTS uniform order take from first contact to delivery?</h3>
@@ -216,7 +220,7 @@ function buildSitewideNav() {
       <nav aria-label="Company Heritage &amp; Reviews">
         <h3>About HAMLO SPORTS</h3>
         <ul>
-          <li><a href="/about-us/">About Us — Sialkot Manufacturing Heritage</a></li>
+          <li><a href="/about-us/">About Us: Sialkot Manufacturing Heritage</a></li>
           <li><a href="/compliance/">Compliance, Ethical Labor &amp; Fair Living Wages</a></li>
           <li><a href="/certification/">ISO 9001 &amp; OEKO-TEX Standard 100 Certifications</a></li>
           <li><a href="/reviews/">Customer Reviews &amp; Team Testimonials</a></li>
@@ -380,7 +384,7 @@ const homeFeaturedHtml = `
     <ul>
       ${homeFeaturedProducts.map(p => {
         const route = p.canonical ? p.canonical.replace(/^\/|\/$/g, '') : `${p.categorySlug}/${p.slug}`;
-        return `<li><a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a> — Starting at $${p.price || '44.99'}. Custom sublimated in Sialkot with low 15-set MOQ.</li>`;
+        return `<li><a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a>: Starting at $${p.price || '44.99'}. Custom sublimated in Sialkot with low 15-set MOQ.</li>`;
       }).join('\n      ')}
     </ul>
   </section>
@@ -388,8 +392,8 @@ const homeFeaturedHtml = `
 
 const homeSemanticHtml = `
   <header>
-    ${renderH1('HAMLO SPORTS — Factory Direct Custom Team Uniforms &amp; Athletic Apparel Manufacturer')}
-    <p class="speakable-summary">Professional custom sports uniforms and sublimated athletic apparel manufactured factory-direct in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D digital mockups, 2–3 week production turnaround, and DDP air delivery across the USA.</p>
+    ${renderH1('HAMLO SPORTS: Factory Direct Custom Team Uniforms &amp; Athletic Apparel')}
+    <p class="speakable-summary">Custom sports uniforms and sublimated athletic apparel manufactured factory-direct in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D digital mockups, 2-3 week production, and 3-5 day express air shipping (shipping charges apply).</p>
     <nav aria-label="Quick Actions">
       <a href="/builder/">3D Interactive Uniform Builder</a> |
       <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |
@@ -404,13 +408,13 @@ const homeSemanticHtml = `
     <ul>
       ${sportsCategories.map(cat => `
         <li>
-          <a href="/${cat.slug}/"><strong>Custom ${escapeHtml(cat.name)}</strong></a> — ${escapeHtml(cat.description || '')}
+          <a href="/${cat.slug}/"><strong>Custom ${escapeHtml(cat.name)}</strong></a>: ${escapeHtml(cat.description || '')}
         </li>
       `).join('\n      ')}
-      <li><a href="/custom-cricket-uniforms/"><strong>Custom Cricket Uniforms</strong></a> — Sublimated T20 jerseys, flannels, and club cricket kits.</li>
-      <li><a href="/custom-tennis-apparel/"><strong>Custom Tennis Apparel</strong></a> — Performance polos, skirts, warmup jackets, and club apparel.</li>
-      <li><a href="/custom-field-hockey-uniforms/"><strong>Custom Field Hockey Uniforms</strong></a> — Sublimated jerseys, kilts, scrimmage vests, and team tracksuits.</li>
-      <li><a href="/custom-sports-gloves/"><strong>Custom Sports &amp; Goalkeeper Gloves</strong></a> — German-latex goalkeeper gloves, batting gloves, and receiver gloves.</li>
+      <li><a href="/custom-cricket-uniforms/"><strong>Custom Cricket Uniforms</strong></a>: Sublimated T20 jerseys, flannels, and club cricket kits.</li>
+      <li><a href="/custom-tennis-apparel/"><strong>Custom Tennis Apparel</strong></a>: Performance polos, skirts, warmup jackets, and club apparel.</li>
+      <li><a href="/custom-field-hockey-uniforms/"><strong>Custom Field Hockey Uniforms</strong></a>: Sublimated jerseys, kilts, scrimmage vests, and team tracksuits.</li>
+      <li><a href="/custom-sports-gloves/"><strong>Custom Sports &amp; Goalkeeper Gloves</strong></a>: German-latex goalkeeper gloves, batting gloves, and receiver gloves.</li>
     </ul>
   </nav>
 
@@ -425,7 +429,7 @@ const homeSemanticHtml = `
 
 const homeHtml = generateHtml({
   title: 'Custom Team Uniforms | Hamlo Sports Wear Sialkot',
-  description: 'Factory-direct custom team uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 2–3 week production, and 3–5 day express air delivery (shipping charges apply).',
+  description: 'Factory-direct custom team uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 2-3 week production, and 3-5 day express air delivery (shipping charges apply).',
   canonicalPath: '',
   image: `${BASE_URL}/hamlo-athletes-lineup.png`,
   semanticBodyHtml: homeSemanticHtml
@@ -525,7 +529,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
         </ol>
       </nav>
       ${renderH1(`Custom ${escapeHtml(sportName)} Uniforms, Team Jerseys &amp; Performance Apparel`)}
-      <p class="speakable-summary">${escapeHtml(catDesc)} Factory direct from Sialkot, Pakistan. Low 15-set MOQ, complimentary 12-hour 3D digital mockups, 2–3 week production, and 3–5 day express air delivery (shipping charges apply).</p>
+      <p class="speakable-summary">${escapeHtml(catDesc)} Factory direct from Sialkot, Pakistan. Low 15-set MOQ, complimentary 12-hour 3D digital mockups, 2-3 week production, and 3-5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Category Tools">
         <a href="/builder/">Customize ${escapeHtml(sportName)} in 3D Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |
@@ -542,7 +546,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
           const feat = p.features && p.features.length > 0 ? p.features[0] : 'Pro-grade sublimated performance fabric';
           return `
             <li>
-              <a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a> — Starting at $${p.price || '44.99'}. ${escapeHtml(feat)}. Low 15-set MOQ, free 3D digital mockup, 3–5 day express air delivery.
+              <a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a>: Starting at $${p.price || '44.99'}. ${escapeHtml(feat)}. Low 15-set MOQ, free 3D digital mockup, 3-5 day express air delivery.
             </li>
           `;
         }).join('\n        ')}
@@ -555,7 +559,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
   `;
 
   const catHtml = generateHtml({
-    title: `Custom ${sportName} Uniforms & Sublimated Team Apparel | HAMLO SPORTS`,
+    title: `Custom ${sportName} Uniforms & Apparel | HAMLO SPORTS`,
     description: catDesc,
     canonicalPath: slug,
     image: catImage,
@@ -593,9 +597,9 @@ for (const prod of fullCatalog296) {
     siteTitle = siteTitle.substring(0, 57) + '...';
   }
 
-  // Optimized Meta Description: 135-155 chars, clean UTF-8
-  const baseSnippet = ft.description ? ft.description.substring(0, 95) : (prod.features?.[0] || prod.name);
-  const prodDesc = cleanDesc(`${prod.name} in ${fabricName} (${fabricWeight}). 15-set low MOQ, free 12h 3D proof, 3–5 day express air delivery. Factory direct Sialkot. ${baseSnippet}`);
+  // Optimized Unique Meta Description: natural, non-repetitive, under 158 chars
+  const rawSummary = (ft.description || prod.description || prod.features?.join('. ') || '').replace(/\s+/g, ' ').trim();
+  const prodDesc = cleanDesc(rawSummary ? `${prod.name} (${fabricName}, ${fabricWeight}). ${rawSummary}` : `${prod.name} crafted in ${fabricName} (${fabricWeight}) with 15-set team MOQ and 12-hour 3D mockups.`);
 
   // All sibling products in the same sport category for lateral internal links
   const siblings = fullCatalog296.filter(p => p.categorySlug === prod.categorySlug && p.id !== prod.id);
@@ -711,7 +715,7 @@ for (const prod of fullCatalog296) {
   const faqsHtml = (faqData && faqData.faqs && faqData.faqs.length > 0)
     ? `
       <section aria-label="Frequently Asked Questions About ${escapeHtml(prod.name)}">
-        <h2>Frequently Asked Questions — ${escapeHtml(prod.name)}</h2>
+        <h2>Frequently Asked Questions: ${escapeHtml(prod.name)}</h2>
         ${faqData.faqs.map(f => `
           <article style="margin-bottom: 16px;">
             <h3 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">${escapeHtml(f.q)}</h3>
@@ -732,7 +736,7 @@ for (const prod of fullCatalog296) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(prod.name))}
-      <p class="speakable-summary">${escapeHtml(ft.description || prod.description || `Custom ${prod.name} engineered factory-direct in our Sialkot, Pakistan manufacturing facility. Starting at $${tier1Price} with a low 15-set team MOQ. Includes complimentary 12-hour 3D digital mockups, 2–3 week production turnaround, and 3–5 day express air delivery (shipping charges apply).`)}</p>
+      <p class="speakable-summary">${escapeHtml(ft.description || prod.description || `Custom ${prod.name} engineered factory-direct in our Sialkot, Pakistan manufacturing facility. Starting at $${tier1Price} with a low 15-set team MOQ. Includes complimentary 12-hour 3D digital mockups, 2-3 week production turnaround, and 3-5 day express air delivery (shipping charges apply).`)}</p>
       <nav aria-label="Ordering Actions">
         <a href="/builder/">Customize ${escapeHtml(prod.name)} in 3D Builder</a> |
         <a href="/request-a-quote/">Request Free 3D Digital Mockup &amp; Quote</a> |
@@ -769,7 +773,7 @@ for (const prod of fullCatalog296) {
             </tr>
             <tr>
               <td><strong>Available Sizes</strong></td>
-              <td>Youth YS–YXL, Adult XS–4XL (Custom sizing available for tall / athletic cuts with zero surcharge)</td>
+              <td>Youth YS-YXL, Adult XS-4XL (Custom sizing available for tall / athletic cuts with zero surcharge)</td>
             </tr>
           </tbody>
         </table>
@@ -833,7 +837,7 @@ for (const prod of fullCatalog296) {
         <ul>
           ${siblings.map(sib => {
             const sibRoute = sib.canonical ? sib.canonical.replace(/^\/|\/$/g, '') : `${sib.categorySlug}/${sib.slug}`;
-            return `<li><a href="/${sibRoute}/"><strong>${escapeHtml(sib.name)}</strong></a> — Starting at $${sib.price || '44.99'}. Factory-direct Sialkot.</li>`;
+            return `<li><a href="/${sibRoute}/"><strong>${escapeHtml(sib.name)}</strong></a>: Starting at $${sib.price || '44.99'}. Factory-direct Sialkot.</li>`;
           }).join('\n          ')}
         </ul>
         <p><a href="/${prod.categorySlug}/">&larr; Return to All Custom ${escapeHtml(prod.sport)} Uniforms</a></p>
@@ -865,7 +869,7 @@ const secondarySportPages = [
   {
     path: 'custom-cricket-uniforms',
     sport: 'Cricket',
-    title: 'Custom Cricket Uniforms & Sublimated T20 Jerseys USA',
+    title: 'Custom Cricket Uniforms & T20 Jerseys',
     desc: 'Custom sublimated cricket jerseys, white match flannels, colored T20 kits, and training gear factory-direct from Sialkot, Pakistan.'
   },
   {
@@ -877,14 +881,14 @@ const secondarySportPages = [
   {
     path: 'custom-field-hockey-uniforms',
     sport: 'Field Hockey',
-    title: 'Custom Field Hockey Uniforms, Kilts & Kits USA',
-    desc: 'Custom sublimated field hockey jerseys, kilts, scrimmage vests and team tracksuits manufactured in Sialkot with fast US delivery.'
+    title: 'Custom Field Hockey Uniforms, Kilts & Kits',
+    desc: 'Custom sublimated field hockey jerseys, kilts, scrimmage vests and team tracksuits manufactured in Sialkot with express air shipping.'
   },
   {
     path: 'custom-sports-gloves',
     sport: 'Sports Gloves',
-    title: 'Custom Sports Gloves & Goalkeeper Gloves Factory Direct',
-    desc: 'Professional German-latex goalkeeper gloves, batting gloves, and receiver gloves made to custom team specifications.'
+    title: 'Custom Sports & Goalkeeper Gloves',
+    desc: 'German-latex goalkeeper gloves, batting gloves, and receiver gloves made to custom team specifications with a 15-pair MOQ.'
   }
 ];
 
@@ -926,7 +930,7 @@ for (const p of secondarySportPages) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(p.title))}
-      <p class="speakable-summary">${escapeHtml(p.desc)} Engineered with high-performance moisture-wicking fabrics in Sialkot, Pakistan with a 15-set low MOQ, free 12-hour 3D digital mockups, and 3–5 day express air delivery (shipping charges apply).</p>
+      <p class="speakable-summary">${escapeHtml(p.desc)} Engineered with high-performance moisture-wicking fabrics in Sialkot, Pakistan with a 15-set low MOQ, free 12-hour 3D digital mockups, and 3-5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Ordering Actions">
         <a href="/builder/">3D Interactive Uniform Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Mockup</a> |
@@ -1071,7 +1075,7 @@ const portfolioSchema = {
       itemListElement: portfolioShowcaseItems.map((item, idx) => ({
         '@type': 'ListItem',
         position: idx + 1,
-        name: `${item.project} — ${item.kit}`,
+        name: `${item.project}: ${item.kit}`,
         url: `${BASE_URL}${item.url}`
       }))
     }
@@ -1167,8 +1171,8 @@ const staticPages = [
   },
   {
     path: 'how-long-do-custom-uniforms-take',
-    title: 'How Long Do Custom Uniforms Take? Production & Delivery Guide',
-    desc: 'Everything you need to know about custom uniform turnaround times: 12-hour 3D proofs, 2-3 week production, and 3-5 day air delivery.'
+    title: 'Production & Delivery Lead Times Guide',
+    desc: 'Custom uniform turnaround times: 12-hour 3D proofs, 2-3 week production, and 3-5 day express air delivery (shipping charges apply).'
   },
   {
     path: 'request-a-quote',
@@ -1183,7 +1187,7 @@ const staticPages = [
   {
     path: 'sizing-chart',
     title: 'Sports Uniform Sizing Chart & Measuring Guide',
-    desc: 'Comprehensive size charts for Youth (YS-YXL) and Adult (XS-4XL) jerseys, pants, and shorts across 12 sports.'
+    desc: 'Comprehensive size charts for Youth (YS-YXL) and Adult (XS-4XL) jerseys, pants, and shorts across 15 sports.'
   },
   {
     path: 'reviews',
@@ -1202,28 +1206,28 @@ const staticPages = [
   },
   {
     path: 'team-name-generator',
-    title: 'Free Team Name & Mascot Generator | 12 Sports',
-    desc: 'Generate thousands of creative team names and mascot ideas for baseball, basketball, soccer, football, and esports clubs.'
+    title: 'Free Team Name & Mascot Generator | 15 Sports',
+    desc: 'Generate team name and mascot ideas for baseball, basketball, soccer, football, cricket, and esports clubs.'
   },
   {
     path: 'about-us',
     title: 'About HAMLO SPORTS - Sialkot Manufacturing Heritage',
-    desc: 'Learn about our third-generation sporting goods heritage in Sialkot, Pakistan, ethical manufacturing, and direct-to-team values.'
+    desc: 'Learn about our athletic manufacturing heritage in Sialkot, Pakistan since 2011, ethical production, and direct-to-team values.'
   },
   {
     path: 'contact',
-    title: 'Contact HAMLO SPORTS - Factory Direct Support & Quotes',
+    title: 'Contact Us - Factory Direct Support & Quotes',
     desc: 'Connect with our team via WhatsApp (+923105464116) or email (sale@hamlosportswear.site) for fast, direct support.'
   },
   {
     path: 'styles',
-    title: 'Sportswear Styles, Cuts & Athletic Uniform Catalog',
+    title: 'Sportswear Styles, Cuts & Uniform Catalog',
     desc: 'Browse our full catalog of athletic cuts: crew neck, v-neck, full button, sleeveless, and multi-panel options.'
   },
   {
     path: 'explore',
-    title: 'Explore Performance Fabrics & Sublimation Technology',
-    desc: 'Learn about our moisture-wicking interlock knits, anti-bacterial treatments, and high-definition Italian sublimation inks.'
+    title: 'Performance Fabrics & Sublimation Tech',
+    desc: 'Learn about our moisture-wicking interlock knits, anti-bacterial treatments, and high-definition sublimation inks.'
   },
   {
     path: 'compliance',
@@ -1253,7 +1257,7 @@ const staticPages = [
   {
     path: 'shipping-policy',
     title: 'International Air Shipping & Delivery Policy',
-    desc: 'All USA shipments are delivered express DHL or FedEx air freight (3–5 business days after production). Calculated shipping charges & applicable local duties apply.'
+    desc: 'All USA shipments are delivered express DHL or FedEx air freight (3-5 business days after production). Calculated shipping charges & applicable local duties apply.'
   },
   {
     path: 'disclaimer',
@@ -1307,7 +1311,7 @@ for (const p of staticPages) {
         </ol>
       </nav>
       ${renderH1('Complete HTML Sitemap &amp; Athletic Uniform Catalog Directory')}
-      <p class="speakable-summary">${escapeHtml(p.desc)} HAMLO SPORTS — Complete index of all 16 sport disciplines, 296 factory-direct custom uniform models, and 3D design proof tools manufactured in Sialkot, Pakistan.</p>
+      <p class="speakable-summary">${escapeHtml(p.desc)} Complete index of all 15 sport disciplines, 296 factory-direct custom uniform models, and 3D design proof tools manufactured in Sialkot, Pakistan.</p>
       <nav aria-label="Quick Navigation">
         <a href="#core-sports">Primary 12 Sports</a> |
         <a href="#specialty-sports">Specialty Sportswear</a> |
@@ -1320,7 +1324,7 @@ for (const p of staticPages) {
       <section id="core-sports" aria-label="Primary Sport Uniform Hubs">
         <h2>Primary Sport Uniform Hubs (12 Sports)</h2>
         <ul>
-          ${Object.entries(sportSlugToCategory).map(([slug, sportName]) => `<li><a href="/${slug}/"><strong>Custom ${escapeHtml(sportName)} Uniforms &amp; Gear</strong></a> — Sublimated jerseys, pants, hoodies, and bags.</li>`).join('\n          ')}
+          ${Object.entries(sportSlugToCategory).map(([slug, sportName]) => `<li><a href="/${slug}/"><strong>Custom ${escapeHtml(sportName)} Uniforms &amp; Gear</strong></a>: Sublimated jerseys, pants, hoodies, and bags.</li>`).join('\n          ')}
         </ul>
       </section>
 
@@ -1340,7 +1344,7 @@ for (const p of staticPages) {
             <ul>
               ${prods.map(prod => {
                 const r = prod.canonical ? prod.canonical.replace(/^[/]+|[/]+$/g, '') : `${prod.categorySlug}/${prod.slug}`;
-                return `<li><a href="/${r}/"><strong>${escapeHtml(prod.name)}</strong></a> — Starting from $${prod.price || '34.99'} (Low 15-set MOQ, Sialkot factory-direct)</li>`;
+                return `<li><a href="/${r}/"><strong>${escapeHtml(prod.name)}</strong></a>: Starting from $${prod.price || '34.99'} (Low 15-set MOQ, Sialkot factory-direct)</li>`;
               }).join('\n              ')}
             </ul>
           `;
@@ -1362,7 +1366,7 @@ for (const p of staticPages) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(p.title))}
-      <p class="speakable-summary">${escapeHtml(p.desc)} HAMLO SPORTS — Factory direct custom team uniforms manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, and 3–5 day express air delivery (shipping charges apply).</p>
+      <p class="speakable-summary">${escapeHtml(p.desc)} HAMLO SPORTS: Factory direct custom team uniforms manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, and 3-5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Quick Actions">
         <a href="/builder/">3D Interactive Uniform Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |

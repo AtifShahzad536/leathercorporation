@@ -38,7 +38,7 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
   return (
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
-        title="Custom Tennis Apparel USA | Team Polos & Skirts | Hamlo Sports Wear"
+        title="Custom Tennis Apparel, Polos & Skirts | HAMLO SPORTS"
         description="Custom tennis apparel for varsity high school teams, collegiate clubs, and academies. Sublimated performance polos, tennis skirts, warmups, and jackets. 15-set MOQ, 2–3 week production, 3–5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-tennis-apparel/"
         keywords="custom tennis apparel usa, custom tennis polos, custom tennis team uniforms, custom tennis skirts, collegiate tennis apparel, tennis warm-up jackets"

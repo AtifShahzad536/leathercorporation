@@ -117,7 +117,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Pricing, Volume Tiers & Invoicing</h2>
               <p>
-                Published unit rates are based on cumulative roster counts per order. All 4 volume brackets (1–24, 25–50, 51–100, 101+) apply across uniform packages. Base dye-sublimated lettering, numbers, and sponsor crests are 100% included with zero setup surcharges. Optional premium tackle twill stitching is priced at +$5 per name and +$5 per number.
+                Published unit rates are based on cumulative roster counts per order. All 4 volume brackets (1-24, 25-50, 51-100, 101+) apply across uniform packages. Base dye-sublimated lettering, numbers, and sponsor crests are 100% included with zero setup surcharges. Optional premium tackle twill stitching is priced at +$5 per name and +$5 per number.
               </p>
             </div>
             <div>
@@ -179,7 +179,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Shipping Charges & Customs Duties</h2>
               <p>
-                Shipping is <strong>not free</strong> — international air freight charges apply and are calculated transparently on your B2B invoice based on total package weight and destination zip code. Any applicable local import duties or customs tariffs are the buyer&apos;s responsibility unless explicitly arranged in writing on a custom wholesale contract.
+                Shipping is <strong>not free</strong>: international air freight charges apply and are calculated transparently on your B2B invoice based on total package weight and destination zip code. Any applicable local import duties or customs tariffs are the buyer&apos;s responsibility unless explicitly arranged in writing on a custom wholesale contract.
               </p>
             </div>
             <div>
@@ -191,7 +191,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Minimum Order & Expedited Production</h2>
               <p>
-                Initial custom team orders require a <strong>15-set minimum</strong> per style. If your tournament or opening game day is approaching sooner than our standard 2–3 week production window, notify our scheduling desk on your quote to check rush line availability (rush fees may apply depending on capacity).
+                Initial custom team orders require a <strong>15-set minimum</strong> per style. If your tournament or opening game day is approaching sooner than our standard 2-3 week production window, notify our scheduling desk on your quote to check rush line availability (rush fees may apply depending on capacity).
               </p>
             </div>
           </div>

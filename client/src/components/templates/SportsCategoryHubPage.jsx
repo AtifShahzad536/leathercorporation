@@ -174,11 +174,11 @@ export default function SportsCategoryHubPage({
   const firstJerseyPkg = sportPricing.packages[0] || { t1: '$41.99', t4: '$29.99' };
   const completeSetPkg = sportPricing.packages[sportPricing.packages.length - 1] || { t1: '$79.99', t4: '$64.99' };
   const faqs = [
-    { q: `HOW MUCH DOES EACH ${activeSport} JERSEY COST PER PLAYER?`, a: `Game jerseys start at ${firstJerseyPkg.t1} (15–24 tier), down to ${firstJerseyPkg.t4} at 101+ quantities. Complete sets range from ${completeSetPkg.t1} down to ${completeSetPkg.t4}. Sublimated player names, numbers, and team logos are included.` },
+    { q: `HOW MUCH DOES EACH ${activeSport} JERSEY COST PER PLAYER?`, a: `Game jerseys start at ${firstJerseyPkg.t1} (15-24 tier), down to ${firstJerseyPkg.t4} at 101+ quantities. Complete sets range from ${completeSetPkg.t1} down to ${completeSetPkg.t4}. Sublimated player names, numbers, and team logos are included.` },
     { q: `IS THERE A MINIMUM ORDER QUANTITY (MOQ)?`, a: `Yes, our standard minimum order quantity is 15 sets per design for initial team orders. Once your design is on file, single replacement jerseys and mid-season roster additions are supported at your locked-in team tier.` },
     { q: `HOW LONG DOES AN ORDER TAKE TO DELIVER?`, a: `Free 3D digital mockups are ready within 12 business hours. Once you approve your artwork and size breakdown, standard factory production is 2 to 3 weeks, followed by 3 to 5 business days for express DHL/FedEx air shipping (shipping charges apply).` },
     { q: `CAN YOU RUSH OUR ORDER FOR AN UPCOMING TOURNAMENT?`, a: `Yes! When factory capacity allows, we offer priority rush production (rush fees may apply). Let us know your tournament date and our scheduling desk will confirm availability.` },
-    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our export manufacturing facility in Sialkot, Pakistan — serving teams across 35+ countries since 2011.` },
+    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our export manufacturing facility in Sialkot, Pakistan: serving teams across 35+ countries since 2011.` },
     { q: `WILL THE UNIFORMS LOOK LIKE WHAT I PICTURED?`, a: `Yes. We produce multi-angle 3D digital mockups before cutting or printing. Nothing enters production until you give written approval.` },
     { q: `WHAT IF SOMETHING IS WRONG WITH OUR ORDER?`, a: `Our Free Remake Guarantee covers you. If there is any spelling error, incorrect number, wrong size, or factory defect, report it within 30 days and we will remake and ship the replacements free of charge.` },
     { q: `DO YOU ACCEPT SCHOOL PURCHASE ORDERS (POs)?`, a: `Yes. We work with high schools, booster clubs, universities, and club associations. We accept official Purchase Orders with Net 30 terms.` }
@@ -223,7 +223,7 @@ export default function SportsCategoryHubPage({
     <>
       <SEO
         title={`Custom ${activeSport} Uniforms & Jerseys - Sialkot Factory Direct | HAMLO SPORTS`}
-        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, 2–3 week production, 3–5 day air transit.`}
+        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit.`}
         canonical={canonicalUrl}
         keywords={`custom ${activeSport.toLowerCase()} uniforms, custom ${activeSport.toLowerCase()} jerseys, sublimated ${activeSport.toLowerCase()} uniforms, team sportswear manufacturer Sialkot`}
         ogImage={sportProducts[0]?.image || '/hamlo-athletes-lineup.png'}
@@ -247,7 +247,7 @@ export default function SportsCategoryHubPage({
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Jerseys and complete team sets for school, travel, and tournament leagues. Ready 2 to 3 weeks after you approve your free design proof. Custom {activeSport.toLowerCase()} jerseys starting from <strong>{firstJerseyPkg.t1}</strong> (15–24 tier) or <strong>{firstJerseyPkg.t4}</strong> (101+) with sublimated names, numbers, and team logos included.
+            Jerseys and complete team sets for school, travel, and tournament leagues. Ready 2 to 3 weeks after you approve your free design proof. Custom {activeSport.toLowerCase()} jerseys starting from <strong>{firstJerseyPkg.t1}</strong> (15-24 tier) or <strong>{firstJerseyPkg.t4}</strong> (101+) with sublimated names, numbers, and team logos included.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
@@ -258,7 +258,7 @@ export default function SportsCategoryHubPage({
               <Check size={14} className="text-[var(--accent)]" /> Mix items to reach your volume tier
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Express 3–5 day air freight (rates apply)
+              <Check size={14} className="text-[var(--accent)]" /> Express 3-5 day air freight (rates apply)
             </span>
           </div>
 
@@ -569,7 +569,7 @@ export default function SportsCategoryHubPage({
                 Youth Club {activeSport} Jerseys
               </h3>
               <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-3">
-                Youth clubs, academies, and community associations can group multiple age divisions into a single HAMLO SPORTS production order—even if each division features unique color schemes or team artwork. Ordering 15 jerseys across three age divisions totals 45 {programEditorial.youthWord}, qualifying your entire organization for the 25–50 tier at $44.99 each ($2,024.55 total).
+                Youth clubs, academies, and community associations can group multiple age divisions into a single HAMLO SPORTS production order, even if each division features unique color schemes or team artwork. Ordering 15 jerseys across three age divisions totals 45 {programEditorial.youthWord}, qualifying your entire organization for the 25-50 tier at $44.99 each ($2,024.55 total).
               </p>
               <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
                 Youth cuts span YXS through YXL, while adult XS to 4XL fit seamlessly on the same invoice for coaching staff and senior rosters. We recommend checking chest, waist, and hip measurements against our Youth Size Matrix prior to collecting orders from parents.
@@ -708,7 +708,7 @@ export default function SportsCategoryHubPage({
               </div>
               <div className="flex items-start gap-2.5">
                 <Check size={16} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                <span><strong>Direct uniform specialist:</strong> Reach a real HAMLO SPORTS uniform specialist by phone, email, or WhatsApp — never an automated chatbot.</span>
+                <span><strong>Direct uniform specialist:</strong> Reach a real HAMLO SPORTS uniform specialist by phone, email, or WhatsApp: never an automated chatbot.</span>
               </div>
             </div>
           </div>
@@ -1095,7 +1095,7 @@ export default function SportsCategoryHubPage({
               <div className="pt-4 border-t border-white/10 flex flex-wrap gap-4 text-xs font-semibold text-white/80">
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 15-Set Team MOQ</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free 3D Mockups</span>
-                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 2–3 Wk Prod + 3–5d Air</span>
+                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 2-3 Wk Prod + 3-5d Air</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free Remake Guarantee</span>
               </div>
             </div>

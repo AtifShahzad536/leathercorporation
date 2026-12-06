@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Clock, Award, Users, CheckCircle, Shield, Truck, RefreshCw, Factory } from 'lucide-react';
 
 export default function TrustBar() {

@@ -64,14 +64,14 @@ export default function ProductDetailLandingTemplate({
 
   // Unit Label next to Base Price (completely eliminates "per complete set (Jersey + Pant / Shorts)" confusion)
   const priceUnitLabel = useMemo(() => {
-    if (isSet) return 'per complete uniform set (15–24 tier)';
-    if (isPractice) return 'per practice jersey (15–24 tier)';
-    if (lowerName.includes('pant')) return 'per pant (15–24 tier)';
-    if (lowerName.includes('short')) return 'per shorts (15–24 tier)';
-    if (lowerName.includes('hoodie') || lowerName.includes('jacket') || lowerName.includes('parka')) return 'per piece (15–24 tier)';
-    if (lowerName.includes('sock')) return 'per pair (15–24 tier)';
-    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (15–24 tier)';
-    return 'per piece (15–24 tier)';
+    if (isSet) return 'per complete uniform set (15-24 tier)';
+    if (isPractice) return 'per practice jersey (15-24 tier)';
+    if (lowerName.includes('pant')) return 'per pant (15-24 tier)';
+    if (lowerName.includes('short')) return 'per shorts (15-24 tier)';
+    if (lowerName.includes('hoodie') || lowerName.includes('jacket') || lowerName.includes('parka')) return 'per piece (15-24 tier)';
+    if (lowerName.includes('sock')) return 'per pair (15-24 tier)';
+    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (15-24 tier)';
+    return 'per piece (15-24 tier)';
   }, [isSet, isPractice, lowerName]);
 
   // Dynamic Volume Pricing Table column headers
@@ -390,7 +390,7 @@ export default function ProductDetailLandingTemplate({
     return selected;
   }, [sportProducts, product, productName]);
 
-  // 6. Specific FAQs (Block 14) — Loaded dynamically per product with anti-spam rephrased content
+  // 6. Specific FAQs (Block 14): Loaded dynamically per product with anti-spam rephrased content
   const [openFaq, setOpenFaq] = useState(null);
   const faqs = useMemo(() => {
     // 1. If product from MongoDB has its own faqs array
@@ -425,7 +425,7 @@ export default function ProductDetailLandingTemplate({
       },
       {
         q: `How does international air shipping and import duty work?`,
-        a: `Orders ship via express DHL/FedEx air freight (3–5 business days after 2–3 week Sialkot production). Calculated shipping charges apply, and buyers are responsible for applicable local import duties unless arranged in writing.`
+        a: `Orders ship via express DHL/FedEx air freight (3-5 business days after 2-3 week Sialkot production). Calculated shipping charges apply, and buyers are responsible for applicable local import duties unless arranged in writing.`
       },
       {
         q: `Do you accept official School or University Purchase Orders (POs)?`,
@@ -1031,7 +1031,7 @@ export default function ProductDetailLandingTemplate({
                   Youth Club {normSport} Uniforms & Jerseys
                 </h3>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-3">
-                  Youth clubs, academies, and community associations can group multiple age divisions into a single HAMLO SPORTS production order—even if each division features unique color schemes or team artwork. Ordering 15 jerseys across three age divisions totals 45 {programEditorial.youthWord}, qualifying your entire organization for the 25–50 tier at $44.99 each ($2,024.55 total).
+                  Youth clubs, academies, and community associations can group multiple age divisions into a single HAMLO SPORTS production order, even if each division features unique color schemes or team artwork. Ordering 15 jerseys across three age divisions totals 45 {programEditorial.youthWord}, qualifying your entire organization for the 25-50 tier at $44.99 each ($2,024.55 total).
                 </p>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
                   Youth cuts span YXS through YXL, while adult XS to 4XL fit seamlessly on the same invoice for coaching staff and senior rosters. We recommend checking chest, waist, and hip measurements against our Youth Size Matrix prior to collecting orders from parents.

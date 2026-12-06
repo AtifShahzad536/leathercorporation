@@ -11,17 +11,17 @@ const faqs = [
   {
     id: 2,
     question: "What is your minimum order quantity (MOQ)?",
-    answer: "Our standard minimum order quantity is 15 sets per design for initial custom team orders. Once your team artwork is on file, mid-season replacement jerseys or fill-in additions for new roster players are supported at your locked-in team rate. Volume tiers (15–24, 25–50, 51–100, and 101+ sets) reduce per-piece pricing as your order grows."
+    answer: "Our standard minimum order quantity is 15 sets per design for initial custom team orders. Once your team artwork is on file, mid-season replacement jerseys or fill-in additions for new roster players are supported at your locked-in team rate. Volume tiers (15-24, 25-50, 51-100, and 101+ sets) reduce per-piece pricing as your order grows."
   },
   {
     id: 3,
     question: "How do shipping rates and international customs work?",
-    answer: "Shipping is not free—air courier charges via DHL Express or FedEx Priority are calculated transparently on your invoice based on package weight and destination zip code. Standard air transit is 3 to 5 business days after factory completion, and applicable local import duties are the buyer's responsibility."
+    answer: "Shipping is not free, air courier charges via DHL Express or FedEx Priority are calculated transparently on your invoice based on package weight and destination zip code. Standard air transit is 3 to 5 business days after factory completion, and applicable local import duties are the buyer's responsibility."
   },
   {
     id: 4,
     question: "Which sports does HAMLO SPORTS manufacture for, and what technical fabrics are used?",
-    answer: "We engineer pro-grade apparel across 15 athletic disciplines covering game-day, training, sideline, and travel requirements:\n• Baseball & Softball: 160 GSM dye-sublimated jerseys (180 GSM when reinforced with tackle twill) paired with 220 GSM four-way stretch pants.\n• Basketball & Volleyball: 160–180 GSM micro-mesh and poly-spandex engineered for airflow and full reversible options.\n• Football & Flag Football: Heavy-duty 220–260 GSM stretch dazzle and interlock mesh, with integrated or pocketless shorts.\n• Soccer: 160 GSM breathable interlock knits with flatlock anti-chafing seams.\n• Rugby & Ice Hockey: Heavyweight 240–280 GSM tear-resistant poly twill and air-knit hockey sweaters.\n• Lacrosse: 150–180 GSM breathable mesh jerseys and zero-bleed reversible pinnies.\n• Wrestling, Cricket, Tennis, Field Hockey & Esports: Purpose-matched 160–260 GSM technical fabrics."
+    answer: "We engineer pro-grade apparel across 15 athletic disciplines covering game-day, training, sideline, and travel requirements:\n• Baseball & Softball: 160 GSM dye-sublimated jerseys (180 GSM when reinforced with tackle twill) paired with 220 GSM four-way stretch pants.\n• Basketball & Volleyball: 160-180 GSM micro-mesh and poly-spandex engineered for airflow and full reversible options.\n• Football & Flag Football: Heavy-duty 220-260 GSM stretch dazzle and interlock mesh, with integrated or pocketless shorts.\n• Soccer: 160 GSM breathable interlock knits with flatlock anti-chafing seams.\n• Rugby & Ice Hockey: Heavyweight 240-280 GSM tear-resistant poly twill and air-knit hockey sweaters.\n• Lacrosse: 150-180 GSM breathable mesh jerseys and zero-bleed reversible pinnies.\n• Wrestling, Cricket, Tennis, Field Hockey & Esports: Purpose-matched 160-260 GSM technical fabrics."
   },
   {
     id: 5,
@@ -31,7 +31,7 @@ const faqs = [
   {
     id: 6,
     question: "Can I order matching sideline jackets, warm-ups, hoodies, bags, and tees in the exact same dye batch?",
-    answer: "Yes, and we strongly encourage it for programs striving for a seamless, professional sideline presence. By producing your match jerseys, game shorts, warm-up pullovers, technical joggers, travel tracksuits, equipment duffel bags, and coaching polos in a unified production run, all garments undergo the exact same molecular dye batch. This guarantees 100% Pantone color consistency across every fabric type—ensuring athletic gold, deep navy, royal blue, and radiant orange look identical under both daylight and arena stadium floodlights."
+    answer: "Yes, and we strongly encourage it for programs striving for a seamless, professional sideline presence. By producing your match jerseys, game shorts, warm-up pullovers, technical joggers, travel tracksuits, equipment duffel bags, and coaching polos in a unified production run, all garments undergo the exact same molecular dye batch. This guarantees 100% Pantone color consistency across every fabric type, ensuring athletic gold, deep navy, royal blue, and radiant orange look identical under both daylight and arena stadium floodlights."
   }
 ];
 

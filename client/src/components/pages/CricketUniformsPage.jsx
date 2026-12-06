@@ -80,8 +80,8 @@ Requirements: ${formData.notes}`,
   return (
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
-        title="Custom Cricket Uniforms USA | Factory-Direct Sialkot | Hamlo Sports Wear"
-        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 2–3 week production, 3–5 day air transit."
+        title="Custom Cricket Uniforms & T20 Jerseys | HAMLO SPORTS"
+        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-cricket-uniforms/"
         keywords="custom cricket uniforms usa, custom cricket jerseys usa, custom cricket whites, t20 cricket uniforms, cricket team apparel manufacturer, sialkot cricket uniforms"
       />
@@ -102,7 +102,7 @@ Requirements: ${formData.notes}`,
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. 15-set minimum order, 12-hour 3D proofs, and 2–3 week production.
+            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. 15-set minimum order, 12-hour 3D proofs, and 2-3 week production.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
@@ -113,7 +113,7 @@ Requirements: ${formData.notes}`,
               <Clock size={14} className="text-[var(--accent)]" /> 12-Hour 3D CAD Mockup
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <ShieldCheck size={14} className="text-[var(--accent)]" /> Express Air Freight (3–5 Days)
+              <ShieldCheck size={14} className="text-[var(--accent)]" /> Express Air Freight (3-5 Days)
             </span>
           </div>
 
@@ -138,7 +138,7 @@ Requirements: ${formData.notes}`,
             Pro Cricket Teamwear Cuts
           </h2>
           <p className="text-xs sm:text-sm text-[var(--secondary)]/60 max-w-xl mx-auto mt-2">
-            Manufactured in Sialkot, Pakistan—the world's historic hub for cricket manufacturing.
+            Manufactured in Sialkot, Pakistan, the world's historic hub for cricket manufacturing.
           </p>
         </div>
 

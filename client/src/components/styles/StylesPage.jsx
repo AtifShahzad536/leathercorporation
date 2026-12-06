@@ -6,11 +6,11 @@ export const athleticStylesData = [
   {
     id: 'sublimated-jerseys',
     title: 'Full-Dye Sublimated Game Jerseys',
-    tagline: '160–220 GSM Moisture-Wicking Interlock • Unlimited Colors',
-    description: 'Molecular dye-sublimation locks team colors, player names, numbers, and sponsor crests permanently into the polyester fibers — zero cracking, peeling, or fading.',
+    tagline: '160-220 GSM Moisture-Wicking Interlock • Unlimited Colors',
+    description: 'Molecular dye-sublimation locks team colors, player names, numbers, and sponsor crests permanently into the polyester fibers: zero cracking, peeling, or fading.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'BASEBALL',
-    features: ['15-Set Minimum Order (MOQ)', '160–220 GSM Pro-Cool Poly', 'Names & Numbers Included', 'Youth YS to Adult 4XL'],
+    features: ['15-Set Minimum Order (MOQ)', '160-220 GSM Pro-Cool Poly', 'Names & Numbers Included', 'Youth YS to Adult 4XL'],
     popularFor: 'Baseball, Soccer, Basketball, Softball, Esports'
   },
   {
@@ -20,24 +20,24 @@ export const athleticStylesData = [
     description: 'Two complete uniform colorways engineered into a single breathable garment with reinforced necklines and zero ink bleed-through between layers.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'BASKETBALL',
-    features: ['Home & Away Dual Colorways', 'Zero Bleed-Through Layers', '15-Piece Minimum Order', '2–3 Week Production'],
+    features: ['Home & Away Dual Colorways', 'Zero Bleed-Through Layers', '15-Piece Minimum Order', '2-3 Week Production'],
     popularFor: 'Basketball, Lacrosse Pinnies, Ice Hockey Practice'
   },
   {
     id: 'contact-armored',
     title: 'Heavy-Duty Contact & Tackle Uniforms',
-    tagline: '240–280 GSM Stretch & Twill • Bar-Tacked Stress Seams',
+    tagline: '240-280 GSM Stretch & Twill • Bar-Tacked Stress Seams',
     description: 'Engineered for high-impact field and mat sports with 4-way stretch recovery, reinforced double-needle flatlock seams, and silicone grippers.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'FOOTBALL',
-    features: ['240–280 GSM Heavyweight Knit', '4-Thread Flatlock Seaming', 'Tackle Twill or Sublimated', 'NFHS & Collegiate Compliant'],
+    features: ['240-280 GSM Heavyweight Knit', '4-Thread Flatlock Seaming', 'Tackle Twill or Sublimated', 'NFHS & Collegiate Compliant'],
     popularFor: 'Football, Rugby, Wrestling Singlets, Ice Hockey'
   },
   {
     id: 'game-bottoms',
     title: 'Athletic Game Pants, Shorts & Kilts',
     tagline: 'Double-Knee Reinforced • Gusseted Crotch • Pocketless 7v7',
-    description: 'Sport-specific athletic bottoms tailored for sliding, sprinting, and full range of motion — from 14oz warp-knit baseball knickers to pocketless flag shorts.',
+    description: 'Sport-specific athletic bottoms tailored for sliding, sprinting, and full range of motion: from 14oz warp-knit baseball knickers to pocketless flag shorts.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'SOFTBALL',
     features: ['Reinforced Double-Knee Panels', 'Lycra Mobility Gussets', 'Youth & Adult Grading', 'Color-Matched to Jerseys'],
@@ -120,7 +120,7 @@ export default function StylesPage({
               CUSTOM UNIFORM STYLES & PERFORMANCE CUTS
             </h1>
             <p className="text-xs sm:text-sm text-white/75 leading-relaxed max-w-2xl">
-              Explore HAMLO SPORTS uniform silhouettes manufactured in Sialkot, Pakistan — from 160 GSM breathable sublimated jerseys to 280 GSM contact-grade tackle gear. 15-set minimum order with 2–3 week production turnaround.
+              Explore HAMLO SPORTS uniform silhouettes manufactured in Sialkot, Pakistan: from 160 GSM breathable sublimated jerseys to 280 GSM contact-grade tackle gear. 15-set minimum order with 2-3 week production turnaround.
             </p>
           </div>
         </div>
