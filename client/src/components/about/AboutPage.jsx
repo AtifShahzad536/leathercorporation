@@ -85,7 +85,7 @@ export default function AboutPage({
   return (
     <>
       <SEO
-        title="About HAMLO SPORTS - Sialkot Manufacturing Heritage"
+        title="About HAMLO SPORTS Sialkot Manufacturing Heritage"
         description="Learn about our three-decade sporting goods heritage in Sialkot, Pakistan, ethical manufacturing, OEKO-TEX certified sublimation, and direct-to-team values."
         canonical="/about-us/"
         keywords="about hamlo sports, sialkot sportswear manufacturer, custom uniform factory, ethical athletic manufacturing"

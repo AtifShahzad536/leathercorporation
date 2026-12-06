@@ -59,7 +59,7 @@ export default function CompliancePage({
   return (
     <>
       <SEO
-        title="Compliance, Safety & Ethical Factory Standards | HAMLO SPORTS"
+        title="Compliance & Ethical Factory Standards by HAMLO SPORTS"
         description="Learn about HAMLO SPORTS compliance, OEKO-TEX Standard 100 non-toxic certified inks, fair labor standards, and ISO 9001 quality assurance in Sialkot."
         canonical="/compliance/"
         keywords="compliance, ethical sportswear manufacturer, OEKO-TEX certified, fair trade athletic apparel, Sialkot sports manufacturer"

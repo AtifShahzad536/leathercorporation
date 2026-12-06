@@ -7,7 +7,7 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
   return (
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
-        title="How Long Do Custom Team Uniforms Take? (8-12 Day Turnaround Guide)"
+        title="Custom Uniform Production & Delivery Lead Times"
         description="Comprehensive turnaround time breakdown for custom sports team uniforms. Why US brokers take 4–6 weeks while Hamlo Sports Wear builds and ships factory-direct in 8–12 days."
         canonical="https://www.hamlosportswear.site/how-long-do-custom-uniforms-take/"
         keywords="how long do custom uniforms take, custom jersey turnaround time, sports uniform production lead time, fast custom team uniforms, rush uniform manufacturing"

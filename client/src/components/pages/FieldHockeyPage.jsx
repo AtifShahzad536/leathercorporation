@@ -38,7 +38,7 @@ Product: Sublimated Match Tops, Kilts & Goalie Smocks`,
   return (
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
-        title="Custom Field Hockey Uniforms & Kilts USA | Hamlo Sports Wear"
+        title="Custom Field Hockey Uniforms & Kilts by HAMLO SPORTS"
         description="Factory-direct custom field hockey uniforms, racerback singlets, team kilts, socks, and padded goalie smocks. 15-set MOQ, 2–3 week production, 3–5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-field-hockey-uniforms/"
         keywords="custom field hockey uniforms, custom field hockey kilts, field hockey jerseys, field hockey goalie smocks, custom field hockey apparel"

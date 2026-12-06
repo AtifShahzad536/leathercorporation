@@ -222,7 +222,7 @@ export default function SportsCategoryHubPage({
   return (
     <>
       <SEO
-        title={`Custom ${activeSport} Uniforms & Jerseys - Sialkot Factory Direct | HAMLO SPORTS`}
+        title={`Custom ${activeSport} Uniforms by HAMLO SPORTS`}
         description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit.`}
         canonical={canonicalUrl}
         keywords={`custom ${activeSport.toLowerCase()} uniforms, custom ${activeSport.toLowerCase()} jerseys, sublimated ${activeSport.toLowerCase()} uniforms, team sportswear manufacturer Sialkot`}

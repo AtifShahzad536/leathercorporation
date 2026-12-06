@@ -21,7 +21,7 @@ const SportsCatalogHome = memo(() => {
   return (
     <>
       <SEO
-        title="Custom Sports Uniforms & Sublimation Team Apparel Manufacturer"
+        title="Custom Sports Uniforms & Team Apparel"
         description="Factory-direct custom athletic team uniforms for Baseball, Basketball, Esports, Football, Ice Hockey, Soccer, Volleyball, and Wrestling. Free mockups & worldwide shipping."
         keywords="custom sports uniforms, sublimation team jerseys, custom baseball uniforms, custom basketball uniforms, sportswear manufacturer"
         canonical="/styles/"

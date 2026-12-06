@@ -98,7 +98,7 @@ export default function StylesPage({
   return (
     <div className="w-full bg-[#f8f9fa] min-h-screen text-[var(--secondary)] py-8">
       <SEO
-        title="Custom Sportswear Styles & Performance Cuts | HAMLO SPORTS"
+        title="Custom Sportswear Styles & Cuts by HAMLO SPORTS"
         description="Explore HAMLO SPORTS custom uniform styles: dye-sublimated jerseys, reversible kits, heavy-duty tackle & wrestling gear, sideline warmups, and team bags. 15-set MOQ."
         canonical="/styles/"
       />

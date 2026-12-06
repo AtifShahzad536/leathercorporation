@@ -73,7 +73,7 @@ export default function CertificationPage({
   return (
     <>
       <SEO
-        title="ISO & OEKO-TEX Export Quality Certifications | HAMLO SPORTS"
+        title="Quality Assurance & Material Standards by HAMLO SPORTS"
         description="View our ISO 9001 quality management, OEKO-TEX Standard 100 non-toxic ink certifications, and SEDEX ethical audits for export manufacturing."
         canonical="/certification/"
         keywords="ISO 9001 certified, OEKO-TEX standard 100, BSCI audit, SEDEX factory, ethical sportswear certification"

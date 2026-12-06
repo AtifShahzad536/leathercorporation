@@ -80,7 +80,7 @@ Requirements: ${formData.notes}`,
   return (
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
-        title="Custom Cricket Uniforms & T20 Jerseys | HAMLO SPORTS"
+        title="Custom Cricket Uniforms & T20 Jerseys by HAMLO SPORTS"
         description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-cricket-uniforms/"
         keywords="custom cricket uniforms usa, custom cricket jerseys usa, custom cricket whites, t20 cricket uniforms, cricket team apparel manufacturer, sialkot cricket uniforms"

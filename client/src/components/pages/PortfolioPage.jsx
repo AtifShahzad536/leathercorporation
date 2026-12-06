@@ -24,7 +24,7 @@ export default function PortfolioPage({ onNavigateInquiry = () => {}, onNavigate
   return (
     <>
       <SEO
-        title="Custom Team Uniform Showcase & Recent Work | HAMLO SPORTS"
+        title="Custom Team Uniform Showcase & Work by HAMLO SPORTS"
         description="Explore authentic custom sublimation proofs, tackle twill embroidery details, and complete game-day kits manufactured direct from our facility in Sialkot, Pakistan."
         canonical="/portfolio/"
         keywords="custom sportswear portfolio, custom uniform proofs, sublimation jersey showcase, team uniforms gallery"

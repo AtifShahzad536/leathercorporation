@@ -261,7 +261,11 @@ function generateHtml({
 }) {
   const cleanPath = canonicalPath.replace(/^\/+|\/+$/g, '');
   const canonicalUrl = cleanPath ? `${BASE_URL}/${cleanPath}/` : `${BASE_URL}/`;
-  const siteTitle = title.toLowerCase().includes('hamlo') ? title : `${title} | HAMLO SPORTS`;
+  const rawTitle = title.replace(/[|—–]/g, ' ').replace(/\s+-\s+/g, ' ').replace(/\s+/g, ' ').trim();
+  let siteTitle = rawTitle.toLowerCase().includes('hamlo') ? rawTitle : `${rawTitle} by HAMLO SPORTS`;
+  if (siteTitle.length >= 67) {
+    siteTitle = rawTitle.length < 67 ? rawTitle : rawTitle.substring(0, 63).trim();
+  }
   const metaDesc = cleanDesc(description);
 
   let html = template;
@@ -428,7 +432,7 @@ const homeSemanticHtml = `
 `;
 
 const homeHtml = generateHtml({
-  title: 'Custom Team Uniforms | Hamlo Sports Wear Sialkot',
+  title: 'Custom Team Uniforms by HAMLO SPORTS Sialkot',
   description: 'Factory-direct custom team uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 2-3 week production, and 3-5 day express air delivery (shipping charges apply).',
   canonicalPath: '',
   image: `${BASE_URL}/hamlo-athletes-lineup.png`,
@@ -559,7 +563,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
   `;
 
   const catHtml = generateHtml({
-    title: `Custom ${sportName} Uniforms & Apparel | HAMLO SPORTS`,
+    title: `Custom ${sportName} Uniforms by HAMLO SPORTS`,
     description: catDesc,
     canonicalPath: slug,
     image: catImage,
@@ -586,15 +590,13 @@ for (const prod of fullCatalog296) {
   const careInfo = ft.fabricSpecs?.care || 'Machine Wash Cold, Hang Dry or Low Tumble';
 
   // Optimized Title <= 58 chars
-  let siteTitle = prod.name;
+  let siteTitle = prod.name.replace(/[|—–]/g, ' ').replace(/\s+-\s+/g, ' ').replace(/\s+/g, ' ').trim();
   if (!siteTitle.toLowerCase().includes('hamlo')) {
-    siteTitle = `${siteTitle} | HAMLO SPORTS`;
-    if (siteTitle.length > 58) {
-      siteTitle = `${prod.name} | HAMLO`;
-    }
+    const withBrand = `${siteTitle} by HAMLO SPORTS`;
+    siteTitle = withBrand.length < 67 ? withBrand : `${siteTitle} by HAMLO`;
   }
-  if (siteTitle.length > 60) {
-    siteTitle = siteTitle.substring(0, 57) + '...';
+  if (siteTitle.length >= 67) {
+    siteTitle = siteTitle.substring(0, 63).trim();
   }
 
   // Optimized Unique Meta Description: natural, non-repetitive, under 158 chars
@@ -1144,7 +1146,7 @@ const portfolioSemanticHtml = `
 `;
 
 const portfolioHtml = generateHtml({
-  title: 'Custom Team Uniform Showcase & Recent Work | HAMLO SPORTS',
+  title: 'Custom Team Uniform Showcase & Work by HAMLO SPORTS',
   description: 'Explore completed custom uniforms manufactured for youth tournaments, high schools, and amateur leagues across the USA. Factory direct in Sialkot.',
   canonicalPath: 'portfolio',
   image: `${BASE_URL}/hamlo-athletes-lineup.png`,
@@ -1181,7 +1183,7 @@ const staticPages = [
   },
   {
     path: 'start-custom-orders',
-    title: 'Start Your Custom Team Order - Factory Direct',
+    title: 'Start Your Custom Team Order Factory Direct',
     desc: 'Simple step-by-step custom uniform ordering for coaches, athletic directors, and team managers. Low 15-set MOQ.'
   },
   {
@@ -1206,17 +1208,17 @@ const staticPages = [
   },
   {
     path: 'team-name-generator',
-    title: 'Free Team Name & Mascot Generator | 15 Sports',
+    title: 'Free Team Name & Mascot Generator for 15 Sports',
     desc: 'Generate team name and mascot ideas for baseball, basketball, soccer, football, cricket, and esports clubs.'
   },
   {
     path: 'about-us',
-    title: 'About HAMLO SPORTS - Sialkot Manufacturing Heritage',
+    title: 'About HAMLO SPORTS Sialkot Manufacturing Heritage',
     desc: 'Learn about our athletic manufacturing heritage in Sialkot, Pakistan since 2011, ethical production, and direct-to-team values.'
   },
   {
     path: 'contact',
-    title: 'Contact Us - Factory Direct Support & Quotes',
+    title: 'Contact HAMLO SPORTS Factory Support & Quotes',
     desc: 'Connect with our team via WhatsApp (+923105464116) or email (sale@hamlosportswear.site) for fast, direct support.'
   },
   {

@@ -535,7 +535,7 @@ export default function ProductDetailLandingTemplate({
   return (
     <>
       <SEO
-        title={productName.toLowerCase().includes(sport.toLowerCase()) ? `${productName} | HAMLO SPORTS` : `${productName} - Custom ${sport} Apparel | HAMLO SPORTS`}
+        title={`${productName} by HAMLO SPORTS`}
         description={`Custom ${sport.toLowerCase()} ${productName.toLowerCase()} with team names, numbers and logos included. 15-set MOQ, free 12-hour 3D mockup, sizes YS-4XL.`}
         canonical={productCanonical}
         ogImage={images?.[0] || product?.image}

@@ -37,7 +37,7 @@ function resolveImageUrl(img) {
 }
 
 const SEO = memo(({
-  title = 'Custom Sports Uniforms & Team Apparel Manufacturer',
+  title = 'Custom Team Uniforms by HAMLO SPORTS Sialkot',
   description = 'Factory direct custom team sports uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 12-hour free 3D mockups, 15-set team MOQ, and 3–5 day express air shipping (shipping charges apply).',
   canonical,
   keywords = 'custom sports uniforms, custom baseball jerseys, basketball uniforms, soccer kits, sublimation sportswear, athletic wear manufacturer Sialkot',
@@ -45,7 +45,11 @@ const SEO = memo(({
   ogType = 'website',
   schemaData = null
 }) => {
-  const siteTitle = title.includes('HAMLO') ? title : `${title} | HAMLO SPORTS`;
+  const rawTitle = title.replace(/[|—–]/g, ' ').replace(/\s+-\s+/g, ' ').replace(/\s+/g, ' ').trim();
+  let siteTitle = rawTitle.toLowerCase().includes('hamlo') ? rawTitle : `${rawTitle} by HAMLO SPORTS`;
+  if (siteTitle.length >= 67) {
+    siteTitle = rawTitle.length < 67 ? rawTitle : rawTitle.substring(0, 63).trim();
+  }
   const canonicalUrl = resolveCanonical(canonical);
   const fullOgImage = resolveImageUrl(ogImage);
 

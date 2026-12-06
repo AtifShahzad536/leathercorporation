@@ -55,7 +55,7 @@ const SportCategoryDetail = memo(() => {
   return (
     <>
       <SEO
-        title={`Custom ${category.name} Uniforms & Sublimated Team Apparel`}
+        title={`Custom ${category.name} Uniforms & Team Apparel`}
         description={category.description}
         keywords={`custom ${category.name.toLowerCase()} uniforms, ${category.name.toLowerCase()} jerseys, custom team sublimation, sports apparel`}
         canonical={`/${category.slug || slug}/`}
