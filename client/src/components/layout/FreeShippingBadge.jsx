@@ -20,10 +20,10 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
   }, []);
 
   const rotatingBenefits = [
-    '15-SET MOQ',
-    '2–3 WK PROD',
-    '3–5 DAY AIR',
-    '12H 3D PROOF'
+    '3-5 DAY AIR',
+    '12H 3D PROOF',
+    'SIALKOT DIRECT',
+    '15 SPORTS'
   ];
 
   useEffect(() => {
@@ -88,7 +88,7 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
                 <span className="text-[9px] font-black tracking-widest text-orange-300 block leading-none uppercase">15-SET</span>
                 <span className="text-[11px] font-black tracking-wider text-white block leading-tight uppercase">MOQ</span>
                 <div className="w-6 h-[2px] bg-orange-400/80 mx-auto my-1 rounded-full" />
-                <span className="text-[7.5px] font-bold tracking-wider text-white/85 block leading-none uppercase">2–3 WK PROD</span>
+                <span className="text-[7.5px] font-bold tracking-wider text-white/85 block leading-none uppercase">2-3 WK PROD</span>
               </div>
 
               <div className="mt-2.5 w-full bg-black/40 py-1 px-1 rounded text-center border border-white/15 relative z-10 h-[20px] flex items-center justify-center overflow-hidden">
