@@ -165,21 +165,23 @@ export default function SportsCategoryHubPage({
   const getApprovalCutoff = () => {
     if (!gameDate) return null;
     const d = new Date(gameDate);
-    d.setDate(d.getDate() - 33);
+    d.setDate(d.getDate() - 26);
     return d.toDateString();
   };
 
   // 5. Expandable FAQs (Section 12)
   const [openFaq, setOpenFaq] = useState(null);
+  const firstJerseyPkg = sportPricing.packages[0] || { t1: '$41.99', t4: '$29.99' };
+  const completeSetPkg = sportPricing.packages[sportPricing.packages.length - 1] || { t1: '$79.99', t4: '$64.99' };
   const faqs = [
-    { q: `HOW MUCH DOES EACH ${activeSport} JERSEY COST PER PLAYER?`, a: `Game jerseys start at $41.99 for 1 to 24 pieces, down to $29.99 at 101+ quantities. Full sets (Jersey + Pant + Socks) range from $92.99 down to $79.99. Sublimated player names, numbers, and sponsor logos are 100% included.` },
-    { q: `IS THERE A MINIMUM ORDER QUANTITY (MOQ)?`, a: `No minimum order. You can order as few as 1 jersey or outfit an entire league of 500+ players. Reorders for single new players throughout the season are honored at your team volume rate.` },
-    { q: `HOW LONG DOES AN ORDER TAKE TO DELIVER?`, a: `Free 3D digital mockups are ready within 12 hours. Once you approve your artwork and size breakdown, standard factory production is 2 to 3 weeks, followed by 3 to 5 business days for express DHL/FedEx delivery.` },
-    { q: `CAN YOU RUSH OUR ORDER FOR AN UPCOMING TOURNAMENT?`, a: `Yes! When factory capacity allows, we provide expedited rush production at no extra surcharge. Let us know your tournament date and our scheduling desk will lock in your slot.` },
-    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our state-of-the-art export manufacturing facility in Sialkot, Pakistan — the global capital of athletic goods. We eliminate middlemen markups.` },
-    { q: `WILL THE UNIFORMS LOOK LIKE WHAT I PICTURED?`, a: `100% guaranteed. We produce digital color swatches and multi-angle 3D digital mockups. Nothing enters cutting or printing until you give explicit written approval.` },
+    { q: `HOW MUCH DOES EACH ${activeSport} JERSEY COST PER PLAYER?`, a: `Game jerseys start at ${firstJerseyPkg.t1} (15–24 tier), down to ${firstJerseyPkg.t4} at 101+ quantities. Complete sets range from ${completeSetPkg.t1} down to ${completeSetPkg.t4}. Sublimated player names, numbers, and team logos are included.` },
+    { q: `IS THERE A MINIMUM ORDER QUANTITY (MOQ)?`, a: `Yes, our standard minimum order quantity is 15 sets per design for initial team orders. Once your design is on file, single replacement jerseys and mid-season roster additions are supported at your locked-in team tier.` },
+    { q: `HOW LONG DOES AN ORDER TAKE TO DELIVER?`, a: `Free 3D digital mockups are ready within 12 business hours. Once you approve your artwork and size breakdown, standard factory production is 2 to 3 weeks, followed by 3 to 5 business days for express DHL/FedEx air shipping (shipping charges apply).` },
+    { q: `CAN YOU RUSH OUR ORDER FOR AN UPCOMING TOURNAMENT?`, a: `Yes! When factory capacity allows, we offer priority rush production (rush fees may apply). Let us know your tournament date and our scheduling desk will confirm availability.` },
+    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our export manufacturing facility in Sialkot, Pakistan — serving teams across 35+ countries since 2011.` },
+    { q: `WILL THE UNIFORMS LOOK LIKE WHAT I PICTURED?`, a: `Yes. We produce multi-angle 3D digital mockups before cutting or printing. Nothing enters production until you give written approval.` },
     { q: `WHAT IF SOMETHING IS WRONG WITH OUR ORDER?`, a: `Our Free Remake Guarantee covers you. If there is any spelling error, incorrect number, wrong size, or factory defect, report it within 30 days and we will remake and ship the replacements free of charge.` },
-    { q: `DO YOU ACCEPT SCHOOL PURCHASE ORDERS (POs)?`, a: `Yes. We work extensively with high schools, booster clubs, universities, and military recreation departments. We accept official Purchase Orders with Net 30 terms.` }
+    { q: `DO YOU ACCEPT SCHOOL PURCHASE ORDERS (POs)?`, a: `Yes. We work with high schools, booster clubs, universities, and club associations. We accept official Purchase Orders with Net 30 terms.` }
   ];
 
   // 6. Quote Form State (Section 14)
@@ -221,7 +223,7 @@ export default function SportsCategoryHubPage({
     <>
       <SEO
         title={`Custom ${activeSport} Uniforms & Jerseys - Sialkot Factory Direct | HAMLO SPORTS`}
-        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, 12-hour free 3D mockups, DDP USA shipping.`}
+        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, 2–3 week production, 3–5 day air transit.`}
         canonical={canonicalUrl}
         keywords={`custom ${activeSport.toLowerCase()} uniforms, custom ${activeSport.toLowerCase()} jerseys, sublimated ${activeSport.toLowerCase()} uniforms, team sportswear manufacturer Sialkot`}
         ogImage={sportProducts[0]?.image || '/hamlo-athletes-lineup.png'}
@@ -233,7 +235,7 @@ export default function SportsCategoryHubPage({
         <div className="w-[96%] max-w-[1800px] mx-auto text-center flex flex-col items-center">
           
           <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[var(--accent)] mb-3">
-            <span>NO MINIMUM ORDER • SIALKOT FACTORY DIRECT</span>
+            <span>15-SET TEAM MOQ • SIALKOT FACTORY DIRECT</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-white mb-3 leading-tight">
@@ -241,11 +243,11 @@ export default function SportsCategoryHubPage({
           </h1>
 
           <p className="text-base sm:text-xl font-bold text-white/90 max-w-2xl mb-3">
-            No minimum order. {activeSport} jerseys before your opening game.
+            15-set minimum order. {activeSport} jerseys ready for your opening game.
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Jerseys and full sets for school, travel, and tournament leagues. Ready 2 to 3 weeks after you approve your free design proof. Custom {activeSport.toLowerCase()} jerseys starting from <strong>$34.99</strong> per player with sublimated names, numbers, and sponsor logos included.
+            Jerseys and complete team sets for school, travel, and tournament leagues. Ready 2 to 3 weeks after you approve your free design proof. Custom {activeSport.toLowerCase()} jerseys starting from <strong>{firstJerseyPkg.t1}</strong> (15–24 tier) or <strong>{firstJerseyPkg.t4}</strong> (101+) with sublimated names, numbers, and team logos included.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
@@ -256,7 +258,7 @@ export default function SportsCategoryHubPage({
               <Check size={14} className="text-[var(--accent)]" /> Mix items to reach your volume tier
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Free rush when production allows
+              <Check size={14} className="text-[var(--accent)]" /> Express 3–5 day air freight (rates apply)
             </span>
           </div>
 
@@ -363,7 +365,7 @@ export default function SportsCategoryHubPage({
             <thead>
               <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
                 <th className="py-4 px-6 w-2/5">PRODUCT</th>
-                <th className="py-4 px-4">1 TO 24</th>
+                <th className="py-4 px-4">15 TO 24</th>
                 <th className="py-4 px-4">25 TO 50</th>
                 <th className="py-4 px-4">51 TO 100</th>
                 <th className="py-4 px-4 bg-[var(--accent)] text-white font-black">101+</th>
@@ -475,7 +477,7 @@ export default function SportsCategoryHubPage({
                   </label>
                   <input
                     type="range"
-                    min="10"
+                    min="15"
                     max="150"
                     step="1"
                     value={calcQty}
@@ -483,7 +485,7 @@ export default function SportsCategoryHubPage({
                     className="w-full accent-[var(--accent)] cursor-pointer"
                   />
                   <div className="flex justify-between text-[10px] text-neutral-400 mt-1">
-                    <span>10 Min</span>
+                    <span>15 Min</span>
                     <span>50</span>
                     <span>100</span>
                     <span>150+</span>
@@ -959,8 +961,8 @@ export default function SportsCategoryHubPage({
           </div>
           <div className="bg-white p-4 rounded-[3px] border border-[var(--secondary)]/10 text-center shadow-xs">
             <Award size={20} className="text-[var(--accent)] mx-auto mb-1.5" />
-            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">Zero Minimum</strong>
-            <span className="text-[10px] text-neutral-500 uppercase font-semibold">Order (No MOQ)</span>
+            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">15-Set Minimum</strong>
+            <span className="text-[10px] text-neutral-500 uppercase font-semibold">Team Order (MOQ)</span>
           </div>
         </div>
       </section>
@@ -975,13 +977,13 @@ export default function SportsCategoryHubPage({
             <tbody className="divide-y divide-neutral-100">
               <tr className="bg-neutral-50/50">
                 <td className="py-3 px-4 font-bold text-[var(--secondary)] w-1/3">Price Per Player</td>
-                <td className="py-3 px-4 text-neutral-700">Jerseys from {sportPricing.packages[0].t1} (1-24) down to {sportPricing.packages[0].t4} (101+). Names, numbers, and logos included.</td>
+                <td className="py-3 px-4 text-neutral-700">Jerseys from {sportPricing.packages[0].t1} (15-24) down to {sportPricing.packages[0].t4} (101+). Names, numbers, and logos included.</td>
               </tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Minimum Order</td><td className="py-3 px-4 text-neutral-700">None. Order 1 jersey or 500 sets for a whole league.</td></tr>
-              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Production Timing</td><td className="py-3 px-4 text-neutral-700">Ready 2 to 3 weeks after you approve your design, plus 3 to 5 days express shipping.</td></tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">3D Mockup</td><td className="py-3 px-4 text-neutral-700">Free, within 12 hours, with unlimited changes.</td></tr>
-              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Rush Orders</td><td className="py-3 px-4 text-neutral-700">Free on request when factory production allows.</td></tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Origin</td><td className="py-3 px-4 text-neutral-700">Sialkot Factory Direct. Quality guaranteed.</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Minimum Order</td><td className="py-3 px-4 text-neutral-700">15 sets minimum for initial team orders. Single replacement re-orders supported for existing teams.</td></tr>
+              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Production Timing</td><td className="py-3 px-4 text-neutral-700">Ready 2 to 3 weeks after you approve your design, plus 3 to 5 business days express air shipping (shipping charges apply).</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">3D Mockup</td><td className="py-3 px-4 text-neutral-700">Free, within 12 business hours, with unlimited changes.</td></tr>
+              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Rush Orders</td><td className="py-3 px-4 text-neutral-700">Available upon request when production capacity allows (rush fees may apply).</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Origin</td><td className="py-3 px-4 text-neutral-700">Sialkot Factory Direct. Exported to 35+ countries since 2011.</td></tr>
             </tbody>
           </table>
         </div>
@@ -1028,7 +1030,7 @@ export default function SportsCategoryHubPage({
             READY TO OUTFIT YOUR {activeSport} TEAM?
           </h2>
           <p className="text-xs sm:text-sm text-white/90 mb-6">
-            No minimum order. Free professional 3D digital mockup within 12 hours.
+            15-set minimum order. Free professional 3D digital mockup within 12 business hours.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="#quote-form" className="px-8 py-3.5 bg-[var(--secondary)] text-white font-black text-xs uppercase tracking-widest rounded-[3px] hover:opacity-90 shadow-xl cursor-pointer">
@@ -1091,9 +1093,9 @@ export default function SportsCategoryHubPage({
 
               {/* Badges */}
               <div className="pt-4 border-t border-white/10 flex flex-wrap gap-4 text-xs font-semibold text-white/80">
-                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> No Minimum Order</span>
+                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 15-Set Team MOQ</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free 3D Mockups</span>
-                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 2 to 3 Weeks Delivery</span>
+                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 2–3 Wk Prod + 3–5d Air</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free Remake Guarantee</span>
               </div>
             </div>

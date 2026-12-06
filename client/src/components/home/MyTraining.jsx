@@ -31,7 +31,7 @@ const MyTraining = ({ onExplore = () => {} }) => {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 w-full max-w-3xl mb-10 text-left">
               <div className="flex items-center gap-2.5 p-3 rounded-lg bg-white/5 border border-white/10 text-xs sm:text-sm font-bold text-white/95">
                 <ShieldCheck size={18} className="text-[var(--accent)] flex-shrink-0" />
-                <span>No Minimum Orders</span>
+                <span>15-Set Team MOQ</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-lg bg-white/5 border border-white/10 text-xs sm:text-sm font-bold text-white/95">
                 <Clock size={18} className="text-[var(--accent)] flex-shrink-0" />
@@ -39,7 +39,7 @@ const MyTraining = ({ onExplore = () => {} }) => {
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-lg bg-white/5 border border-white/10 text-xs sm:text-sm font-bold text-white/95">
                 <Award size={18} className="text-[var(--accent)] flex-shrink-0" />
-                <span>DDP Duties Paid</span>
+                <span>2–3 Wk Production</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-lg bg-white/5 border border-white/10 text-xs sm:text-sm font-bold text-white/95">
                 <ShieldCheck size={18} className="text-[var(--accent)] flex-shrink-0" />

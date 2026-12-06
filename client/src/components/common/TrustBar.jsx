@@ -3,11 +3,11 @@ import { Clock, Award, Users, CheckCircle, Shield, Truck, RefreshCw, Factory } f
 
 export default function TrustBar() {
   const points = [
-    { icon: Clock, title: '1-Hour Response', sub: 'During business hours' },
-    { icon: Factory, title: 'Sialkot Factory Direct', sub: 'OEM Manufacturer' },
-    { icon: Users, title: '500+ Clubs & Academies', sub: 'Worldwide clients' },
-    { icon: CheckCircle, title: 'Free 3D Mockup', sub: 'Within 12 hours' },
-    { icon: Truck, title: 'Worldwide Shipping', sub: 'Duties pre-cleared' },
+    { icon: Clock, title: '12-Hour 3D Mockup', sub: 'Free digital proof' },
+    { icon: Factory, title: 'Sialkot Factory Direct', sub: 'Since 2011 • 15 Sports' },
+    { icon: Users, title: '35+ Countries', sub: 'Teams & schools served' },
+    { icon: CheckCircle, title: '15-Set Team MOQ', sub: 'Re-orders supported' },
+    { icon: Truck, title: '3–5 Day Express Air', sub: 'DHL / FedEx (rates apply)' },
     { icon: RefreshCw, title: 'Free Remake Policy', sub: 'If we make an error' },
     { icon: Shield, title: 'OEKO-TEX Inks', sub: 'Non-toxic, vivid' }
   ];

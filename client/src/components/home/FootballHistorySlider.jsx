@@ -6,7 +6,7 @@ import { useCMS } from "../../context/CMSContext";
 
 const defaultSlides = [
   {
-    year: "1994",
+    year: "2011",
     title: "ATHLETIC CUT & SEW",
     subtitle: "HAMLO FOUNDATION",
     description:
@@ -15,16 +15,16 @@ const defaultSlides = [
     accent: "#F26522",
   },
   {
-    year: "2006",
+    year: "2014",
     title: "DYE-SUBLIMATION",
     subtitle: "MOLECULAR COLOR REVOLUTION",
     description:
-      "Pioneered Japanese industrial dye-sublimation print engines across team uniforms. Molecularly bonding Pantone colors, custom typography, and team crests directly into technical 220 GSM micro-interlock poly with zero cracking or fading.",
+      "Pioneered Japanese industrial dye-sublimation print engines across team uniforms. Molecularly bonding Pantone colors, custom typography, and team crests directly into technical 160–220 GSM micro-interlock poly with zero cracking or fading.",
     image: "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1000&q=80",
     accent: "#F26522",
   },
   {
-    year: "2015",
+    year: "2017",
     title: "LASER TACKLE TWILL",
     subtitle: "COLLEGIATE 3D APPLIQUÉ",
     description:
@@ -35,9 +35,9 @@ const defaultSlides = [
   {
     year: "2020",
     title: "GLOBAL AIR CORRIDORS",
-    subtitle: "DIRECT DDP USA & EU",
+    subtitle: "EXPRESS AIR TO 35+ COUNTRIES",
     description:
-      "Launched direct door-to-door air freight with pre-cleared customs and duties (DDP). Delivering custom sublimated uniform sets directly to US high schools, colleges, and club directors with zero customs delays.",
+      "Launched direct door-to-door express air freight via DHL and FedEx. Delivering custom sublimated uniform sets to US high schools, colleges, and club directors in 3 to 5 business days after production (shipping charges apply).",
     image: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1000&q=80",
     accent: "#F26522",
   },
@@ -55,7 +55,7 @@ const defaultSlides = [
     title: "HAMLO PRO FACTORY",
     subtitle: "COMPLETE TEAM DIRECT OUTFITTER",
     description:
-      "Full 12-discipline sport production spanning Baseball, Basketball, Football, Soccer, Esports, Wrestling, and Hockey. Over 296 verified performance cuts delivered factory-direct with no minimum order requirements.",
+      "Full 15-discipline sport production spanning Baseball, Basketball, Football, Soccer, Cricket, Tennis, Field Hockey, Wrestling, and Ice Hockey. Over 296 verified performance cuts delivered factory-direct with a 15-set team minimum.",
     image: "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=80",
     accent: "#F26522",
   },

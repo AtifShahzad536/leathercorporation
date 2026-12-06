@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Check, Clock, ShieldCheck, ArrowRight, Award, Send } from 'lucide-react';
 import SEO from '../common/SEO';
 import TrustBar from '../common/TrustBar';
+import SportPricingMatrixAndCalculator from '../common/SportPricingMatrixAndCalculator';
 import { useCMS } from '../../context/CMSContext';
 
 export default function FieldHockeyPage({ onNavigateInquiry = () => {} }) {
@@ -38,7 +39,7 @@ Product: Sublimated Match Tops, Kilts & Goalie Smocks`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Field Hockey Uniforms & Kilts USA | Hamlo Sports Wear"
-        description="Factory-direct custom field hockey uniforms, racerback singlets, team kilts, socks, and padded goalie smocks. Low 15-set MOQ, 8–12 day turnaround, DDP USA shipping."
+        description="Factory-direct custom field hockey uniforms, racerback singlets, team kilts, socks, and padded goalie smocks. 15-set MOQ, 2–3 week production, 3–5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-field-hockey-uniforms/"
         keywords="custom field hockey uniforms, custom field hockey kilts, field hockey jerseys, field hockey goalie smocks, custom field hockey apparel"
       />
@@ -62,7 +63,7 @@ Product: Sublimated Match Tops, Kilts & Goalie Smocks`,
               <Clock size={14} className="text-[var(--accent)]" /> 12h Free 3D Proof
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <ShieldCheck size={14} className="text-[var(--accent)]" /> 8–12 Day Production
+              <ShieldCheck size={14} className="text-[var(--accent)]" /> 2–3 Week Production
             </span>
           </div>
         </div>
@@ -89,6 +90,16 @@ Product: Sublimated Match Tops, Kilts & Goalie Smocks`,
           </div>
         </div>
       </section>
+
+      <SportPricingMatrixAndCalculator
+        sportLabel="Field Hockey"
+        packages={[
+          { name: 'Racerback Field Hockey Jersey', t1: '$34.99', t2: '$31.99', t3: '$28.99', t4: '$25.99' },
+          { name: 'Custom Field Hockey Kilt / Skort', t1: '$29.99', t2: '$26.99', t3: '$24.99', t4: '$21.99' },
+          { name: 'Complete Player Set (Jersey + Kilt/Skort)', t1: '$62.99', t2: '$56.99', t3: '$51.99', t4: '$45.99' },
+          { name: 'Padded Goalkeeper Smock', t1: '$44.99', t2: '$40.99', t3: '$37.99', t4: '$33.99' },
+        ]}
+      />
 
       <section className="w-[96%] max-w-[800px] mx-auto my-14 sm:my-20 bg-white p-8 rounded-[4px] border border-[var(--secondary)]/15 shadow-xl">
         <h2 className="text-xl sm:text-2xl font-black uppercase text-[var(--secondary)] text-center mb-6">

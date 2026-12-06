@@ -18,7 +18,7 @@ export default function LiveChatWidget({ onNavigateInquiry = () => {} }) {
   const quickQuestions = [
     'I have a question about MOQs',
     'Tell me more about 12h 3D Mockups',
-    'How does DDP USA Shipping work?'
+    'How does Express Air Shipping work?'
   ];
 
   const handleSend = (textToSend) => {
@@ -32,13 +32,13 @@ export default function LiveChatWidget({ onNavigateInquiry = () => {} }) {
 
     // Automated smart assistant response
     setTimeout(() => {
-      let botReply = "Thanks for reaching out! Our design and production desk in Sialkot is ready. We offer zero minimum orders, free 12-hour 3D mockups, and doorstep DDP delivery.";
+      let botReply = "Thanks for reaching out! Our design and production desk in Sialkot is ready. Initial custom team orders start at 15 sets, with 12-hour 3D mockups and 2–3 week production.";
       if (text.toLowerCase().includes('moq')) {
-        botReply = "There are zero minimum order requirements! You can order 1 single replacement jersey or 5,000 full team kits with full dye-sublimation.";
+        botReply = "Initial custom team orders have a 15-set minimum order quantity (MOQ). Once your team design is produced, we support single-piece re-orders for call-ups or replacements!";
       } else if (text.toLowerCase().includes('mockup') || text.toLowerCase().includes('3d')) {
-        botReply = "Send us your team logo and roster colors, and our 3D CAD team will deliver an interactive 3D digital proof within 12 hours free of charge!";
-      } else if (text.toLowerCase().includes('shipping') || text.toLowerCase().includes('ddp')) {
-        botReply = "All orders ship via expedited air cargo with pre-cleared US/EU customs (DDP). 2–3 weeks guaranteed doorstep delivery with zero surprise fees.";
+        botReply = "Send us your team logo and roster colors, and our 3D CAD team will deliver an interactive 3D digital proof within 12 business hours!";
+      } else if (text.toLowerCase().includes('shipping') || text.toLowerCase().includes('air')) {
+        botReply = "After 2–3 weeks of Sialkot manufacturing, orders ship via DHL/FedEx express air in 3–5 business days. Calculated shipping charges and applicable local import duties apply.";
       }
 
       setMessages((prev) => [

@@ -49,7 +49,7 @@ const trustAndCompanyPages = [
 ];
 
 const policiesAndLegal = [
-  { name: 'US Nationwide Shipping & DDP Air Delivery', slug: 'shipping-policy' },
+  { name: 'International Air Shipping & Delivery Policy', slug: 'shipping-policy' },
   { name: '100% Free Remake & Quality Guarantee', slug: 'refund-policy' },
   { name: 'Terms & Conditions of Sale', slug: 'terms-conditions' },
   { name: 'Privacy & Data Protection Policy', slug: 'privacy-policy' },

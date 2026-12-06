@@ -38,7 +38,7 @@ function resolveImageUrl(img) {
 
 const SEO = memo(({
   title = 'Custom Sports Uniforms & Team Apparel Manufacturer',
-  description = 'Factory direct custom team sports uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 12-hour free 3D mockups, low MOQs, and door-to-door DDP shipping.',
+  description = 'Factory direct custom team sports uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 12-hour free 3D mockups, 15-set team MOQ, and 3–5 day express air shipping (shipping charges apply).',
   canonical,
   keywords = 'custom sports uniforms, custom baseball jerseys, basketball uniforms, soccer kits, sublimation sportswear, athletic wear manufacturer Sialkot',
   ogImage = '/favicon.svg',

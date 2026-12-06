@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Check, Clock, ShieldCheck, ArrowRight, Award, MessageSquare, Send } from 'lucide-react';
 import SEO from '../common/SEO';
 import TrustBar from '../common/TrustBar';
+import SportPricingMatrixAndCalculator from '../common/SportPricingMatrixAndCalculator';
 import { useCMS } from '../../context/CMSContext';
 
 const CRICKET_PRODUCTS = [
@@ -80,7 +81,7 @@ Requirements: ${formData.notes}`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Cricket Uniforms USA | Factory-Direct Sialkot | Hamlo Sports Wear"
-        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 8–12 day turnaround, DDP USA shipping."
+        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 2–3 week production, 3–5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-cricket-uniforms/"
         keywords="custom cricket uniforms usa, custom cricket jerseys usa, custom cricket whites, t20 cricket uniforms, cricket team apparel manufacturer, sialkot cricket uniforms"
       />
@@ -101,18 +102,18 @@ Requirements: ${formData.notes}`,
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. Low 15-set minimum order, 12-hour free 3D proofs, and 8–12 day production.
+            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. 15-set minimum order, 12-hour 3D proofs, and 2–3 week production.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Low 15-Set Team MOQ
+              <Check size={14} className="text-[var(--accent)]" /> 15-Set Team MOQ
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Clock size={14} className="text-[var(--accent)]" /> Free 12-Hour 3D CAD Mockup
+              <Clock size={14} className="text-[var(--accent)]" /> 12-Hour 3D CAD Mockup
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <ShieldCheck size={14} className="text-[var(--accent)]" /> DDP Pre-Cleared US Shipping
+              <ShieldCheck size={14} className="text-[var(--accent)]" /> Express Air Freight (3–5 Days)
             </span>
           </div>
 
@@ -231,10 +232,21 @@ Requirements: ${formData.notes}`,
             </tbody>
           </table>
           <div className="p-4 bg-neutral-100 text-[11.5px] text-[var(--secondary)]/85 border-t border-[var(--secondary)]/10">
-            * All cricket jerseys include unlimited sublimated team colors, sponsor chest logos, club badges, player names and numbers with zero setup charges. DDP USA delivery included.
+            * All cricket jerseys include unlimited sublimated team colors, sponsor chest logos, club badges, player names and numbers with zero setup charges. Express air freight & applicable local import duties apply.
           </div>
         </div>
       </section>
+
+      <SportPricingMatrixAndCalculator
+        sportLabel="Cricket"
+        showMatrix={false}
+        packages={[
+          { name: 'Sublimated T20 Jersey (Short or Long Sleeve)', t1: '$34.99', t2: '$31.99', t3: '$28.99', t4: '$24.99' },
+          { name: 'Full T20 Kit (Sublimated Jersey + Match Pants)', t1: '$59.99', t2: '$54.99', t3: '$49.99', t4: '$42.99' },
+          { name: 'Traditional Test Whites Set (Embroidered Polo + Pants)', t1: '$59.99', t2: '$54.99', t3: '$49.99', t4: '$42.99' },
+          { name: 'Cable Knit Sleeveless Slipover Vest', t1: '$38.99', t2: '$34.99', t3: '$31.99', t4: '$26.99' },
+        ]}
+      />
 
       {/* Quote Form */}
       <section id="cricket-quote" className="w-[96%] max-w-[900px] mx-auto my-14 sm:my-20 bg-white p-8 sm:p-12 rounded-[5px] border border-[var(--secondary)]/15 shadow-xl">

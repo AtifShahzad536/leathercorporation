@@ -5,11 +5,11 @@ const Hero = ({ onExplore = () => {} }) => {
   const { homeContent } = useCMS();
   const hero = homeContent?.hero || {};
 
-  const videoSrc = hero.videoUrl || '/leaderheros.mp4';
+  const videoSrc = hero.videoUrl || '/herovideo.mp4';
 
-  // Responsive poster: w=720 on mobile vs w=960 on desktop (optimized with q=70 & auto=format)
-  const mobilePoster = 'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=70&w=720&auto=format&fit=crop';
-  const desktopPoster = hero.posterImage || 'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=70&w=960&auto=format&fit=crop';
+  // Local guaranteed-available LCP poster image so hero NEVER renders blank
+  const mobilePoster = hero.posterImage || '/hamlo-athletes-lineup.png';
+  const desktopPoster = hero.posterImage || '/hamlo-athletes-lineup.png';
 
   const badgeText = hero.badge || 'CUSTOM SPORTSWEAR & ATHLETIC UNIFORMS MANUFACTURER';
   const headingText = hero.title || 'PRO-GRADE DYE-SUBLIMATED UNIFORMS & TEAM APPAREL FACTORY DIRECT';
@@ -19,24 +19,14 @@ const Hero = ({ onExplore = () => {} }) => {
     <section className="relative w-full overflow-hidden bg-[var(--secondary)] h-[44svh] min-h-[260px] max-h-[360px] sm:h-[55svh] sm:min-h-[340px] sm:max-h-[460px] md:h-[100svh] md:min-h-[520px] md:max-h-none">
 
       {/* ── High-Priority Responsive LCP Image (Immediately discoverable, Eager, High Priority) ── */}
-      <picture className="absolute inset-0 w-full h-full pointer-events-none">
-        <source
-          media="(max-width: 768px)"
-          srcSet={mobilePoster}
-        />
-        <source
-          media="(min-width: 769px)"
-          srcSet={desktopPoster}
-        />
-        <img
-          src={mobilePoster}
-          alt="HAMLO SPORTS Pro-Grade Athletic Uniforms & Teamwear"
-          fetchPriority="high"
-          loading="eager"
-          decoding="async"
-          className="w-full h-full object-cover object-center"
-        />
-      </picture>
+      <img
+        src={desktopPoster}
+        alt="HAMLO SPORTS Pro-Grade Athletic Uniforms & Teamwear"
+        fetchPriority="high"
+        loading="eager"
+        decoding="async"
+        className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
+      />
 
       {/* Dynamic Video (plays smoothly above background image once loaded) */}
       <video

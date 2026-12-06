@@ -64,14 +64,14 @@ export default function ProductDetailLandingTemplate({
 
   // Unit Label next to Base Price (completely eliminates "per complete set (Jersey + Pant / Shorts)" confusion)
   const priceUnitLabel = useMemo(() => {
-    if (isSet) return 'per complete uniform set (1–24 tier)';
-    if (isPractice) return 'per practice jersey (1–24 tier)';
-    if (lowerName.includes('pant')) return 'per pant (1–24 tier)';
-    if (lowerName.includes('short')) return 'per shorts (1–24 tier)';
-    if (lowerName.includes('hoodie') || lowerName.includes('jacket') || lowerName.includes('parka')) return 'per piece (1–24 tier)';
-    if (lowerName.includes('sock')) return 'per pair (1–24 tier)';
-    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (1–24 tier)';
-    return 'per piece (1–24 tier)';
+    if (isSet) return 'per complete uniform set (15–24 tier)';
+    if (isPractice) return 'per practice jersey (15–24 tier)';
+    if (lowerName.includes('pant')) return 'per pant (15–24 tier)';
+    if (lowerName.includes('short')) return 'per shorts (15–24 tier)';
+    if (lowerName.includes('hoodie') || lowerName.includes('jacket') || lowerName.includes('parka')) return 'per piece (15–24 tier)';
+    if (lowerName.includes('sock')) return 'per pair (15–24 tier)';
+    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (15–24 tier)';
+    return 'per piece (15–24 tier)';
   }, [isSet, isPractice, lowerName]);
 
   // Dynamic Volume Pricing Table column headers
@@ -115,7 +115,7 @@ export default function ProductDetailLandingTemplate({
       'Technical moisture-wicking athletic polyester wicks perspiration away instantaneously',
       'Reinforced flat-lock seams eliminate friction and underarm skin chafing',
       'Inclusive sizing spectrum spanning Youth YS through Adult 4XL',
-      'Zero minimum order limits; volume pricing scaled for team rosters',
+      '15-set team minimum; volume pricing scaled for team rosters',
       'Rapid 12-hour 3D digital mockup turnaround before production begins'
     ];
   }, [product, productData]);
@@ -154,8 +154,8 @@ export default function ProductDetailLandingTemplate({
         slug: p.slug,
         sport: p.sport || normSport,
         category: p.category || normSport,
-        price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$34.99'),
-        rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 34.99,
+        price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$41.99'),
+        rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 41.99,
         image: p.images?.[0]?.url || p.images?.[0] || p.image,
         images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image]
       })).filter(p => p.image);
@@ -172,8 +172,8 @@ export default function ProductDetailLandingTemplate({
       slug: p.slug,
       sport: p.sport || normSport,
       category: p.category || normSport,
-      price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$34.99'),
-      rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 34.99,
+      price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$41.99'),
+      rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 41.99,
       image: p.image,
       images: [p.image]
     }));
@@ -234,7 +234,7 @@ export default function ProductDetailLandingTemplate({
     const t4Set = Math.round((t4Jersey * 1.75) * 100) / 100;
 
     return [
-      { qty: '1 to 24', jersey: `$${t1Jersey.toFixed(2)}`, set: `$${t1Set.toFixed(2)}`, save: 'Base price', note: '-' },
+      { qty: '15 to 24', jersey: `$${t1Jersey.toFixed(2)}`, set: `$${t1Set.toFixed(2)}`, save: 'Base price', note: '-' },
       { qty: '25 to 50', jersey: `$${t2Jersey.toFixed(2)}`, set: `$${t2Set.toFixed(2)}`, save: t1Jersey > t2Jersey ? `Save $${(t1Jersey - t2Jersey).toFixed(2)} / each` : 'Standard', note: '-' },
       { qty: '51 to 100', jersey: `$${t3Jersey.toFixed(2)}`, set: `$${t3Set.toFixed(2)}`, save: t1Jersey > t3Jersey ? `Save $${(t1Jersey - t3Jersey).toFixed(2)} / each` : 'Standard', note: '-' },
       { qty: '101+', jersey: `$${t4Jersey.toFixed(2)}`, set: `$${t4Set.toFixed(2)}`, save: t1Jersey > t4Jersey ? `Save $${(t1Jersey - t4Jersey).toFixed(2)} / each` : 'Standard', note: 'Best Value' }
@@ -424,8 +424,8 @@ export default function ProductDetailLandingTemplate({
         a: `Our 100% Free Remake Policy covers you. If our production team made an error that deviates from your approved proof, we will remake the affected uniforms immediately and air-freight them at no cost.`
       },
       {
-        q: `Do you ship to the USA with duties pre-cleared (DDP)?`,
-        a: `Yes. All shipments to the USA are handled under DDP (Delivered Duty Paid) terms. You never have to worry about surprise customs clearance fees or import paperwork.`
+        q: `How does international air shipping and import duty work?`,
+        a: `Orders ship via express DHL/FedEx air freight (3–5 business days after 2–3 week Sialkot production). Calculated shipping charges apply, and buyers are responsible for applicable local import duties unless arranged in writing.`
       },
       {
         q: `Do you accept official School or University Purchase Orders (POs)?`,
@@ -535,8 +535,8 @@ export default function ProductDetailLandingTemplate({
   return (
     <>
       <SEO
-        title={`Custom ${sport} ${productName} - Factory Direct Price | HAMLO SPORTS`}
-        description={`Custom ${sport.toLowerCase()} ${productName.toLowerCase()} with team names, numbers and logos included. Sialkot factory-direct, free mockup, sizes YS-4XL.`}
+        title={productName.toLowerCase().includes(sport.toLowerCase()) ? `${productName} | HAMLO SPORTS` : `${productName} - Custom ${sport} Apparel | HAMLO SPORTS`}
+        description={`Custom ${sport.toLowerCase()} ${productName.toLowerCase()} with team names, numbers and logos included. 15-set MOQ, free 12-hour 3D mockup, sizes YS-4XL.`}
         canonical={productCanonical}
         ogImage={images?.[0] || product?.image}
       />
@@ -547,7 +547,7 @@ export default function ProductDetailLandingTemplate({
         <div className="w-full bg-[var(--secondary)] text-white py-2 text-[10px] sm:text-xs uppercase font-bold tracking-widest text-center border-b border-white/10">
           <div className="w-[96%] max-w-[1800px] mx-auto flex items-center justify-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[var(--accent)] animate-pulse" />
-            <span>FACTORY DIRECT SIALKOT • FREE 12-HOUR 3D MOCKUP • DDP DELIVERY (DUTIES PRE-PAID)</span>
+            <span>SIALKOT FACTORY DIRECT • 15-SET MOQ • FREE 12-HOUR 3D MOCKUP • EXPRESS AIR FREIGHT</span>
           </div>
         </div>
 
@@ -963,7 +963,7 @@ export default function ProductDetailLandingTemplate({
 
               <input
                 type="range"
-                min="10"
+                min="15"
                 max="150"
                 step="1"
                 value={calcQty}
@@ -971,7 +971,7 @@ export default function ProductDetailLandingTemplate({
                 className="w-full accent-[var(--accent)] cursor-pointer"
               />
               <div className="flex justify-between text-[10px] text-neutral-400 mt-1">
-                <span>10 Players</span>
+                <span>15 Players (MOQ)</span>
                 <span>{calcQty} Roster</span>
                 <span>150+ Players</span>
               </div>

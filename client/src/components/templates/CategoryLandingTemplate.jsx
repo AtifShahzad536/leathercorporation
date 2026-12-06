@@ -5,7 +5,7 @@ import QuoteFormBlock from '../common/QuoteFormBlock';
 
 export default function CategoryLandingTemplate({
   sportName = 'Soccer',
-  heroHeadline = 'No Minimum Order. Custom Soccer Uniforms Before Your First Whistle.',
+  heroHeadline = '15-Set Minimum. Custom Soccer Uniforms Before Your First Whistle.',
   startingJerseyPrice = '$34.99',
   startingSetPrice = '$69.99',
   onNavigateInquiry = () => {},

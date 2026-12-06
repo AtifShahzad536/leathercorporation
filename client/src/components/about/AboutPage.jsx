@@ -41,17 +41,17 @@ export default function AboutPage({
   };
 
   const milestones = [
-    { year: '1994', title: 'Founding of Sialkot Athletic Atelier', desc: 'Established in Sialkot, Pakistan, crafting heavy drill-cotton uniforms and hand-stitched athletic equipment.' },
-    { year: '2006', title: 'Japanese Industrial Dye-Sublimation', desc: 'Introduced high-definition wide-format sublimation printers, eliminating heavy screen prints for breathable performance wear.' },
-    { year: '2015', title: 'Laser Tackle Twill & Collegiate Expansion', desc: 'Integrated multi-head laser cutting systems to manufacture authentic zigzag tackle twill uniforms for US & European teams.' },
-    { year: '2026', title: 'HAMLO SPORTS Factory Direct to 40+ Nations', desc: 'Over 296 verified product cuts across 12 athletic disciplines, serving high schools, colleges, and club directors with zero minimum order quantities.' }
+    { year: '2011', title: 'Founding of Sialkot Athletic Workshop', desc: 'Established in Sialkot, Pakistan, crafting custom stitched athletic uniforms and teamwear for regional clubs.' },
+    { year: '2015', title: 'Industrial Wide-Format Dye-Sublimation', desc: 'Introduced high-definition wide-format sublimation printers, eliminating cracking screen prints for breathable performance wear.' },
+    { year: '2020', title: 'Laser Tackle Twill & Collegiate Expansion', desc: 'Integrated multi-head laser cutting systems to manufacture authentic zigzag tackle twill uniforms for US & international teams.' },
+    { year: '2026', title: 'HAMLO SPORTS Factory Direct to 35+ Countries', desc: '296 verified product designs across 15 athletic disciplines, serving high schools, colleges, and club directors with a 15-set team MOQ.' }
   ];
 
   const stats = [
-    { number: '1994', label: 'FOUNDING YEAR' },
-    { number: '40+', label: 'EXPORT COUNTRIES' },
-    { number: '500K+', label: 'UNIFORMS PRODUCED' },
-    { number: '100%', label: 'OEKO-TEX CERTIFIED' }
+    { number: '2011', label: 'FOUNDING YEAR' },
+    { number: '35+', label: 'EXPORT COUNTRIES' },
+    { number: '296', label: 'VERIFIED DESIGNS' },
+    { number: '15', label: 'SPORT DISCIPLINES' }
   ];
 
   const exportCountries = [
@@ -77,7 +77,7 @@ export default function AboutPage({
     {
       date: 'August 2025',
       tag: 'LOGISTICS',
-      title: 'Direct DDP Express Corridors Launched for US High Schools & Travel Clubs',
+      title: 'Direct Express Air Corridors Launched for US High Schools & Travel Clubs',
       desc: 'Eliminates all import tariffs and customs clearance delays with guaranteed 2–3 week doorstep delivery across continental USA.'
     }
   ];
@@ -112,7 +112,7 @@ export default function AboutPage({
               ABOUT HAMLO SPORTS
             </h1>
             <p className="text-xs sm:text-sm text-white/75 leading-relaxed max-w-2xl font-light">
-              Since 1994, HAMLO SPORTS has engineered, manufactured, and exported custom sublimated athletic uniforms and teamwear from Sialkot, Pakistan to champions, collegiate programs, and sports leagues across the globe.
+              Since 2011, HAMLO SPORTS has engineered, manufactured, and exported custom sublimated athletic uniforms and teamwear from Sialkot, Pakistan to champions, collegiate programs, and sports leagues across 35+ countries.
             </p>
           </div>
           <div className="absolute right-[-40px] bottom-[-40px] opacity-10 pointer-events-none">
@@ -197,8 +197,8 @@ export default function AboutPage({
               </div>
               <div className="p-5 border border-neutral-200 rounded-[3px]">
                 <Layers size={22} className="text-[var(--accent)] mb-2" />
-                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">Zero Minimum Orders (No MOQ)</h3>
-                <p className="text-xs text-neutral-600">Single athlete replacements or 5,000-piece league programs receive the exact same factory-direct quality.</p>
+                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">15-Set Team Minimum (MOQ)</h3>
+                <p className="text-xs text-neutral-600">Initial custom orders start at 15 sets per design, with re-order support for existing rosters.</p>
               </div>
             </div>
           </div>

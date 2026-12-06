@@ -311,31 +311,35 @@ export default function InquiryPage({
                       >
                         <option value="Baseball">Baseball</option>
                         <option value="Basketball">Basketball</option>
-                        <option value="Football">Football</option>
-                        <option value="Flag Football">Flag Football</option>
-                        <option value="Soccer">Soccer</option>
-                        <option value="Ice Hockey">Ice Hockey</option>
+                        <option value="Cricket">Cricket</option>
                         <option value="Esports">Esports</option>
+                        <option value="Field Hockey">Field Hockey</option>
+                        <option value="Flag Football">Flag Football</option>
+                        <option value="Football">Football</option>
+                        <option value="Ice Hockey">Ice Hockey</option>
                         <option value="Lacrosse">Lacrosse</option>
                         <option value="Rugby">Rugby</option>
+                        <option value="Soccer">Soccer</option>
                         <option value="Softball">Softball</option>
+                        <option value="Tennis">Tennis</option>
                         <option value="Volleyball">Volleyball</option>
                         <option value="Wrestling">Wrestling</option>
+                        <option value="Sports Gloves">Sports Gloves</option>
                       </select>
                     </div>
 
                     <div>
                       <label className="text-[10px] font-bold uppercase tracking-wider block mb-1">
-                        Estimated Batch Quantity
+                        Estimated Batch Quantity (Min 15 Sets)
                       </label>
                       <select
                         value={formData.quantityTier}
                         onChange={(e) => setFormData({ ...formData, quantityTier: e.target.value })}
                         className="w-full px-3 py-2 text-xs border border-gray-300 rounded-[3px] focus:outline-none focus:border-[var(--accent)] bg-white"
                       >
-                        <option value="1 to 24 Sets (Single Team)">1 to 24 Sets (Single Team)</option>
-                        <option value="25 to 50 Sets (Standard Team)">25 to 50 Sets (Standard Team - Save $5/ea)</option>
-                        <option value="51 to 100 Sets (Multiple Squads)">51 to 100 Sets (Multiple Squads - Save $7/ea)</option>
+                        <option value="15 to 24 Sets (Minimum Team Order)">15 to 24 Sets (Minimum Team Order)</option>
+                        <option value="25 to 50 Sets (Standard Team)">25 to 50 Sets (Standard Team - Volume Discount)</option>
+                        <option value="51 to 100 Sets (Multiple Squads)">51 to 100 Sets (Multiple Squads)</option>
                         <option value="101+ Sets (Full League / Best Value)">101+ Sets (Full League / Best Value)</option>
                       </select>
                     </div>
@@ -455,7 +459,7 @@ export default function InquiryPage({
                   </li>
                   <li className="flex items-start gap-2">
                     <Clock size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>33-Day Delivery Benchmark</strong> right to your school/club door.</span>
+                    <span><strong>2–3 Weeks Production</strong> + 3–5 business days air transit (shipping charges apply).</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <ShieldCheck size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />

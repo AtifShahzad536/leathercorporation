@@ -38,7 +38,7 @@ const renderH1 = (text) => `<h${1}>${text}</h${1}>`;
 
 // Helper to clean meta description (under 160 characters, clean UTF-8, no quotes)
 function cleanDesc(text) {
-  if (!text) return 'Custom sublimated team uniforms factory direct from Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, DDP shipping across the USA.';
+  if (!text) return 'Custom sublimated team uniforms factory direct from Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 3–5 day express air shipping (charges apply).';
   let cleaned = text
     .replace(/â€”/g, ' - ')
     .replace(/—/g, ' - ')
@@ -86,13 +86,13 @@ function buildEeatFactTable() {
           </tr>
           <tr>
             <td><strong>Production Turnaround Time</strong></td>
-            <td>8 to 12 Business Days from Final Mockup Approval</td>
+            <td>2 to 3 weeks from Final Mockup Approval</td>
             <td>Integrated Factory Tailoring &amp; Sublimation Ateliers</td>
           </tr>
           <tr>
             <td><strong>US Nationwide Delivery</strong></td>
             <td>3 to 5 Business Days via Expedited Air (DHL Express / FedEx Priority)</td>
-            <td>Delivered Duty Paid (DDP Terms — Zero Customs Tariffs for US Buyers)</td>
+            <td>Express DHL/FedEx Air Freight (Shipping Charges & Local Duties Apply)</td>
           </tr>
           <tr>
             <td><strong>Decoration Technologies</strong></td>
@@ -129,14 +129,14 @@ function buildFaqHtml() {
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <h3 itemprop="name">How long does a custom HAMLO SPORTS uniform order take from first contact to delivery?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-          <p itemprop="text">A standard HAMLO SPORTS team order is finished and ready within 8 to 12 business days following your final digital mockup sign-off, followed by 3 to 5 business days of expedited air delivery directly to your doorstep in the USA. Our digital artwork desk returns high-precision 3D mockups within 12 hours on business days with unlimited free revisions.</p>
+          <p itemprop="text">A standard HAMLO SPORTS team order is finished and ready within 2 to 3 weeks following your final digital mockup sign-off, followed by 3 to 5 business days of expedited air delivery directly to your doorstep in the USA. Our digital artwork desk returns high-precision 3D mockups within 12 hours on business days with unlimited free revisions.</p>
         </div>
       </div>
 
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <h3 itemprop="name">What is the minimum order quantity (MOQ) for custom team uniforms?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-          <p itemprop="text">Our minimum order quantity is just 15 sets for initial team orders. Re-orders and mid-season additions have zero minimums with permanent locked-in tier pricing and zero setup charges.</p>
+          <p itemprop="text">Our minimum order quantity is just 15 sets for initial team orders. Re-orders and mid-season additions have single-piece re-orders for returning teams with permanent locked-in tier pricing and zero setup charges.</p>
         </div>
       </div>
 
@@ -148,9 +148,9 @@ function buildFaqHtml() {
       </div>
 
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-        <h3 itemprop="name">How does DDP shipping work for customers in the United States?</h3>
+        <h3 itemprop="name">How does express air shipping (charges apply) work for customers in the United States?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-          <p itemprop="text">All shipments to the United States are dispatched via DHL Express or FedEx Express under DDP (Delivered Duty Paid) terms. All customs duties, export tariffs, and airport clearance fees are pre-paid by HAMLO SPORTS, ensuring zero surprise fees at delivery.</p>
+          <p itemprop="text">All shipments to the United States are dispatched via DHL Express or FedEx Express under express DHL/FedEx air freight. Calculated shipping charges apply, and buyers are responsible for applicable local import duties unless arranged in writing.</p>
         </div>
       </div>
 
@@ -230,7 +230,7 @@ function buildSitewideNav() {
       <nav aria-label="Policies &amp; Legal">
         <h3>Customer Policies &amp; Guarantees</h3>
         <ul>
-          <li><a href="/shipping-policy/">Fast US Nationwide Delivery (DDP Air Shipping)</a></li>
+          <li><a href="/shipping-policy/">International Express Air Shipping (Charges Apply)</a></li>
           <li><a href="/refund-policy/">100% Free Remake &amp; Quality Guarantee</a></li>
           <li><a href="/terms-conditions/">Commercial Terms &amp; Conditions</a></li>
           <li><a href="/privacy-policy/">Privacy &amp; Data Protection Policy</a></li>
@@ -389,7 +389,7 @@ const homeFeaturedHtml = `
 const homeSemanticHtml = `
   <header>
     ${renderH1('HAMLO SPORTS — Factory Direct Custom Team Uniforms &amp; Athletic Apparel Manufacturer')}
-    <p class="speakable-summary">Professional custom sports uniforms and sublimated athletic apparel manufactured factory-direct in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D digital mockups, 8–12 day production turnaround, and DDP air delivery across the USA.</p>
+    <p class="speakable-summary">Professional custom sports uniforms and sublimated athletic apparel manufactured factory-direct in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D digital mockups, 2–3 week production turnaround, and DDP air delivery across the USA.</p>
     <nav aria-label="Quick Actions">
       <a href="/builder/">3D Interactive Uniform Builder</a> |
       <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |
@@ -425,7 +425,7 @@ const homeSemanticHtml = `
 
 const homeHtml = generateHtml({
   title: 'Custom Team Uniforms | Hamlo Sports Wear Sialkot',
-  description: 'Factory-direct custom team uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 8–12 day production, and DDP delivery across the USA.',
+  description: 'Factory-direct custom team uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, 2–3 week production, and 3–5 day express air delivery (shipping charges apply).',
   canonicalPath: '',
   image: `${BASE_URL}/hamlo-athletes-lineup.png`,
   semanticBodyHtml: homeSemanticHtml
@@ -492,7 +492,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
             name: `What is the turnaround time for custom ${sportName} uniforms?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `Custom ${sportName} uniform orders take 8 to 12 business days in production following digital 3D proof sign-off, plus 3 to 5 business days for expedited air delivery directly to your door in the United States.`
+              text: `Custom ${sportName} uniform orders take 2 to 3 weeks in production following digital 3D proof sign-off, plus 3 to 5 business days for expedited air delivery directly to your door in the United States.`
             }
           },
           {
@@ -500,7 +500,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
             name: `What is the minimum order quantity (MOQ) for ${sportName} uniforms?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `The minimum order quantity is just 15 sets for new custom ${sportName} uniform orders. Re-orders and mid-season fill-ins have zero minimums with permanent locked-in volume pricing.`
+              text: `The minimum order quantity is just 15 sets for new custom ${sportName} uniform orders. Re-orders and mid-season fill-ins have single-piece re-orders for returning teams with permanent locked-in volume pricing.`
             }
           },
           {
@@ -525,7 +525,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
         </ol>
       </nav>
       ${renderH1(`Custom ${escapeHtml(sportName)} Uniforms, Team Jerseys &amp; Performance Apparel`)}
-      <p class="speakable-summary">${escapeHtml(catDesc)} Factory direct from Sialkot, Pakistan. Low 15-set MOQ, complimentary 12-hour 3D digital mockups, 8–12 business day production, and DDP delivery across the United States.</p>
+      <p class="speakable-summary">${escapeHtml(catDesc)} Factory direct from Sialkot, Pakistan. Low 15-set MOQ, complimentary 12-hour 3D digital mockups, 2–3 week production, and 3–5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Category Tools">
         <a href="/builder/">Customize ${escapeHtml(sportName)} in 3D Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |
@@ -542,7 +542,7 @@ for (const [slug, sportName] of Object.entries(sportSlugToCategory)) {
           const feat = p.features && p.features.length > 0 ? p.features[0] : 'Pro-grade sublimated performance fabric';
           return `
             <li>
-              <a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a> — Starting at $${p.price || '44.99'}. ${escapeHtml(feat)}. Low 15-set MOQ, free 3D digital mockup, DDP US delivery.
+              <a href="/${route}/"><strong>${escapeHtml(p.name)}</strong></a> — Starting at $${p.price || '44.99'}. ${escapeHtml(feat)}. Low 15-set MOQ, free 3D digital mockup, 3–5 day express air delivery.
             </li>
           `;
         }).join('\n        ')}
@@ -595,7 +595,7 @@ for (const prod of fullCatalog296) {
 
   // Optimized Meta Description: 135-155 chars, clean UTF-8
   const baseSnippet = ft.description ? ft.description.substring(0, 95) : (prod.features?.[0] || prod.name);
-  const prodDesc = cleanDesc(`${prod.name} in ${fabricName} (${fabricWeight}). 15-set low MOQ, free 12h 3D proof, DDP US delivery. Factory direct Sialkot. ${baseSnippet}`);
+  const prodDesc = cleanDesc(`${prod.name} in ${fabricName} (${fabricWeight}). 15-set low MOQ, free 12h 3D proof, 3–5 day express air delivery. Factory direct Sialkot. ${baseSnippet}`);
 
   // All sibling products in the same sport category for lateral internal links
   const siblings = fullCatalog296.filter(p => p.categorySlug === prod.categorySlug && p.id !== prod.id);
@@ -626,13 +626,6 @@ for (const prod of fullCatalog296) {
         },
         sku: `HAMLO-${(prod.sport || 'TEAM').toUpperCase().replace(/[^A-Z0-9]/g, '-')}-${prod.slug.toUpperCase()}`,
         mpn: `HAMLO-${prod.slug.toUpperCase()}`,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '48',
-          bestRating: '5',
-          worstRating: '1'
-        },
         offers: {
           '@type': 'Offer',
           priceCurrency: 'USD',
@@ -739,13 +732,13 @@ for (const prod of fullCatalog296) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(prod.name))}
-      <p class="speakable-summary">${escapeHtml(ft.description || prod.description || `Custom ${prod.name} engineered factory-direct in our Sialkot, Pakistan manufacturing facility. Starting at $${tier1Price} with a low 15-set team MOQ. Includes complimentary 12-hour 3D digital mockups, 8–12 business day production turnaround, and DDP nationwide delivery across the United States.`)}</p>
+      <p class="speakable-summary">${escapeHtml(ft.description || prod.description || `Custom ${prod.name} engineered factory-direct in our Sialkot, Pakistan manufacturing facility. Starting at $${tier1Price} with a low 15-set team MOQ. Includes complimentary 12-hour 3D digital mockups, 2–3 week production turnaround, and 3–5 day express air delivery (shipping charges apply).`)}</p>
       <nav aria-label="Ordering Actions">
         <a href="/builder/">Customize ${escapeHtml(prod.name)} in 3D Builder</a> |
         <a href="/request-a-quote/">Request Free 3D Digital Mockup &amp; Quote</a> |
         <a href="/sizing-chart/">View Sizing Chart &amp; Fit Guide</a> |
         <a href="/start-custom-orders/">How Team Ordering Works</a> |
-        <a href="/shipping-policy/">US Nationwide DDP Air Shipping Details</a>
+        <a href="/shipping-policy/">International Express Air Shipping Details</a>
       </nav>
     </header>
 
@@ -793,28 +786,28 @@ for (const prod of fullCatalog296) {
           </thead>
           <tbody>
             <tr>
-              <td><strong>1 to 24 units</strong></td>
+              <td><strong>15 to 24 units</strong></td>
               <td>$${tier1Price} / unit</td>
               <td>Includes Free 12-Hour 3D Mockup + Free Player Names &amp; Numbers</td>
-              <td>Pre-Cleared DDP Air Delivery</td>
+              <td>Express Air Freight (Charges Apply)</td>
             </tr>
             <tr>
               <td><strong>25 to 50 units</strong></td>
               <td>$${tier2Price} / unit</td>
               <td>Volume Tier Discount + Unlimited Revisions</td>
-              <td>Pre-Cleared DDP Air Delivery</td>
+              <td>Express Air Freight (Charges Apply)</td>
             </tr>
             <tr>
               <td><strong>51 to 100 units</strong></td>
               <td>$${tier3Price} / unit</td>
               <td>High School / Travel Program Preferred Pricing</td>
-              <td>Pre-Cleared DDP Air Delivery</td>
+              <td>Express Air Freight (Charges Apply)</td>
             </tr>
             <tr>
               <td><strong>101+ units</strong></td>
               <td>$${tier4Price} / unit</td>
               <td>Wholesale / League Organization Bulk Rate</td>
-              <td>Pre-Cleared DDP Air Delivery</td>
+              <td>Express Air Freight (Charges Apply)</td>
             </tr>
           </tbody>
         </table>
@@ -933,7 +926,7 @@ for (const p of secondarySportPages) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(p.title))}
-      <p class="speakable-summary">${escapeHtml(p.desc)} Engineered with high-performance moisture-wicking fabrics in Sialkot, Pakistan with a 15-set low MOQ, free 12-hour 3D digital mockups, and DDP nationwide delivery across the United States.</p>
+      <p class="speakable-summary">${escapeHtml(p.desc)} Engineered with high-performance moisture-wicking fabrics in Sialkot, Pakistan with a 15-set low MOQ, free 12-hour 3D digital mockups, and 3–5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Ordering Actions">
         <a href="/builder/">3D Interactive Uniform Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Mockup</a> |
@@ -1175,7 +1168,7 @@ const staticPages = [
   {
     path: 'how-long-do-custom-uniforms-take',
     title: 'How Long Do Custom Uniforms Take? Production & Delivery Guide',
-    desc: 'Everything you need to know about custom uniform turnaround times: 12-hour 3D proofs, 8-12 day production, and 3-5 day air delivery.'
+    desc: 'Everything you need to know about custom uniform turnaround times: 12-hour 3D proofs, 2-3 week production, and 3-5 day air delivery.'
   },
   {
     path: 'request-a-quote',
@@ -1259,8 +1252,8 @@ const staticPages = [
   },
   {
     path: 'shipping-policy',
-    title: 'DDP Shipping & Global Air Delivery Policy',
-    desc: 'All USA shipments are delivered DDP (Delivered Duty Paid) via DHL or FedEx Express with zero surprise customs fees.'
+    title: 'International Air Shipping & Delivery Policy',
+    desc: 'All USA shipments are delivered express DHL or FedEx air freight (3–5 business days after production). Calculated shipping charges & applicable local duties apply.'
   },
   {
     path: 'disclaimer',
@@ -1369,7 +1362,7 @@ for (const p of staticPages) {
         </ol>
       </nav>
       ${renderH1(escapeHtml(p.title))}
-      <p class="speakable-summary">${escapeHtml(p.desc)} HAMLO SPORTS — Factory direct custom team uniforms manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, and DDP nationwide US delivery.</p>
+      <p class="speakable-summary">${escapeHtml(p.desc)} HAMLO SPORTS — Factory direct custom team uniforms manufactured in Sialkot, Pakistan. 15-set low MOQ, free 12-hour 3D mockups, and 3–5 day express air delivery (shipping charges apply).</p>
       <nav aria-label="Quick Actions">
         <a href="/builder/">3D Interactive Uniform Builder</a> |
         <a href="/request-a-quote/">Request Free Quote &amp; 3D Proof</a> |

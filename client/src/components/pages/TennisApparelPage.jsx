@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Check, Clock, ShieldCheck, ArrowRight, Award, Send } from 'lucide-react';
 import SEO from '../common/SEO';
 import TrustBar from '../common/TrustBar';
+import SportPricingMatrixAndCalculator from '../common/SportPricingMatrixAndCalculator';
 import { useCMS } from '../../context/CMSContext';
 
 export default function TennisApparelPage({ onNavigateInquiry = () => {} }) {
@@ -38,7 +39,7 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Tennis Apparel USA | Team Polos & Skirts | Hamlo Sports Wear"
-        description="Custom tennis apparel for varsity high school teams, collegiate clubs, and academies. Sublimated performance polos, tennis skirts, warmups, and jackets. Low 15-set MOQ, 8–12 day production, DDP USA shipping."
+        description="Custom tennis apparel for varsity high school teams, collegiate clubs, and academies. Sublimated performance polos, tennis skirts, warmups, and jackets. 15-set MOQ, 2–3 week production, 3–5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-tennis-apparel/"
         keywords="custom tennis apparel usa, custom tennis polos, custom tennis team uniforms, custom tennis skirts, collegiate tennis apparel, tennis warm-up jackets"
       />
@@ -52,11 +53,11 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
             CUSTOM TENNIS APPAREL & TEAM POLOS USA
           </h1>
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Equip your tennis roster with lightweight 140 GSM micro-pique sublimated polos, 4-way stretch skirts, and sideline track warmups. Low 15-set minimum order, 12-hour 3D proof turnaround, and fast DDP US delivery.
+            Equip your tennis roster with lightweight 160 GSM micro-pique sublimated polos, 4-way stretch skirts, and sideline track warmups. 15-set minimum order, 12-hour 3D proof turnaround, and 3–5 day express air transit (shipping charges apply).
           </p>
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Low 15-Piece MOQ
+              <Check size={14} className="text-[var(--accent)]" /> 15-Set Team MOQ
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
               <Clock size={14} className="text-[var(--accent)]" /> 12h Free 3D Proof
@@ -74,7 +75,7 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Custom Sublimated Team Polos</h2>
-            <p className="text-xs text-neutral-600 mb-4 leading-relaxed">140 GSM moisture-wicking micro-pique fabric with self-fabric collar, 3-button placket, and sublimated team colors.</p>
+            <p className="text-xs text-neutral-600 mb-4 leading-relaxed">160 GSM moisture-wicking micro-pique fabric with self-fabric collar, 3-button placket, and sublimated team colors.</p>
             <div className="text-sm font-black text-[var(--accent)]">From $32.99 / each</div>
           </div>
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
@@ -89,6 +90,16 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
           </div>
         </div>
       </section>
+
+      <SportPricingMatrixAndCalculator
+        sportLabel="Tennis"
+        packages={[
+          { name: 'Custom Sublimated Team Polo', t1: '$32.99', t2: '$29.99', t3: '$26.99', t4: '$23.99' },
+          { name: 'Custom Tennis Skirt / Skort', t1: '$28.99', t2: '$25.99', t3: '$23.99', t4: '$20.99' },
+          { name: 'Complete Match Kit (Polo + Skirt / Short)', t1: '$58.99', t2: '$53.99', t3: '$48.99', t4: '$42.99' },
+          { name: 'Tennis Sideline Warm-Up Jacket', t1: '$46.99', t2: '$42.99', t3: '$38.99', t4: '$34.99' },
+        ]}
+      />
 
       <section className="w-[96%] max-w-[800px] mx-auto my-14 sm:my-20 bg-white p-8 rounded-[4px] border border-[var(--secondary)]/15 shadow-xl">
         <h2 className="text-xl sm:text-2xl font-black uppercase text-[var(--secondary)] text-center mb-6">

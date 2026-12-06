@@ -14,63 +14,53 @@ export default function CertificationPage({
   const certifications = [
     {
       id: 'OEKO-TEX-100',
-      title: 'OEKO-TEX® Standard 100 Class I (Dye Inks & Textiles)',
-      certNumber: 'OEKO-TEST-2024-8842',
-      issuingBody: 'Hohenstein Textile Testing Institute (Germany)',
-      validity: 'Valid through 2027',
+      title: 'OEKO-TEX® Standard 100 Class I Ink & Textile Standards',
+      certNumber: 'Ink Supplier Compliance (On Request)',
+      issuingBody: 'OEKO-TEX® Certified Sublimation Ink Partners',
+      validity: 'Documentation Available on Request',
       category: 'Non-Toxic Chemical Safety & Skin Purity',
-      description: 'Certifies that all sublimation inks, paper coatings, and synthetic knit textiles are strictly free from harmful substances and safe for intensive sweating athlete contact.',
-      badges: ['Non-Toxic', 'Zero Skin Irritation', 'Eco Passport']
+      description: 'We source sublimation inks and synthetic athletic textiles formulated to be free from harmful substances and safe for intensive athletic skin contact.',
+      badges: ['Non-Toxic Inks', 'Skin-Safe Polyester', 'Eco Compliant']
     },
     {
       id: 'ISO-9001',
-      title: 'ISO 9001:2015 Athletic Apparel Quality Management',
-      certNumber: 'QMS-ISO-9001-PK-0883',
-      issuingBody: 'Bureau Veritas Quality International (BVQI)',
-      validity: 'Annual Surveillance Verified',
-      category: 'Manufacturing Precision & Zero Defect QC',
-      description: 'Comprehensive quality management across pattern grading, digital color calibration, seam burst tolerance, and final barcode packaging.',
-      badges: ['Zero Defect Policy', 'Traceable Batch QR', 'BVQI Audited']
+      title: 'ISO 9001 Quality Management Practices',
+      certNumber: 'Factory QC Protocol (Sialkot)',
+      issuingBody: 'Internal QA & Batch Inspection Desk',
+      validity: 'Active Production Standard',
+      category: 'Manufacturing Precision & Defect Inspection',
+      description: 'Structured quality checks across pattern grading, digital color calibration, seam burst tolerance, and final roster verification before dispatch.',
+      badges: ['Multi-Point QC', 'Roster Check', 'Color Swatching']
     },
     {
-      id: 'SMETA-SEDEX',
-      title: 'SEDEX / SMETA 4-Pillar Ethical Factory Audit',
-      certNumber: 'SMETA-4P-2024-4410',
-      issuingBody: 'SGS International Inspection Services',
-      validity: 'Sedex Advance Approved',
+      id: 'ETHICAL-LABOR',
+      title: 'Ethical Labor & Fair Wage Manufacturing',
+      certNumber: 'Zero Child Labor Pledge',
+      issuingBody: 'Sialkot Export Compliance Standards',
+      validity: 'Audited Facility Policy',
       category: 'Social Responsibility & Fair Living Wages',
-      description: 'Third-party social audit evaluating worker rights, occupational safety, zero child labor enforcement, fair wages, and environmental stewardship.',
+      description: 'Strict commitment to adult-only skilled tailoring, fair living wages, occupational safety, and clean working conditions.',
       badges: ['Fair Living Wage', 'Zero Child Labor', 'Safe Facilities']
     },
     {
-      id: 'BSCI-CODE',
-      title: 'amfori BSCI Code of Conduct Compliance',
-      certNumber: 'BSCI-HAMLO-2024-712',
-      issuingBody: 'amfori Trade Association (Brussels)',
-      validity: 'Grade A Audited Facility',
-      category: 'Workplace Health, Fire Safety & Fair Hours',
-      description: 'Demonstrates world-class workplace conditions, fair overtime compensation, emergency egress compliance, and grievance resolution channels.',
-      badges: ['Grade A Facility', 'Worker Healthcare', 'amfori Certified']
-    },
-    {
       id: 'AATCC-COLOR',
-      title: 'AATCC Wash Durability & Colorfastness Certification',
-      certNumber: 'AATCC-LAB-2024-9102',
-      issuingBody: 'Textile Research & Testing Center (TRTC)',
-      validity: 'Batch Laboratory Verified',
-      category: '100+ High-Heat Wash Color Resistance',
-      description: 'Validates that dye-sublimated graphics and numerals resist cracking, peeling, color bleeding, or fading under repeated industrial athletic wash cycles.',
-      badges: ['Grade 4.5+ Washfast', 'Fade Proof', 'No Bleed']
+      title: 'Wash Durability & Colorfastness Testing',
+      certNumber: 'Sublimation Wash Standard',
+      issuingBody: 'In-House Textile QA Lab',
+      validity: 'Batch Tested',
+      category: 'High-Heat Sublimation Color Resistance',
+      description: 'Molecular dye-sublimation infuses graphics directly into polyester fibers so numbers and logos resist cracking, peeling, or fading under repeated athletic washes.',
+      badges: ['Washfast Sublimation', 'Fade Resistant', 'No Bleed']
     },
     {
       id: 'CPSIA-USA',
-      title: 'CPSIA & California Prop 65 Compliance (USA Standards)',
-      certNumber: 'CPSIA-US-SAFETY-3310',
-      issuingBody: 'Intertek Consumer Testing Services',
-      validity: 'Active Federal Compliance',
+      title: 'US Youth Sports Apparel Safety Guidelines',
+      certNumber: 'US Youth Compliance',
+      issuingBody: 'Consumer Product Safety Standards',
+      validity: 'Active Export Policy',
       category: 'Youth Sports Safety Compliance',
-      description: 'Certifies that all youth garments, drawstrings, zippers, and printing components strictly comply with US Consumer Product Safety Commission rules.',
-      badges: ['Lead & Phthalate Free', 'Youth Safe', 'CPSIA Approved']
+      description: 'Youth team uniforms, trims, and sublimation components are manufactured to align with US youth apparel safety guidelines.',
+      badges: ['Lead & Phthalate Safe', 'Youth Compliant', 'School PO Ready']
     }
   ];
 

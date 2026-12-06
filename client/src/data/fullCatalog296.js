@@ -59,7 +59,7 @@ export const fullCatalog296 = [
       "~165 GSM moisture-wicking polyester performance knit for doubleheaders and tournaments",
       "Sublimated names and numbers included in the per-jersey price; tackle twill is $5 per name and $5 per number, and your quote shows the price for embroidered sleeve patches",
       "Youth (YS-YXL) through adult (XS-4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -73,7 +73,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom full-button baseball jerseys with a traditional button-down placket, athletic cut, and ~165 GSM moisture-wicking polyester performance knit. Each jersey is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Every jersey is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch, with a full button-down placket. Sublimated names and numbers are included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and your quote shows the price for embroidered sleeve patches. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom full-button baseball jerseys with a traditional button-down placket, athletic cut, and ~165 GSM moisture-wicking polyester performance knit. Each jersey is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Every jersey is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch, with a full button-down placket. Sublimated names and numbers are included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and your quote shows the price for embroidered sleeve patches. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-full-button-baseball-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -85,7 +85,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -137,7 +137,7 @@ export const fullCatalog296 = [
       "Raglan Sleeve Construction for Unrestricted Throwing, Batting, and Fielding Motion",
       "Designed for both Baseball and Softball, one Jersey Style, two Diamonds",
       "Sublimation, Tackle Twill, Embroidery, or Screen Printing, pick your Decoration Method",
-      "Youth (YS to YXL) through Adult (XS to 4XL) with Volume Pricing as Low as $34.99/Each on 101+ Pieces"
+      "Youth (YS to YXL) through Adult (XS to 4XL) with Volume Pricing as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -151,7 +151,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom 2 Button Baseball Jerseys that pull on like a T-Shirt and look like Game Day. The Two-Button Henley Placket sits at the Neckline only, no Buttons running down the Chest, giving your Team the Biggest Uninterrupted Design Area of any Baseball Jersey Style. Bigger Logos, Bolder Chest Lettering, Full-Front Sublimated Graphics with nothing breaking up the Artwork. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom 2 Button Baseball Jerseys that pull on like a T-Shirt and look like Game Day. The Two-Button Henley Placket sits at the Neckline only, no Buttons running down the Chest, giving your Team the Biggest Uninterrupted Design Area of any Baseball Jersey Style. Bigger Logos, Bolder Chest Lettering, Full-Front Sublimated Graphics with nothing breaking up the Artwork. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-two-button-baseball-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -163,7 +163,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -229,7 +229,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Pants built for the Slide, the Dive, and everything in between. Double-Ply Reinforced Knees, Snap-Zipper Fly, Elastic Waistband with Belt Loops, and a Sliding Seat. Available in Full Length, Tapered, or Open-Bottom with Piping, Braiding, Pinstripes, or Full Sublimated Graphics from Waist to Ankle. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Pants built for the Slide, the Dive, and everything in between. Double-Ply Reinforced Knees, Snap-Zipper Fly, Elastic Waistband with Belt Loops, and a Sliding Seat. Available in Full Length, Tapered, or Open-Bottom with Piping, Braiding, Pinstripes, or Full Sublimated Graphics from Waist to Ankle. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -241,7 +241,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -293,7 +293,7 @@ export const fullCatalog296 = [
       "Zippered Lower-Leg Openings for Quick on/off over Cleats Without Unlacing",
       "Lightweight Four-Way Stretch Performance Polyester with Moisture-Wicking Properties",
       "Elastic Waistband with Internal Drawcord, Side Pockets, and Optional Zippered Back Pocket",
-      "Youth (YS to YXL) Through Adult (XS to 4XL) with No minimum order quantity required, Volume Pricing on Pants as Low as $39.99/Each on 101+ Pieces"
+      "Youth (YS to YXL) Through Adult (XS to 4XL) with 15-set minimum order quantity required, Volume Pricing on Pants as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -307,7 +307,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Jogger Pants That Give Your Team a Unified Sideline Look from the Bus to the Bullpen. Tapered Fit with Zippered Lower-Leg Openings so Players Can Pull Them on and off over Cleats Without Unlacing, Fully Sublimated in Your Team Colors, Logos, Player Names, and Numbers included in the base unit rate. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Jogger Pants That Give Your Team a Unified Sideline Look from the Bus to the Bullpen. Tapered Fit with Zippered Lower-Leg Openings so Players Can Pull Them on and off over Cleats Without Unlacing, Fully Sublimated in Your Team Colors, Logos, Player Names, and Numbers included in the base unit rate. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-jogger-pants",
     "tierPrices": {
       "tier1": 48.99,
@@ -319,7 +319,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -385,7 +385,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Practice Jerseys built for Daily Training, Batting Practice, and Pregame Warmups. Lightweight Pullover Cut in Moisture-Wicking Polyester with your Team Name, Logo, Player Numbers, and Colors sublimated into the Fabric, cut for the Practice Field. Every Practice Jersey is made direct from our specialized Sialkot, Pakistan manufacturing facility, the same Factory as our Game Day Gear. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Practice Jerseys built for Daily Training, Batting Practice, and Pregame Warmups. Lightweight Pullover Cut in Moisture-Wicking Polyester with your Team Name, Logo, Player Numbers, and Colors sublimated into the Fabric, cut for the Practice Field. Every Practice Jersey is made direct from our specialized Sialkot, Pakistan manufacturing facility, the same Factory as our Game Day Gear. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-practice-jerseys",
     "tierPrices": {
       "tier1": 39.99,
@@ -397,7 +397,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -449,7 +449,7 @@ export const fullCatalog296 = [
       "Full Sublimation Printing for Unlimited Color Designs and Patterns",
       "Tackle Twill Lettering and Numbering for a Classic, Raised Look",
       "Youth and Adult Sizes with Complete Team Size Run Capability",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -475,7 +475,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -541,7 +541,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Crewneck Sweatshirts with a clean Crew Collar, no Hood, and no Drawstrings. Fleece Lined Interior with Ribbed Collar, Cuffs, and Waistband. Layers flat under Dugout Jackets and meets Dress Codes that restrict Hooded Apparel. Full Sublimation for Edge to Edge Graphics or Tackle Twill and Embroidery for a Classic Collegiate Finish. Every Piece is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, then Shipped Directly to Your Team. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Crafted for competitive play, our custom Baseball Crewneck Sweatshirts with a clean Crew Collar, no Hood, and no Drawstrings. Fleece Lined Interior with Ribbed Collar, Cuffs, and Waistband. Layers flat under Dugout Jackets and meets Dress Codes that restrict Hooded Apparel. Full Sublimation for Edge to Edge Graphics or Tackle Twill and Embroidery for a Classic Collegiate Finish. Every Piece is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, then Shipped Directly to Your Team. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-crewneck-sweatshirts",
     "tierPrices": {
       "tier1": 42.99,
@@ -553,7 +553,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -631,7 +631,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 92.99
       },
       {
@@ -683,7 +683,7 @@ export const fullCatalog296 = [
       "Custom Piping, Braiding, or Pinstripes sewn down the Leg in your Team Colors",
       "Full Sublimation, Camo, Gradients, and Color-Matched Designs available",
       "Youth (YS to YXL) through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -697,7 +697,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Full Length Baseball Pants with Reinforced Double-Ply Knees, Open-Bottom or Tapered Leg, and your Team's Colors Sublimated directly into the Fabric. Ankle-Length Cut that drapes over the Cleat. Add Piping, Braiding, or Pinstripes down the Leg, or go Full Sublimation for Unlimited All-Over Graphics. Every Piece is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, then Shipped Directly to Your Team. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Full Length Baseball Pants with Reinforced Double-Ply Knees, Open-Bottom or Tapered Leg, and your Team's Colors Sublimated directly into the Fabric. Ankle-Length Cut that drapes over the Cleat. Add Piping, Braiding, or Pinstripes down the Leg, or go Full Sublimation for Unlimited All-Over Graphics. Every Piece is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, then Shipped Directly to Your Team. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-full-length-baseball-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -709,7 +709,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -775,7 +775,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Full Zip Baseball Hoodies for the Dugout, the Bus, and Early Morning Warmups. Full Length Zipper for easy on and off over Jerseys. Fleece Lined Interior, Kangaroo Pocket, Ribbed Cuffs and Waistband with a Drawstring Hood. Sublimation, Tackle Twill, Embroidery, or Screen Printing available. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Custom Full Zip Baseball Hoodies for the Dugout, the Bus, and Early Morning Warmups. Full Length Zipper for easy on and off over Jerseys. Fleece Lined Interior, Kangaroo Pocket, Ribbed Cuffs and Waistband with a Drawstring Hood. Sublimation, Tackle Twill, Embroidery, or Screen Printing available. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-full-zip-baseball-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -787,7 +787,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -839,7 +839,7 @@ export const fullCatalog296 = [
       "Snap-Zipper Fly, Elastic Waistband with Belt Loops, and two Inset Back Pockets",
       "Piping, Braiding, or Knit-In Pinstripes sewn down the Leg in any Team Color Combination",
       "Full Dye Sublimation prints your Graphics directly into the Double-Knit Fabric, with molecularly infused graphics that will never crack, peel, or fade",
-      "Youth (YS to YXL) through Adult (XS to 4XL), No minimum order quantity required, Volume Pricing starting at $34.99/Each on 101+ Pieces"
+      "Youth (YS to YXL) through Adult (XS to 4XL), 15-set minimum order quantity required, Volume Pricing starting at $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -853,7 +853,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Knicker Style Baseball Pants cut just below the Knee with an Elastic Cuff that puts your Socks and Stirrups on full Display. Double-Ply Reinforced Knees, Sliding Seat, Snap-Zipper Fly, Elastic Waistband with Belt Loops, same Heavy-Duty Build as Full-Length Pants in a Shorter Profile. Add Piping, Braiding, Pinstripes, or Full Sublimation from Waistband to Cuff. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Knicker Style Baseball Pants cut just below the Knee with an Elastic Cuff that puts your Socks and Stirrups on full Display. Double-Ply Reinforced Knees, Sliding Seat, Snap-Zipper Fly, Elastic Waistband with Belt Loops, same Heavy-Duty Build as Full-Length Pants in a Shorter Profile. Add Piping, Braiding, Pinstripes, or Full Sublimation from Waistband to Cuff. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-knicker-style-baseball-pant",
     "tierPrices": {
       "tier1": 44.99,
@@ -865,7 +865,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -916,7 +916,7 @@ export const fullCatalog296 = [
       "Classic Collar with a Professional Finish That Looks Right on the Bench, at Banquets, and on Recruiting Visits",
       "Full Sublimation, Tackle Twill & Embroidery, or Screen Printing for Team Logos, Staff Names, and Program Branding",
       "Men's (XS to 4XL), Women's (XS to 4XL), and Youth (YS to YXL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Polos as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Polos as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -930,7 +930,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Performance Baseball Polos in Moisture Wicking Polyester for Coaches, Staff, and Team Personnel. Classic Collar Design with a Professional Finish for the Sideline, Team Events, and Travel Days. Available with Embroidery, Full Sublimation, Tackle Twill, or Screen Printing. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Crafted for competitive play, our custom Performance Baseball Polos in Moisture Wicking Polyester for Coaches, Staff, and Team Personnel. Classic Collar Design with a Professional Finish for the Sideline, Team Events, and Travel Days. Available with Embroidery, Full Sublimation, Tackle Twill, or Screen Printing. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-performance-baseball-polos",
     "tierPrices": {
       "tier1": 39.99,
@@ -942,7 +942,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -1008,7 +1008,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design Custom Baseball Pullover Hoodies for the Dugout, the Bus Ride, and Early Morning Warmups. Fleece Lined Interior with a Drawstring Hood, Ribbed Cuffs and Waistband, and a Front Kangaroo Pocket. Full Sublimation for All Over Graphics or Tackle Twill and Embroidery for a Classic Stitched Look, HAMLO SPORTS offers both Decoration Methods on the same Hoodie. Every Hoodie is Designed by Our In-House Team and Produced by our own Crew direct from our specialized Sialkot, Pakistan manufacturing facility, from Initial Design to Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Design Custom Baseball Pullover Hoodies for the Dugout, the Bus Ride, and Early Morning Warmups. Fleece Lined Interior with a Drawstring Hood, Ribbed Cuffs and Waistband, and a Front Kangaroo Pocket. Full Sublimation for All Over Graphics or Tackle Twill and Embroidery for a Classic Stitched Look, HAMLO SPORTS offers both Decoration Methods on the same Hoodie. Every Hoodie is Designed by Our In-House Team and Produced by our own Crew direct from our specialized Sialkot, Pakistan manufacturing facility, from Initial Design to Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -1020,7 +1020,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -1086,7 +1086,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Order a Custom Baseball Quarter Zip Pullover designed for Batting Practice, Cage Sessions, and Pregame Warmups. Lightweight Woven Construction with Mesh Ventilation Panels keeps Arms free without the Bulk of a Hoodie or Jacket. Available in Long Sleeve and Short Sleeve with a Low Profile Collar and Zipper Garage. Train in it, Layer it, Swing in it, Throw in it. Every Baseball Quarter Zip Pullover is built from scratch by our Production Team direct from our specialized Sialkot, Pakistan manufacturing facility. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Order a Custom Baseball Quarter Zip Pullover designed for Batting Practice, Cage Sessions, and Pregame Warmups. Lightweight Woven Construction with Mesh Ventilation Panels keeps Arms free without the Bulk of a Hoodie or Jacket. Available in Long Sleeve and Short Sleeve with a Low Profile Collar and Zipper Garage. Train in it, Layer it, Swing in it, Throw in it. Every Baseball Quarter Zip Pullover is built from scratch by our Production Team direct from our specialized Sialkot, Pakistan manufacturing facility. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-quarter-zipper-pullover",
     "tierPrices": {
       "tier1": 46.99,
@@ -1098,7 +1098,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -1150,7 +1150,7 @@ export const fullCatalog296 = [
       "Edge-to-Edge Sublimation wraps Collar, Sleeves, and Body as one Seamless Piece",
       "Tackle Twill, Embroidery, or Screen Printing also available for Names and Logos",
       "Youth (YS to YXL) through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1164,7 +1164,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Round Neck Baseball Jerseys with a clean Crew Collar that sits flat, feels invisible, and never gets in the way. No Buttons, no V-Cut, just a Smooth, Unbroken Neckline that wraps seamlessly into a Fully Sublimated Design. Higher Collar means more Upper Chest Coverage and a wider Print Surface across the Front Panel. Every Round Neck Jersey is Designed by Our In-House Team, then Printed and Assembled by our own Production Crew direct from our specialized Sialkot, Pakistan manufacturing facility, from your Approved Mockup to your Doorstep. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Round Neck Baseball Jerseys with a clean Crew Collar that sits flat, feels invisible, and never gets in the way. No Buttons, no V-Cut, just a Smooth, Unbroken Neckline that wraps seamlessly into a Fully Sublimated Design. Higher Collar means more Upper Chest Coverage and a wider Print Surface across the Front Panel. Every Round Neck Jersey is Designed by Our In-House Team, then Printed and Assembled by our own Production Crew direct from our specialized Sialkot, Pakistan manufacturing facility, from your Approved Mockup to your Doorstep. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-round-neck-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -1176,7 +1176,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -1228,7 +1228,7 @@ export const fullCatalog296 = [
       "Full Sublimation across all Panels, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle Twill, Embroidery, and Screen Printing also available for Chest Logos, Back Numbers, and Sleeve Art",
       "Youth (YS to YXL) through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $84.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $84.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1242,7 +1242,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Dugout Jackets built with a Woven Polyester Shell, Quilted Interior, and Knit Collar, Cuffs, and Waistband in your Team Colors. Full Zip or Full Button Front with Slash Pockets and a Relaxed Athletic Cut that fits over Jerseys. Full Sublimation across every Panel or Tackle Twill and Embroidery for a Stitched Finish. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Crafted for competitive play, our custom Baseball Dugout Jackets built with a Woven Polyester Shell, Quilted Interior, and Knit Collar, Cuffs, and Waistband in your Team Colors. Full Zip or Full Button Front with Slash Pockets and a Relaxed Athletic Cut that fits over Jerseys. Full Sublimation across every Panel or Tackle Twill and Embroidery for a Stitched Finish. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-dugout-jackets",
     "tierPrices": {
       "tier1": 99.99,
@@ -1254,7 +1254,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -1306,7 +1306,7 @@ export const fullCatalog296 = [
       "Crew Neck with Athletic Fit and Tagless Interior",
       "Full Sublimation Prints Your Team Design Across Every Panel, or Go with Screen Printing or Embroidery for Logos and Numbers",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $27.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $27.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1332,7 +1332,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 36.99
       },
       {
@@ -1384,7 +1384,7 @@ export const fullCatalog296 = [
       "Full Button-Down or Pullover Front, your Team's Call",
       "Sublimation, Tackle Twill, Embroidery, or Screen Printing for Names, Numbers, and Logos",
       "Youth (YS to YXL) through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1398,7 +1398,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Sleeveless Baseball Jerseys with a Vest-Cut Build that gives Arms full, Unrestricted Range of Motion, no Fabric, no Drag, no Resistance through the Throw. Open Armholes work solo in the Heat or Layered over a Compression Sleeve. Full Button-Down or Pullover Front available depending on your Team's Preference. Every Sleeveless Jersey is built inside our dedicated factory facility Overseas from First Cut to Final Pack. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Sleeveless Baseball Jerseys with a Vest-Cut Build that gives Arms full, Unrestricted Range of Motion, no Fabric, no Drag, no Resistance through the Throw. Open Armholes work solo in the Heat or Layered over a Compression Sleeve. Full Button-Down or Pullover Front available depending on your Team's Preference. Every Sleeveless Jersey is built inside our dedicated factory facility Overseas from First Cut to Final Pack. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-sleeveless-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -1410,7 +1410,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -1462,7 +1462,7 @@ export const fullCatalog296 = [
       "Four-Way Stretch Compression (85% Polyester / 15% Spandex) Fits Like a Second Skin",
       "Integrated Cup Pocket Compatible with Standard Athletic Cups (Cup Sold Separately)",
       "Moisture-Wicking Quick-Dry Fabric with Mesh Ventilation Zones for All-Day Comfort",
-      "Youth (YS to YXL) Through Adult (XS to 4XL) with No minimum order quantity required, Volume Pricing on Pairs as Low as $39.99/Each on 101+ Pieces"
+      "Youth (YS to YXL) Through Adult (XS to 4XL) with 15-set minimum order quantity required, Volume Pricing on Pairs as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1476,7 +1476,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Sliding Shorts Fully Sublimated in Your Team Colors with Logos, Player Numbers, and Graphics Built into the Compression Fabric. Padded Hip and Thigh Panels Absorb Impact on Slides and Dives. HAMLO SPORTS Builds Sliding Shorts That Match Your Jerseys, Pants, and Entire Team Identity. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Sliding Shorts Fully Sublimated in Your Team Colors with Logos, Player Numbers, and Graphics Built into the Compression Fabric. Padded Hip and Thigh Panels Absorb Impact on Slides and Dives. HAMLO SPORTS Builds Sliding Shorts That Match Your Jerseys, Pants, and Entire Team Identity. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-sliding-shorts",
     "tierPrices": {
       "tier1": 48.99,
@@ -1488,7 +1488,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -1540,7 +1540,7 @@ export const fullCatalog296 = [
       "Moisture-Wicking Performance Polyester That Stays Dry from the First Pitch Through Extra Innings",
       "Multiple Cut-Window Lengths from a Traditional Low Opening to a High Old-School Stirrup",
       "Pairs With Your HAMLO SPORTS Jerseys, Pants, and Warm-Ups so Your Uniform Coordinates from Cap to Cleat",
-      "Youth Through Adult Sizes with No minimum order quantity required, Volume Pricing on Pairs as Low as $19.99/Each on 101+ Pieces"
+      "Youth Through Adult Sizes with 15-set minimum order quantity required, Volume Pricing on Pairs as Low as $19.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1554,7 +1554,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Stirrup Socks That Give Your Team the Classic Stirrup Look Without Layering a Separate Sanitary Sock Underneath. Fully Sublimated in Your Team Colors with Logos, Player Numbers, and Custom Graphics Printed Directly into the Fabric, Unlimited Colors with no Knit-Line Limitations. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Stirrup Socks That Give Your Team the Classic Stirrup Look Without Layering a Separate Sanitary Sock Underneath. Fully Sublimated in Your Team Colors with Logos, Player Numbers, and Custom Graphics Printed Directly into the Fabric, Unlimited Colors with no Knit-Line Limitations. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-stirrup-socks",
     "tierPrices": {
       "tier1": 29.99,
@@ -1566,7 +1566,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 29.99
       },
       {
@@ -1618,7 +1618,7 @@ export const fullCatalog296 = [
       "Ventilated Bottom Cleat Compartment Keeps Dirty Cleats Separated from Clean Gear After Games and Practices",
       "Dugout Fence Hook Lets Players Hang the Bag off the Chain-Link Instead of Tossing It in the Dirt Between Innings",
       "Padded Shoulder Straps, Vented Back Panel, and Multiple Pockets",
-      "No minimum order quantity required, Volume Pricing on Backpacks as Low as $64.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Backpacks as Low as $64.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1632,7 +1632,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Team Backpacks That Carry Every Piece of Game Day Gear and Match Your Uniforms from the Parking Lot to the Dugout. Fully Sublimated in Your Team Colors with Logos, Player Names, and Numbers Built into Durable Denier Fabric. Dedicated Bat Sleeves, Ventilated Cleat Compartment, and a Fence Hook so the Bag Works as Hard as the Player Carrying It. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
+    "description": "Crafted for competitive play, our custom Baseball Team Backpacks That Carry Every Piece of Game Day Gear and Match Your Uniforms from the Parking Lot to the Dugout. Fully Sublimated in Your Team Colors with Logos, Player Names, and Numbers Built into Durable Denier Fabric. Dedicated Bat Sleeves, Ventilated Cleat Compartment, and a Fence Hook so the Bag Works as Hard as the Player Carrying It. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-team-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -1644,7 +1644,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -1696,7 +1696,7 @@ export const fullCatalog296 = [
       "Ventilated Bottom Cleat Compartment Isolates Dirty Cleats from Clean Gear After Games, Practices, and Tournament Weekends",
       "Padded Adjustable Shoulder Strap Plus Carry Handles for Comfortable Transport from the Parking Lot to the Dugout",
       "Multiple Pockets Outside the Main Compartment",
-      "No minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1710,7 +1710,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Team Duffle Bags Built to Haul a Full Game Day Loadout and Match Your Team's Look. Fully Sublimated in Your Team Colors with Logos, Player Names, and Numbers on Durable Denier Fabric. Spacious Main Compartment, Side Bat Sleeves, and a Ventilated Cleat Pocket That Keeps Dirty Cleats Away from Clean Uniforms. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
+    "description": "Crafted for competitive play, our custom Baseball Team Duffle Bags Built to Haul a Full Game Day Loadout and Match Your Team's Look. Fully Sublimated in Your Team Colors with Logos, Player Names, and Numbers on Durable Denier Fabric. Spacious Main Compartment, Side Bat Sleeves, and a Ventilated Cleat Pocket That Keeps Dirty Cleats Away from Clean Uniforms. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-team-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -1722,7 +1722,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -1774,7 +1774,7 @@ export const fullCatalog296 = [
       "Ventilated Cleat Compartment Isolates Dirty Cleats from Clean Uniforms, Gloves, and Personal Items",
       "Carry Handles",
       "Full-Color Dye Sublimation Prints Team Colors, Logos, Player Names, and Numbers Directly into Fabric with Unlimited Colors",
-      "No minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1788,7 +1788,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Traditional Bags Built for Players Who Want a Classic Equipment Bag with Room for Bats, Helmet, Gloves, and Cleats in One Organized Carry. Fully Customizable with Sublimated Team Colors, Logos, and Player Names on Heavy-Duty Fabric Built for Dugout Use and Tournament Travel. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
+    "description": "Crafted for competitive play, our custom Baseball Traditional Bags Built for Players Who Want a Classic Equipment Bag with Room for Bats, Helmet, Gloves, and Cleats in One Organized Carry. Fully Customizable with Sublimated Team Colors, Logos, and Player Names on Heavy-Duty Fabric Built for Dugout Use and Tournament Travel. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Design it to match your team baseball jerseys, one look from the dugout to the bus.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-traditional-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -1800,7 +1800,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -1852,7 +1852,7 @@ export const fullCatalog296 = [
       "Side Pockets for Practice, Warmups, and Travel",
       "9-11 Inch Inseam Length Scaled by Size for Optimal Mobility During Conditioning, Cage Work, and Infield Drills",
       "Coordinates with Your HAMLO SPORTS Jerseys, Pants, Hoodies, and Warm-Ups for a Complete Team Look from Batting Practice to Game Day",
-      "Youth (YS to YXL) Through Adult (XS to 4XL) with No minimum order quantity required, Volume Pricing on Pairs as Low as $29.99/Each on 101+ Pieces"
+      "Youth (YS to YXL) Through Adult (XS to 4XL) with 15-set minimum order quantity required, Volume Pricing on Pairs as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -1866,7 +1866,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Training Shorts Built for Batting Practice, Cage Sessions, Pregame Warmups, Infield Drills, and Summer Conditioning. Lightweight Moisture Wicking Polyester with an Elastic Waistband, Internal Drawcord, and Functional Pockets. Every Pair Is Fully Customizable with Your Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Baseball Training Shorts Built for Batting Practice, Cage Sessions, Pregame Warmups, Infield Drills, and Summer Conditioning. Lightweight Moisture Wicking Polyester with an Elastic Waistband, Internal Drawcord, and Functional Pockets. Every Pair Is Fully Customizable with Your Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-training-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -1878,7 +1878,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -1944,7 +1944,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom V-Neck Baseball Jerseys with a clean Open Collar cut, Relaxed Athletic Fit, and Moisture-Wicking Polyester. Your Sublimated Team Colors, Logo, Player Names, and Numbers Are included in the base unit rate. The V-Neck gives you a Classic Look trusted by Rec Leagues, Co-Ed Teams, and Competitive Programs. Every V-Neck Jersey is Cut, Printed, and Stitched by our Production Team direct from our specialized Sialkot, Pakistan manufacturing facility, from Design File to Delivery Box. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom V-Neck Baseball Jerseys with a clean Open Collar cut, Relaxed Athletic Fit, and Moisture-Wicking Polyester. Your Sublimated Team Colors, Logo, Player Names, and Numbers Are included in the base unit rate. The V-Neck gives you a Classic Look trusted by Rec Leagues, Co-Ed Teams, and Competitive Programs. Every V-Neck Jersey is Cut, Printed, and Stitched by our Production Team direct from our specialized Sialkot, Pakistan manufacturing facility, from Design File to Delivery Box. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-v-neck-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -1956,7 +1956,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -2008,7 +2008,7 @@ export const fullCatalog296 = [
       "Chenille Letter Patches, Tackle Twill, Embroidery, Screen Printing, or Full Sublimation available",
       "Slash Front Pockets",
       "Youth (YS to YXL) through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $94.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $94.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2022,7 +2022,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Varsity Jackets with a Satin Polyester Shell, Quilted Interior Lining, Snap Front Closure, and Striped Knit Collar, Cuffs, and Waistband in your Team Colors. Raglan Sleeves with Contrasting Body and Sleeve Panels for the Classic Two Tone Letterman Look. Decorate with Chenille Letter Patches, Tackle Twill, Embroidery, or Full Sublimation, all applied In House direct from our specialized Sialkot, Pakistan manufacturing facility. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Crafted for competitive play, our custom Baseball Varsity Jackets with a Satin Polyester Shell, Quilted Interior Lining, Snap Front Closure, and Striped Knit Collar, Cuffs, and Waistband in your Team Colors. Raglan Sleeves with Contrasting Body and Sleeve Panels for the Classic Two Tone Letterman Look. Decorate with Chenille Letter Patches, Tackle Twill, Embroidery, or Full Sublimation, all applied In House direct from our specialized Sialkot, Pakistan manufacturing facility. Every Uniform we deliver is Designed by our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-varsity-jackets",
     "tierPrices": {
       "tier1": 109.99,
@@ -2034,7 +2034,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 109.99
       },
       {
@@ -2100,7 +2100,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Baseball Wind Pullovers that resist Wind. Water-Resistant Polyester Shell with Jersey Lined Interior and Mesh Underarm Gussets. Available in V-Neck or Half Zip with Raglan Sleeves, Side Pockets, and Elastic Cuffs. Packable and Layers over any Warmup Top. Every order is made factory-direct in our Sialkot, Pakistan export manufacturing facility, with Zero broker markups: just your design, made the way you approved it. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Built to match your game-day look:.",
+    "description": "Crafted for competitive play, our custom Baseball Wind Pullovers that resist Wind. Water-Resistant Polyester Shell with Jersey Lined Interior and Mesh Underarm Gussets. Available in V-Neck or Half Zip with Raglan Sleeves, Side Pockets, and Elastic Cuffs. Packable and Layers over any Warmup Top. Every order is made factory-direct in our Sialkot, Pakistan export manufacturing facility, with Zero broker markups: just your design, made the way you approved it. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Built to match your game-day look:.",
     "cloudinaryPublicId": "hamlosports/products/baseball/custom-baseball-wind-pullovers",
     "tierPrices": {
       "tier1": 49.99,
@@ -2112,7 +2112,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -2164,7 +2164,7 @@ export const fullCatalog296 = [
       "Deep Zippered Side Pockets Keep Phones, Keys, and Wallets Secure During Travel",
       "Lightweight Moisture-Wicking Polyester, Warm Without the Bulk of Traditional Fleece",
       "Youth (YS to YXL) Through Adult (XS to 4XL) in the Per-Piece Price, No Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Pants as Low as $36.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Pants as Low as $36.99/Each on 101+ Pieces",
       "Tackle Twill, Embroidery, and Screen Printing Also Available",
       "Affordable Team Pricing, zero hidden setup costs, No Hidden Costs"
     ],
@@ -2180,7 +2180,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Joggers Designed for the Pregame Tunnel Walk, Tournament Travel, and Everything in Between. Modern Tapered Fit with Elastic Ankle Cuffs, Adjustable Drawstring Waistband, and Deep Zippered Pockets. Built from Lightweight Moisture Wicking Performance Polyester that Keeps Your Squad Comfortable from Warmups Through Cool Downs. Every Basketball Jogger We Produce is Built and Printed direct from our specialized Sialkot, Pakistan manufacturing facility from Start to Finish. No generic off-the-shelf blanks, No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Basketball Joggers Designed for the Pregame Tunnel Walk, Tournament Travel, and Everything in Between. Modern Tapered Fit with Elastic Ankle Cuffs, Adjustable Drawstring Waistband, and Deep Zippered Pockets. Built from Lightweight Moisture Wicking Performance Polyester that Keeps Your Squad Comfortable from Warmups Through Cool Downs. Every Basketball Jogger We Produce is Built and Printed direct from our specialized Sialkot, Pakistan manufacturing facility from Start to Finish. No generic off-the-shelf blanks, 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-joggers",
     "tierPrices": {
       "tier1": 44.99,
@@ -2192,7 +2192,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -2241,7 +2241,7 @@ export const fullCatalog296 = [
     "features": [
       "Team Colors, Logo, and Design Jacquard-Knitted Directly into the Fiber, molecularly infused graphics that will never crack, peel, or fade",
       "Available in Crew and Mid-Calf Lengths with a Ribbed Cuff",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $14.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $14.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2267,7 +2267,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -2319,7 +2319,7 @@ export const fullCatalog296 = [
       "Ventilated Shoe Pocket at the Base Keeps Sneakers Out of the Main Compartment",
       "Large Capacity in Heavy-Duty Polyester with Reinforced Bottom, Dual-Zip Main Compartment, and Padded Laptop Sleeve",
       "Ergonomic Padded Shoulder Straps with Cushioned Back Panel for Comfortable All-Day Carry",
-      "No minimum order quantity required, Volume Pricing on Backpacks as Low as $64.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Backpacks as Low as $64.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2333,7 +2333,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Order a Custom Basketball Backpack for the Gym and the Road. Each Large-Capacity Bag Features a Dedicated Basketball Compartment, Ventilated Shoe Pocket, and Padded Laptop Sleeve with Your Team Colors Sublimated Across the Body. Add Player Names and Logos in the Decoration Method You Choose. Every Backpack is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility. Your Complete Design is Applied Across the Shell Using Sublimation, Tackle Twill, Embroidery, and Screen Printing. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each backpack counts as one more.",
+    "description": "Order a Custom Basketball Backpack for the Gym and the Road. Each Large-Capacity Bag Features a Dedicated Basketball Compartment, Ventilated Shoe Pocket, and Padded Laptop Sleeve with Your Team Colors Sublimated Across the Body. Add Player Names and Logos in the Decoration Method You Choose. Every Backpack is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility. Your Complete Design is Applied Across the Shell Using Sublimation, Tackle Twill, Embroidery, and Screen Printing. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each backpack counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-backpack",
     "tierPrices": {
       "tier1": 79.99,
@@ -2345,7 +2345,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -2398,7 +2398,7 @@ export const fullCatalog296 = [
       "Full-Panel Sublimation Wraps the Entire Sleeve with Team Colors, Logo, and Numbers, with molecularly infused graphics that will never crack, peel, or fade",
       "Available in Youth Through Adult 2XL with a Tapered, Contoured Fit",
       "Sold Per Sleeve — Order 2 for a Pair, Mix Sizes Within a Single Order at No Extra Cost",
-      "No minimum order quantity required, Volume Pricing on Sleeves as Low as $14.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Sleeves as Low as $14.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2412,7 +2412,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design Custom Basketball Arm Sleeves that Match Your Team's Jerseys, Shorts, and Socks for a Coordinated Look from Wrist to Upper Bicep. Each Sleeve is Built with Four Way Stretch Compression Fabric (~21 inches Length) and a Silicone Grip Band at the Bicep that Locks in Place Through Every Play, No Sliding, No Readjusting. Every Sleeve is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility Using Full-Panel Sublimation so Your Team Colors, Logo, Player Numbers, and Design Wrap the Entire Sleeve, with No Print Layer to Crack or Peel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each sleeve counts as one more.",
+    "description": "Design Custom Basketball Arm Sleeves that Match Your Team's Jerseys, Shorts, and Socks for a Coordinated Look from Wrist to Upper Bicep. Each Sleeve is Built with Four Way Stretch Compression Fabric (~21 inches Length) and a Silicone Grip Band at the Bicep that Locks in Place Through Every Play, No Sliding, No Readjusting. Every Sleeve is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility Using Full-Panel Sublimation so Your Team Colors, Logo, Player Numbers, and Design Wrap the Entire Sleeve, with No Print Layer to Crack or Peel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each sleeve counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-arm-sleeves",
     "tierPrices": {
       "tier1": 22.99,
@@ -2424,7 +2424,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -2475,7 +2475,7 @@ export const fullCatalog296 = [
       "Full Sublimation Dyed into Spandex-Blend Fabric, Preserves Stretch, with molecularly infused graphics that will never crack, peel, or fade",
       "Team-Branded Base Layer Visible Under Game Shorts During Play",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $34.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2489,7 +2489,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Compression Shorts Built from 4 Way Stretch Polyester Spandex. Every Pair Is Sublimated with Your Team Colors, Logo, and Player Numbers Dyed into the Fabric, with No Print Layer to Crack or Peel. Every Pair Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility. Zero broker markups: Just Your Base Layer, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Basketball Compression Shorts Built from 4 Way Stretch Polyester Spandex. Every Pair Is Sublimated with Your Team Colors, Logo, and Player Numbers Dyed into the Fabric, with No Print Layer to Crack or Peel. Every Pair Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility. Zero broker markups: Just Your Base Layer, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-compression-shorts",
     "tierPrices": {
       "tier1": 44.99,
@@ -2501,7 +2501,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -2553,7 +2553,7 @@ export const fullCatalog296 = [
       "Decoration Tailored to Your Fabric — Sublimation on Polyester, Screen Printing on Cotton, Tackle Twill and Embroidery on Either",
       "Ribbed Crewneck Collar, Cuffs, and Waistband for a Structured Fit",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Sweatshirts as Low as $36.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Sweatshirts as Low as $36.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2567,7 +2567,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Crewneck Sweatshirts Built with Premium Fleece Construction and Custom Team Graphics Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. No Hood to Bunch Under Jackets, no Zipper Splitting the Design, Just a Clean Round Neckline with Your Team Colors, Logo, Names, and Numbers Front and Back. Every Sweatshirt Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from Design to Final Stitch, no Outsourced Printing, Zero broker markups. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Crewneck Sweatshirts Built with Premium Fleece Construction and Custom Team Graphics Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. No Hood to Bunch Under Jackets, no Zipper Splitting the Design, Just a Clean Round Neckline with Your Team Colors, Logo, Names, and Numbers Front and Back. Every Sweatshirt Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from Design to Final Stitch, no Outsourced Printing, Zero broker markups. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-crewneck-sweatshirts",
     "tierPrices": {
       "tier1": 42.99,
@@ -2579,7 +2579,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -2631,7 +2631,7 @@ export const fullCatalog296 = [
       "Decoration Tailored to Your Fabric — Sublimation on Polyester, Screen Printing on Cotton, Tackle Twill and Embroidery on Either",
       "Adjustable Drawstring Hood, Front Pockets, and Ribbed Cuffs and Hem",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Hoodies as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Hoodies as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2645,7 +2645,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Full Zip Hoodies Built for Pregame Warmups, Bench Wear, and Team Travel. Soft Fleece-Lined Interior for Warmth, with Custom Team Branding Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. Every Hoodie Ships with Your Team Colors, Logo, Player Names, and Numbers, and Sublimated Designs on the Polyester Option Are included in the base unit rate. Every Hoodie We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Design Sketch to the Final Stitch. Zero broker markups: Just Your Warmup Gear, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Full Zip Hoodies Built for Pregame Warmups, Bench Wear, and Team Travel. Soft Fleece-Lined Interior for Warmth, with Custom Team Branding Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. Every Hoodie Ships with Your Team Colors, Logo, Player Names, and Numbers, and Sublimated Designs on the Polyester Option Are included in the base unit rate. Every Hoodie We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Design Sketch to the Final Stitch. Zero broker markups: Just Your Warmup Gear, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -2657,7 +2657,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -2710,7 +2710,7 @@ export const fullCatalog296 = [
       "Loose Comfortable Fit Sits Over the Game Jersey, Easy to Pull Off Quickly at Check-In",
       "Tackle Twill, Embroidery, and Screen Printing Also Available for Classic Sewn Lettering",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $26.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $26.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2724,7 +2724,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Shooting Shirts as the Top Layer Your Team Wears Over Game Jerseys During Pregame Shootaround, Layup Lines, and Player Introductions. Long Sleeve Moisture-Wicking Performance Fabric with Full Sublimated Team Graphics that Keeps Arms Warm Without Adding Bulk or Restricting Your Shot. Coaches Also Call Them Basketball Warm-Up Shirts. Every Shooting Shirt is Made factory-direct in our Sialkot, Pakistan export manufacturing facility, with Your Team Colors, Logo, Player Names, and Numbers Sublimated Directly into the Fabric. No Blank Shirts with a Logo Ironed On, Fully Custom from First Sketch to Final Stitch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Shooting Shirts as the Top Layer Your Team Wears Over Game Jerseys During Pregame Shootaround, Layup Lines, and Player Introductions. Long Sleeve Moisture-Wicking Performance Fabric with Full Sublimated Team Graphics that Keeps Arms Warm Without Adding Bulk or Restricting Your Shot. Coaches Also Call Them Basketball Warm-Up Shirts. Every Shooting Shirt is Made factory-direct in our Sialkot, Pakistan export manufacturing facility, with Your Team Colors, Logo, Player Names, and Numbers Sublimated Directly into the Fabric. No Blank Shirts with a Logo Ironed On, Fully Custom from First Sketch to Final Stitch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-shooting-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -2736,7 +2736,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -2788,7 +2788,7 @@ export const fullCatalog296 = [
       "Elastic Waistband with Internal Drawstring for a Secure, Stay-in-Place Fit",
       "Moisture-Wicking Performance Mesh with Modern Above-the-Knee Athletic Length",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2802,7 +2802,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Performance Shorts Built for Game Day, Practice, and Pregame Warmups. Team Colors, Logo, and Player Numbers Sublimated Directly into Moisture Wicking Mesh Fabric, with No Print Layer to Crack or Peel. Deep Side Pockets Come Standard with an Elastic Waistband and Internal Drawstring. Every Pair Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility to Your Approved Mockup. Pair with Any HAMLO SPORTS Basketball Jersey for a Coordinated Uniform or Order Standalone for Replacements and Training Camps. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Basketball Performance Shorts Built for Game Day, Practice, and Pregame Warmups. Team Colors, Logo, and Player Numbers Sublimated Directly into Moisture Wicking Mesh Fabric, with No Print Layer to Crack or Peel. Deep Side Pockets Come Standard with an Elastic Waistband and Internal Drawstring. Every Pair Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility to Your Approved Mockup. Pair with Any HAMLO SPORTS Basketball Jersey for a Coordinated Uniform or Order Standalone for Replacements and Training Camps. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-performance-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -2814,7 +2814,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -2866,7 +2866,7 @@ export const fullCatalog296 = [
       "Wrinkle-Resistant Moisture-Wicking Performance Polyester for All-Day Comfort Under Arena Lighting",
       "Ideal for Coaching Staff, Athletic Directors, Booster Clubs, and Player Travel Days",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Polos as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Polos as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2880,7 +2880,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Polo Shirts that Give Your Entire Program a Professional, Unified Look on the Sideline, During Team Travel, and at Banquets. Every Polo Features a Classic 3 Button Collared Design on Wrinkle Resistant Performance Polyester with Your Sublimated Team Colors, Program Logo, and Staff Names included in the base unit rate. Every Uniform We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Polo Shirts that Give Your Entire Program a Professional, Unified Look on the Sideline, During Team Travel, and at Banquets. Every Polo Features a Classic 3 Button Collared Design on Wrinkle Resistant Performance Polyester with Your Sublimated Team Colors, Program Logo, and Staff Names included in the base unit rate. Every Uniform We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-polo-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -2892,7 +2892,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -2944,7 +2944,7 @@ export const fullCatalog296 = [
       "Kangaroo Pocket for Hand Warming",
       "Decoration Tailored to Your Fabric — Sublimation on Polyester, Screen Printing on Cotton, Tackle Twill and Embroidery on Either",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with Ribbed Cuffs and Waistband, no Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Hoodies as Low as $38.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Hoodies as Low as $38.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -2958,7 +2958,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Pullover Hoodies with a Soft Fleece-Lined Interior and Custom Team Branding Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. Classic Pullover Silhouette with Kangaroo Pocket, Drawstring Hood, and Ribbed Cuffs for a Clean, Traditional Team Look. Every Hoodie Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from First Design to Final Stitch, Zero broker markups, no Outsourced Printing. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Pullover Hoodies with a Soft Fleece-Lined Interior and Custom Team Branding Decorated to Your Choice — Sublimation on Polyester, Screen Printing on Cotton, or Tackle Twill and Embroidery on Either. Classic Pullover Silhouette with Kangaroo Pocket, Drawstring Hood, and Ribbed Cuffs for a Clean, Traditional Team Look. Every Hoodie Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from First Design to Final Stitch, Zero broker markups, no Outsourced Printing. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -2970,7 +2970,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -3022,7 +3022,7 @@ export const fullCatalog296 = [
       "Long-Sleeve Coverage with Ribbed Cuffs for Warmth During Cold-Gym Sessions",
       "Lightweight Moisture-Wicking Fabric Breathes Through Cold-Gym Practice — Take It Off Before Live Play to Avoid Overheating",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3036,7 +3036,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Quarter Zip Practice Jerseys Built for Cold Gym Sessions, Early Season Outdoor Practices, and Travel Days. The Quarter Zip Collar Lets Players Adjust Airflow on the Fly, Zipping Up During Warmups and Opening Down When Drills Pick Up. Sublimated Team Colors, Logo, Names, and Numbers included in the base unit rate. Every Quarter Zip Jersey is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility, from Concept Through Final Print. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare every cut and price on our custom basketball jerseys page.",
+    "description": "Crafted for competitive play, our custom Basketball Quarter Zip Practice Jerseys Built for Cold Gym Sessions, Early Season Outdoor Practices, and Travel Days. The Quarter Zip Collar Lets Players Adjust Airflow on the Fly, Zipping Up During Warmups and Opening Down When Drills Pick Up. Sublimated Team Colors, Logo, Names, and Numbers included in the base unit rate. Every Quarter Zip Jersey is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility, from Concept Through Final Print. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare every cut and price on our custom basketball jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-quarter-zip-practice-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -3048,7 +3048,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -3100,7 +3100,7 @@ export const fullCatalog296 = [
       "Dual-Sided Sublimation on Every Piece, Dyed Graphics, with molecularly infused graphics that will never crack, peel, or fade",
       "Double-Ply Moisture-Wicking Mesh Jersey with Its Own Design on Each Side",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Sets as Low as $89.99/Each on 101+ Sets"
+      "15-set minimum order quantity required, Volume Pricing on Sets as Low as $89.99/Each on 101+ Sets"
     ],
     "sizes": [
       "YS",
@@ -3126,7 +3126,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -3178,7 +3178,7 @@ export const fullCatalog296 = [
       "Direct-to-Fabric Sublimation, Tackle Twill, Embroidery, or Screen Printing Available",
       "Lightweight Moisture-Wicking Polyester for Full Games, Summer Tournaments, and Back-to-Back Doubleheaders",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Uniforms as Low as $59.99/Each on 101+ Uniforms",
+      "15-set minimum order quantity required, Volume Pricing on Uniforms as Low as $59.99/Each on 101+ Uniforms",
       "Affordable Team Pricing, zero hidden setup costs, no Hidden Costs"
     ],
     "sizes": [
@@ -3193,7 +3193,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Round Neck Basketball Uniforms Built with the Classic Crew Neck Cut, Clean Neckline, Athletic Fit, Premium Moisture-Wicking Polyester. Every Uniform Ships as a Complete Set: Custom Jersey and Matching Shorts, Personalized with Your Sublimated Team Colors, Logo, Player Names, and Numbers Included in the Per-Set Price. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare every cut and price on our custom basketball jerseys page.",
+    "description": "Crafted for competitive play, our custom Round Neck Basketball Uniforms Built with the Classic Crew Neck Cut, Clean Neckline, Athletic Fit, Premium Moisture-Wicking Polyester. Every Uniform Ships as a Complete Set: Custom Jersey and Matching Shorts, Personalized with Your Sublimated Team Colors, Logo, Player Names, and Numbers Included in the Per-Set Price. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare every cut and price on our custom basketball jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-round-neck-uniforms",
     "tierPrices": {
       "tier1": 69.99,
@@ -3205,7 +3205,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 69.99
       },
       {
@@ -3257,7 +3257,7 @@ export const fullCatalog296 = [
       "Dual-Sided Sublimation Baked Directly into Each Layer of the Fabric, with molecularly infused graphics that will never crack, peel, or fade on Either Side",
       "Double-Ply Moisture-Wicking Mesh Construction: Two Layers, Each with Its Own Design",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $39.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $39.99/Each on 101+ Pieces",
       "Affordable Team Pricing, zero hidden setup costs, no Hidden Costs"
     ],
     "sizes": [
@@ -3284,7 +3284,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -3336,7 +3336,7 @@ export const fullCatalog296 = [
       "Front Zipper Closure with Side Pockets, Ribbed Bomber Collar, Cuffs, and Waistband",
       "Sublimation, Screen Printing, and Tackle Twill Also Available for Full-Color All-Over Designs and Logos",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $84.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $84.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3350,7 +3350,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Satin Bomber Jackets with a Satin Shell, Quilted Polyester Lining for Cold-Weather Travel, and Embroidered Logos with Chenille Patches: the Statement Jacket Your Team Wears Walking into the Arena, Riding the Team Bus, and Representing Your Program off the Court. Every Jacket Is Made factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cutting to Final Embroidery, no Decorated Blanks, Zero broker markups. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Satin Bomber Jackets with a Satin Shell, Quilted Polyester Lining for Cold-Weather Travel, and Embroidered Logos with Chenille Patches: the Statement Jacket Your Team Wears Walking into the Arena, Riding the Team Bus, and Representing Your Program off the Court. Every Jacket Is Made factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cutting to Final Embroidery, no Decorated Blanks, Zero broker markups. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-satin-bomber-jackets",
     "tierPrices": {
       "tier1": 99.99,
@@ -3362,7 +3362,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -3414,7 +3414,7 @@ export const fullCatalog296 = [
       "Full Sublimation with Team Colors, Logos, Names, and Numbers, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle Twill, Embroidery, and Screen Printing Also Available for Classic Sewn Lettering",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, no Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3428,7 +3428,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Shooting Jackets Built for Pregame Warmups and Player Introductions - Lightweight Moisture-Wicking Fabric with Full Sublimated Team Graphics and a Snap-Button Front That Tears Away in One Motion When Your Name Is Called and It's Time to Play. Every Jacket Is Made factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team Colors, Logo, Names, and Numbers Sublimated Directly into the Fabric. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Shooting Jackets Built for Pregame Warmups and Player Introductions - Lightweight Moisture-Wicking Fabric with Full Sublimated Team Graphics and a Snap-Button Front That Tears Away in One Motion When Your Name Is Called and It's Time to Play. Every Jacket Is Made factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team Colors, Logo, Names, and Numbers Sublimated Directly into the Fabric. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-shooting-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -3440,7 +3440,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -3491,7 +3491,7 @@ export const fullCatalog296 = [
       "Full Sublimation Bonds Design into Fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Sublimation, Embroidery, and Screen Printing Match Your Team Colors, Logos, Player Names, and Numbers",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3517,7 +3517,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -3570,7 +3570,7 @@ export const fullCatalog296 = [
       "Sleeveless Silhouette with Moisture-Wicking Quick-Dry Fabric",
       "Versatile for Offseason Conditioning, Summer League, Team Camps, and Casual Team Wear",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3596,7 +3596,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 29.99
       },
       {
@@ -3648,7 +3648,7 @@ export const fullCatalog296 = [
       "Ventilated Shoe Compartment Keeps Sneakers Isolated from Clean Gear",
       "Heavy-Duty 600D Polyester Shell with Reinforced Bottom Panel",
       "Detachable Padded Shoulder Strap Plus Dual Carry Handles for Two Carry Options",
-      "No minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3662,7 +3662,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Team Duffle Bags Built for Tournament Travel, Away Games, and Overnight Road Trips. Wide Mouth Dual Zip Opening Lays Flat for Easy Packing at Hotel Rooms and Locker Rooms. Your Team Colors, Logo, and Player Names Are Sublimated Directly into the Shell in the Per-Piece Price. Every Duffle Bag is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility to Coordinate with Your Team's Jerseys, Warm Ups, and Accessories. Your Entire Design is Sublimated, Stitched, or Printed Across the Polyester Shell from Panel to Panel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each bag counts as one more.",
+    "description": "Crafted for competitive play, our custom Basketball Team Duffle Bags Built for Tournament Travel, Away Games, and Overnight Road Trips. Wide Mouth Dual Zip Opening Lays Flat for Easy Packing at Hotel Rooms and Locker Rooms. Your Team Colors, Logo, and Player Names Are Sublimated Directly into the Shell in the Per-Piece Price. Every Duffle Bag is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility to Coordinate with Your Team's Jerseys, Warm Ups, and Accessories. Your Entire Design is Sublimated, Stitched, or Printed Across the Polyester Shell from Panel to Panel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order them with your custom basketball uniforms: each set counts as one item toward your price tier, and each bag counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-team-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -3674,7 +3674,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -3725,7 +3725,7 @@ export const fullCatalog296 = [
       "Direct-to-Fabric Sublimation, Tackle Twill, Embroidery, or Screen Printing Available",
       "Brushed-Back Polyester Tricot with Elastic Waistband and Interior Drawcord",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Pants as Low as $39.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Pants as Low as $39.99/Each on 101+ Pieces",
       "Affordable Team Pricing, zero hidden setup costs, No Hidden Costs"
     ],
     "sizes": [
@@ -3740,7 +3740,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Tear Away Basketball Pants with Full-Length Snap-Button Sides that Let Players Strip Down to Game Shorts During Intros, Subs, and Halftime. Each Pair is tailored to order with Your Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Pair We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom Tear Away Basketball Pants with Full-Length Snap-Button Sides that Let Players Strip Down to Game Shorts During Intros, Subs, and Halftime. Each Pair is tailored to order with Your Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Pair We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-tear-away-warmup-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -3752,7 +3752,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -3804,7 +3804,7 @@ export const fullCatalog296 = [
       "Direct-to-Fabric Sublimation, Tackle Twill, Embroidery, or Screen Printing Available",
       "Lightweight Moisture-Wicking Polyester",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Uniforms as Low as $59.99/Each on 101+ Uniforms",
+      "15-set minimum order quantity required, Volume Pricing on Uniforms as Low as $59.99/Each on 101+ Uniforms",
       "Affordable Team Pricing, zero hidden setup costs, no Hidden Costs"
     ],
     "sizes": [
@@ -3819,7 +3819,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom V-Neck Basketball Uniforms Cut with a Modern Athletic Neckline. Every Set Ships as a Complete Uniform Including a Custom Jersey and Matching Shorts, Tailored from Lightweight, Moisture-Wicking Polyester and Fully Personalized with Your Sublimated Team Colors, Crest, Player Names, and Numbers Included in the Per-Set Price. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare every cut and price on our custom basketball jerseys page.",
+    "description": "Crafted for competitive play, our custom V-Neck Basketball Uniforms Cut with a Modern Athletic Neckline. Every Set Ships as a Complete Uniform Including a Custom Jersey and Matching Shorts, Tailored from Lightweight, Moisture-Wicking Polyester and Fully Personalized with Your Sublimated Team Colors, Crest, Player Names, and Numbers Included in the Per-Set Price. Every Uniform We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare every cut and price on our custom basketball jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-v-neck-uniforms",
     "tierPrices": {
       "tier1": 69.99,
@@ -3831,7 +3831,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 69.99
       },
       {
@@ -3883,7 +3883,7 @@ export const fullCatalog296 = [
       "Dual-Sided Sublimation Dyed into Each of the Two Layers",
       "Double-Ply Moisture-Wicking Mesh",
       "Youth (YS to YXL) Through Adult (XS to 4XL), Same Price Across Every Size",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -3897,7 +3897,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom V-Neck Reversible Basketball Jerseys with Two Game-Ready Designs in One Jersey. Each Side Is Fully Sublimated with Its Own Colors, Numbers, Logos, and Graphics on Breathable Performance Mesh. Flip at Halftime, Between Tournament Games, or During Practice Scrimmages with no Second Set Needed. Every Jersey We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design on Both Sides, Made the Way You Approved It. No Minimum Order. Free Professional Mockup Showing Both Sides within 12 Hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare every cut and price on our custom basketball jerseys page. Need matching shorts too? See our custom reversible basketball uniforms.",
+    "description": "Crafted for competitive play, our custom V-Neck Reversible Basketball Jerseys with Two Game-Ready Designs in One Jersey. Each Side Is Fully Sublimated with Its Own Colors, Numbers, Logos, and Graphics on Breathable Performance Mesh. Flip at Halftime, Between Tournament Games, or During Practice Scrimmages with no Second Set Needed. Every Jersey We Deliver Is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design on Both Sides, Made the Way You Approved It. 15-set team minimum order. Free Professional Mockup Showing Both Sides within 12 Hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare every cut and price on our custom basketball jerseys page. Need matching shorts too? See our custom reversible basketball uniforms.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-v-neck-reversible-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -3909,7 +3909,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -3960,7 +3960,7 @@ export const fullCatalog296 = [
       "Direct-to-Fabric Sublimation, Tackle Twill, Embroidery, or Screen Printing Available",
       "Adjustable Hood, Elastic Cuffs, and Drawcord Hem Seal Out Wind During Outdoor Warmups",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $34.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $41.99/Each on 101+ Pieces",
       "Affordable Team Pricing, zero hidden setup costs, No Hidden Costs"
     ],
     "sizes": [
@@ -3975,7 +3975,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Basketball Windbreaker Jackets Built with a Wind-Resistant Shell that Blocks Gusts, Sheds Light Rain, and Packs Flat into Any Team Bag. Each Jacket is tailored to order with Your Team Colors, Logo, Player Names, and Numbers, and Your Quote Shows the Price for Each Method. Every Jacket We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Designed to match your team basketball jerseys, from warm-ups to the bench.",
+    "description": "Crafted for competitive play, our custom Basketball Windbreaker Jackets Built with a Wind-Resistant Shell that Blocks Gusts, Sheds Light Rain, and Packs Flat into Any Team Bag. Each Jacket is tailored to order with Your Team Colors, Logo, Player Names, and Numbers, and Your Quote Shows the Price for Each Method. Every Jacket We Deliver is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch. Zero broker markups: Just Your Design, Made the Way You Approved It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Designed to match your team basketball jerseys, from warm-ups to the bench.",
     "cloudinaryPublicId": "hamlosports/products/basketball/custom-basketball-windbreaker-jackets",
     "tierPrices": {
       "tier1": 44.99,
@@ -3987,7 +3987,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -4041,7 +4041,7 @@ export const fullCatalog296 = [
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated base",
       "Relaxed athletic fit with set-in sleeves, comfortable for seated gameplay and stage appearances",
       "Youth through adult 4XL, one price for every size",
-      "No minimum order quantity required; volume pricing on jerseys as low as $27.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $27.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4055,7 +4055,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Short sleeve esports jerseys are the all-around tournament cut: they put your team's brand on stage, on stream and on screen, fully sublimated on lightweight, moisture-wicking polyester for players who sit for hours under hot stage lights. Every jersey is dye-fused with your team logo, sponsor placements, gamertags, and player numbers at the same per-jersey price at each quantity tier, with no per-color charges, no setup fees, and no limits on design complexity. An optional embroidered chest crest adds a raised org badge for teams that want one. Compare every cut on our custom esports jerseys page. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation, not printed on stock blanks like print-on-demand services, so your design is fused into the fabric for colors that pop on camera, and there is no print layer to crack or peel. The short sleeve is the cut most teams run as their primary jersey — set-in sleeves and a relaxed athletic fit built for seated gameplay, on the same fabric, decoration, and pricing as our long sleeve, sleeveless, and quarter-zip cuts. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Short sleeve esports jerseys are the all-around tournament cut: they put your team's brand on stage, on stream and on screen, fully sublimated on lightweight, moisture-wicking polyester for players who sit for hours under hot stage lights. Every jersey is dye-fused with your team logo, sponsor placements, gamertags, and player numbers at the same per-jersey price at each quantity tier, with no per-color charges, no setup fees, and no limits on design complexity. An optional embroidered chest crest adds a raised org badge for teams that want one. Compare every cut on our custom esports jerseys page. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation, not printed on stock blanks like print-on-demand services, so your design is fused into the fabric for colors that pop on camera, and there is no print layer to crack or peel. The short sleeve is the cut most teams run as their primary jersey — set-in sleeves and a relaxed athletic fit built for seated gameplay, on the same fabric, decoration, and pricing as our long sleeve, sleeveless, and quarter-zip cuts. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-short-sleeve-jerseys",
     "tierPrices": {
       "tier1": 32.99,
@@ -4067,7 +4067,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -4121,7 +4121,7 @@ export const fullCatalog296 = [
       "Individual sublimated gamertags, player numbers, and country flags included in the per-jersey price",
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated base",
       "Youth through adult 4XL, one price for every size",
-      "No minimum order quantity required; volume pricing on jerseys as low as $28.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $28.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4135,7 +4135,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Long sleeve esports jerseys give your team more branding space and more coverage, on stage and on stream. Full-length sleeves open up an extended design canvas from shoulder to wrist for sponsor logos, gamertag placement, and bold graphic elements that short sleeve jerseys can't deliver. The jersey is fully sublimated on lightweight, moisture-wicking polyester, with ribbed cuffs. An optional embroidered chest crest adds a raised org badge for teams that want one. Compare every cut on our custom esports jerseys page. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation, with your team colors, logos, sponsor branding, and player details fused into the fabric — No generic off-the-shelf blanks, no print layer to crack or peel. The long sleeve runs warmer for cool LAN and arena venues and carries the most sponsor real estate of any cut, on the same fabric, decoration, and pricing as our short sleeve, sleeveless, and quarter-zip jerseys. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Long sleeve esports jerseys give your team more branding space and more coverage, on stage and on stream. Full-length sleeves open up an extended design canvas from shoulder to wrist for sponsor logos, gamertag placement, and bold graphic elements that short sleeve jerseys can't deliver. The jersey is fully sublimated on lightweight, moisture-wicking polyester, with ribbed cuffs. An optional embroidered chest crest adds a raised org badge for teams that want one. Compare every cut on our custom esports jerseys page. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation, with your team colors, logos, sponsor branding, and player details fused into the fabric — No generic off-the-shelf blanks, no print layer to crack or peel. The long sleeve runs warmer for cool LAN and arena venues and carries the most sponsor real estate of any cut, on the same fabric, decoration, and pricing as our short sleeve, sleeveless, and quarter-zip jerseys. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-long-sleeve-jerseys",
     "tierPrices": {
       "tier1": 34.99,
@@ -4147,7 +4147,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -4201,7 +4201,7 @@ export const fullCatalog296 = [
       "Individual sublimated gamertags, player numbers, and sponsor logos included in the per-jersey price",
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated base",
       "Youth through adult 4XL, one price for every size",
-      "No minimum order quantity required; volume pricing on jerseys as low as $24.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $24.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4227,7 +4227,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -4281,7 +4281,7 @@ export const fullCatalog296 = [
       "Individual sublimated gamertags, player numbers, and sponsor logos included in the per-jersey price",
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated base",
       "Youth through adult 4XL, one price for every size",
-      "No minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4295,7 +4295,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom esports quarter zipper jerseys designed for competitive teams that want built-in temperature control and a polished stage presence beyond a standard crew neck. The quarter-zip collar with chin guard lets players zip up between rounds in cold arenas and zip down during intense matches. The jersey is lightweight, moisture-wicking polyester, and full sublimation is included in the base unit rate. An optional embroidered chest crest adds a raised org badge for teams that want one. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation construction, with your team logo, sponsor branding, and gamertags covering the entire panel surface including the collar stand and zip placket — No generic off-the-shelf blanks, no print layer to crack or peel. The quarter-zip is the most polished, layering-ready cut, on the same fabric, decoration, and pricing as our short sleeve, long sleeve, and sleeveless jerseys. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom esports quarter zipper jerseys designed for competitive teams that want built-in temperature control and a polished stage presence beyond a standard crew neck. The quarter-zip collar with chin guard lets players zip up between rounds in cold arenas and zip down during intense matches. The jersey is lightweight, moisture-wicking polyester, and full sublimation is included in the base unit rate. An optional embroidered chest crest adds a raised org badge for teams that want one. Every jersey is produced in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation construction, with your team logo, sponsor branding, and gamertags covering the entire panel surface including the collar stand and zip placket — No generic off-the-shelf blanks, no print layer to crack or peel. The quarter-zip is the most polished, layering-ready cut, on the same fabric, decoration, and pricing as our short sleeve, long sleeve, and sleeveless jerseys. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-quarter-zipper-jerseys",
     "tierPrices": {
       "tier1": 38.99,
@@ -4307,7 +4307,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -4358,7 +4358,7 @@ export const fullCatalog296 = [
       "Any jersey cut: short sleeve, long sleeve, sleeveless or quarter-zip",
       "Same colors, logos, sponsors and gamertags on every piece, sublimated and included",
       "Optional embroidered crest on the jersey or jacket, priced on your quote",
-      "No minimum order quantity required, zero hidden setup costs, free shipping anywhere in the USA"
+      "15-set minimum order quantity required, zero hidden setup costs, Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -4384,7 +4384,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -4461,7 +4461,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 69.99
       },
       {
@@ -4514,7 +4514,7 @@ export const fullCatalog296 = [
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated design",
       "Brushed-back fleece with a warm, soft interior, ready for full sublimation",
       "Individual sublimated gamertags, sponsor logos, and player numbers included in the per-hoodie price",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4528,7 +4528,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports full zip hoodies, the gaming warm-up layer for teams that need something they can throw on and remove without pulling over headsets or disrupting gear. The full-length front zipper lets players layer over their competition jersey between rounds, during walkouts, and at venue transitions. Every hoodie is cut and sewn in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation that covers the body, hood, sleeves, and both zipper panels with your complete team design on brushed-back fleece. An optional embroidered chest crest adds a raised org badge. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports full zip hoodies, the gaming warm-up layer for teams that need something they can throw on and remove without pulling over headsets or disrupting gear. The full-length front zipper lets players layer over their competition jersey between rounds, during walkouts, and at venue transitions. Every hoodie is cut and sewn in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation that covers the body, hood, sleeves, and both zipper panels with your complete team design on brushed-back fleece. An optional embroidered chest crest adds a raised org badge. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -4540,7 +4540,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -4594,7 +4594,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs and waistband seal warmth while allowing unrestricted hand movement",
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated design",
       "Brushed-back fleece with a warm, soft interior, ready for full sublimation",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4608,7 +4608,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports pullover hoodies, the gaming hoodie designed for long streaming marathons, tournament practice blocks, and content-creation days where your hoodie goes on and stays on. The zipperless front means no metal hardware pressing against your desk during hours of seated play, while the continuous front panel gives sponsors and team branding an unbroken design surface. Every pullover is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that covers the body, hood, sleeves, and kangaroo pocket with your complete team design on brushed-back fleece, with no limited print zones. An optional embroidered chest crest adds a raised org badge. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports pullover hoodies, the gaming hoodie designed for long streaming marathons, tournament practice blocks, and content-creation days where your hoodie goes on and stays on. The zipperless front means no metal hardware pressing against your desk during hours of seated play, while the continuous front panel gives sponsors and team branding an unbroken design surface. Every pullover is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that covers the body, hood, sleeves, and kangaroo pocket with your complete team design on brushed-back fleece, with no limited print zones. An optional embroidered chest crest adds a raised org badge. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -4620,7 +4620,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -4673,7 +4673,7 @@ export const fullCatalog296 = [
       "Optional embroidered chest crest or patch adds a raised, premium org badge",
       "Cropped bomber waist sits at the hip, framing your team jersey without covering sponsor placements",
       "Soft interior lining adds warmth for cold venue halls and convention centers",
-      "No minimum order quantity required; volume pricing on jackets as low as $84.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $84.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4687,7 +4687,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports bomber jackets built for the moments your team is on display — stage walkouts, press appearances, media days, and travel between tournament venues. A classic bomber silhouette with a ribbed knit collar, cuffs, and waistband gives a structured, professional profile that reads clean on camera without the bulk of a hoodie or pullover. Every jacket is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that prints your complete team design across the body, sleeves, and back panel with no blank zones — No generic off-the-shelf blanks. An optional embroidered chest crest or patch adds a raised org badge. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports bomber jackets built for the moments your team is on display — stage walkouts, press appearances, media days, and travel between tournament venues. A classic bomber silhouette with a ribbed knit collar, cuffs, and waistband gives a structured, professional profile that reads clean on camera without the bulk of a hoodie or pullover. Every jacket is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that prints your complete team design across the body, sleeves, and back panel with no blank zones — No generic off-the-shelf blanks. An optional embroidered chest crest or patch adds a raised org badge. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-bomber-jackets",
     "tierPrices": {
       "tier1": 99.99,
@@ -4699,7 +4699,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -4752,7 +4752,7 @@ export const fullCatalog296 = [
       "Optional embroidered chest crest adds a raised, premium org badge over the sublimated design",
       "Tailored close-to-body fit for a clean athletic silhouette on stage",
       "Full-length front zipper for quick layering over competition jerseys between rounds",
-      "No minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4766,7 +4766,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom esports track jackets as your team's warm-up layer for walkouts, team introductions and venue travel. A lightweight athletic shell with a stand-up collar and tailored fit sits sharper on stage and camera than a hoodie or pullover, and the full-length front zipper lets players layer up or strip down to their competition jersey in seconds. Every track jacket is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that prints your complete design across the body, sleeves, collar, and back panel — No generic off-the-shelf blanks, no logo-only decoration. An optional embroidered chest crest adds a raised org badge. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom esports track jackets as your team's warm-up layer for walkouts, team introductions and venue travel. A lightweight athletic shell with a stand-up collar and tailored fit sits sharper on stage and camera than a hoodie or pullover, and the full-length front zipper lets players layer up or strip down to their competition jersey in seconds. Every track jacket is made in-house overseas, direct from our Sialkot manufacturing plant, using cut-and-sew sublimation that prints your complete design across the body, sleeves, collar, and back panel — No generic off-the-shelf blanks, no logo-only decoration. An optional embroidered chest crest adds a raised org badge. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -4778,7 +4778,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -4831,7 +4831,7 @@ export const fullCatalog296 = [
       "Clean crew neckline sits flat under headsets and looks natural on camera",
       "Made for practice sets, fan merch, and giveaways",
       "Youth through adult 4XL in men's, women's, and youth sizing at the same per-piece price",
-      "No minimum order quantity required; volume pricing on shirts as low as $24.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $24.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4845,7 +4845,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports short sleeve t-shirts designed as your team's everyday practice, streaming, and fan-merchandise layer. A relaxed crew-neck delivers all-day comfort without a structured competition-jersey collar, and you can decorate with sublimation, screen printing, or embroidery to suit your design. Every t-shirt is produced in-house overseas, direct from our Sialkot manufacturing plant, with three decoration options: full-panel sublimation for all-over graphics, screen printing for bold logos, or embroidery for a premium stitched finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports short sleeve t-shirts designed as your team's everyday practice, streaming, and fan-merchandise layer. A relaxed crew-neck delivers all-day comfort without a structured competition-jersey collar, and you can decorate with sublimation, screen printing, or embroidery to suit your design. Every t-shirt is produced in-house overseas, direct from our Sialkot manufacturing plant, with three decoration options: full-panel sublimation for all-over graphics, screen printing for bold logos, or embroidery for a premium stitched finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -4857,7 +4857,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -4910,7 +4910,7 @@ export const fullCatalog296 = [
       "Extended sleeve surface adds design real estate for sponsor logos and sleeve graphics",
       "Lightweight fabric at a lower price point for practice sets, fan merch and giveaways",
       "Youth through adult 4XL in men's, women's, and youth sizing at the same per-piece price",
-      "No minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -4924,7 +4924,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports long sleeve t-shirts built for teams that want full-arm coverage without the weight and cost of competition jerseys. A relaxed crew-neck keeps players comfortable in LAN halls, streaming rooms, and late-night practice sessions, and you can decorate with sublimation, screen printing, or embroidery to match your design and budget. Every long sleeve t-shirt is produced in-house overseas, direct from our Sialkot manufacturing plant, with three decoration options: full-panel sublimation for all-over graphics, screen printing for clean logo placement, or embroidery for a premium stitched finish. The full-length sleeves add extra real estate for sponsor logos and sleeve graphics. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports long sleeve t-shirts built for teams that want full-arm coverage without the weight and cost of competition jerseys. A relaxed crew-neck keeps players comfortable in LAN halls, streaming rooms, and late-night practice sessions, and you can decorate with sublimation, screen printing, or embroidery to match your design and budget. Every long sleeve t-shirt is produced in-house overseas, direct from our Sialkot manufacturing plant, with three decoration options: full-panel sublimation for all-over graphics, screen printing for clean logo placement, or embroidery for a premium stitched finish. The full-length sleeves add extra real estate for sponsor logos and sleeve graphics. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -4936,7 +4936,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -4989,7 +4989,7 @@ export const fullCatalog296 = [
       "Ideal for coaches, managers, staff, and players — everyone at the same per-piece price with no role-based upcharges",
       "100% polyester pique with a moisture-wicking finish for all-day comfort",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL, with no extended-size surcharges",
-      "No minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5003,7 +5003,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports polo shirts, the gaming polo that gives your entire organization a polished collared look for press events, sponsor meetings, team travel, and any moment where jerseys feel too casual. Structured polo collar and button placket built for players, coaches, staff, and fans who want branded team gear with a more refined fit. Every esports polo is produced in-house overseas, direct from our Sialkot manufacturing plant, with two decoration options: full-panel sublimation for edge-to-edge color graphics, or a premium embroidered chest logo for a stitched, refined finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports polo shirts, the gaming polo that gives your entire organization a polished collared look for press events, sponsor meetings, team travel, and any moment where jerseys feel too casual. Structured polo collar and button placket built for players, coaches, staff, and fans who want branded team gear with a more refined fit. Every esports polo is produced in-house overseas, direct from our Sialkot manufacturing plant, with two decoration options: full-panel sublimation for edge-to-edge color graphics, or a premium embroidered chest logo for a stitched, refined finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-polo-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -5015,7 +5015,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -5068,7 +5068,7 @@ export const fullCatalog296 = [
       "Embroidered chest logo option for a premium dimensional finish, with names available on the back or sleeve",
       "Ideal for coaching staff, team management, and organization executives at events",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL, all at the same per-piece price",
-      "No minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5082,7 +5082,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports performance polo shirts for when your team needs to look sharp without suiting up in competition jerseys. A structured collar and button placket on an athletic performance build brings business-casual polish to press conferences, sponsor meetings, media appearances, and team travel, with full branding through full-panel sublimation or a premium embroidered chest logo. Every performance polo is produced in-house overseas, direct from our Sialkot manufacturing plant, with two decoration options: full-panel sublimation for edge-to-edge graphics, or a premium embroidered chest logo for a stitched, refined finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports performance polo shirts for when your team needs to look sharp without suiting up in competition jerseys. A structured collar and button placket on an athletic performance build brings business-casual polish to press conferences, sponsor meetings, media appearances, and team travel, with full branding through full-panel sublimation or a premium embroidered chest logo. Every performance polo is produced in-house overseas, direct from our Sialkot manufacturing plant, with two decoration options: full-panel sublimation for edge-to-edge graphics, or a premium embroidered chest logo for a stitched, refined finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-performance-polo-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -5094,7 +5094,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -5147,7 +5147,7 @@ export const fullCatalog296 = [
       "Clean athletic cut with no pockets",
       "Elastic waistband with an interior drawstring",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL, with custom sizing to your own measurements",
-      "No minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5161,7 +5161,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports shorts that complete your team's uniform with matching branded bottoms for tournament stage, LAN events, team photos, and content creation. Full-panel sublimation matches the graphics to your jerseys and outerwear. The fabric is smooth performance poly, not the open mesh of our casual classic shorts. Every pair of esports shorts is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for edge-to-edge graphics across both legs and the waistband, plus an optional embroidered logo for a premium raised finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports shorts that complete your team's uniform with matching branded bottoms for tournament stage, LAN events, team photos, and content creation. Full-panel sublimation matches the graphics to your jerseys and outerwear. The fabric is smooth performance poly, not the open mesh of our casual classic shorts. Every pair of esports shorts is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for edge-to-edge graphics across both legs and the waistband, plus an optional embroidered logo for a premium raised finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-shorts",
     "tierPrices": {
       "tier1": 32.99,
@@ -5173,7 +5173,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -5227,7 +5227,7 @@ export const fullCatalog296 = [
       "Elastic waistband with an interior drawstring",
       "Made for practice sets, fan merch, and giveaways",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL, with custom sizing to your own measurements",
-      "No minimum order quantity required; volume pricing on pairs as low as $27.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $27.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5241,7 +5241,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports classic shorts with a basketball style mesh cut built for practice days, warmup sessions, content creation, and casual team wear. Relaxed fit with breathable mesh fabric and custom side stripe options that keep your team branding visible without the fitted feel of competition performance shorts. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for graphics across both legs, the waistband, and side panels, plus optional screen-printed logos for clean, bold marks. Sublimated team colors are dyed into the open basketball-style mesh, not stitched on. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports classic shorts with a basketball style mesh cut built for practice days, warmup sessions, content creation, and casual team wear. Relaxed fit with breathable mesh fabric and custom side stripe options that keep your team branding visible without the fitted feel of competition performance shorts. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for graphics across both legs, the waistband, and side panels, plus optional screen-printed logos for clean, bold marks. Sublimated team colors are dyed into the open basketball-style mesh, not stitched on. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-classic-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -5253,7 +5253,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -5306,7 +5306,7 @@ export const fullCatalog296 = [
       "Optional embroidered logo on the hip or leg for a premium raised finish",
       "Athletic fit sits closer to the body for a streamlined, gym-ready silhouette",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL, with custom sizing to your own measurements",
-      "No minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5320,7 +5320,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports training shorts built for gym sessions, physical conditioning, and warm-up routines that competitive gaming teams treat as daily practice. The athletic fit with built-in liner and moisture-wicking fabric keeps players comfortable through boot camp workouts, fitness drills, and pre-tournament stretching. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for graphics across both legs and the waistband, plus an optional embroidered logo for a stitched raised finish. A built-in liner gives secure coverage without layering a separate compression short. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports training shorts built for gym sessions, physical conditioning, and warm-up routines that competitive gaming teams treat as daily practice. The athletic fit with built-in liner and moisture-wicking fabric keeps players comfortable through boot camp workouts, fitness drills, and pre-tournament stretching. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for graphics across both legs and the waistband, plus an optional embroidered logo for a stitched raised finish. A built-in liner gives secure coverage without layering a separate compression short. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -5332,7 +5332,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -5385,7 +5385,7 @@ export const fullCatalog296 = [
       "Optional embroidered logo on the hip or leg for a premium raised finish",
       "Elastic waistband with an interior drawstring",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL for players, coaches and staff in one order",
-      "No minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5399,7 +5399,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports pants built for team travel, cold-venue warmth, walkout entrances, and warm-up layers before stage play. The full-length athletic fit with moisture-wicking fabric and zippered side pockets gives players a coordinated branded look from arrival through departure. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for full-leg graphics and side-stripe patterns, plus an optional embroidered logo for a stitched raised finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports pants built for team travel, cold-venue warmth, walkout entrances, and warm-up layers before stage play. The full-length athletic fit with moisture-wicking fabric and zippered side pockets gives players a coordinated branded look from arrival through departure. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for full-leg graphics and side-stripe patterns, plus an optional embroidered logo for a stitched raised finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -5411,7 +5411,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -5464,7 +5464,7 @@ export const fullCatalog296 = [
       "Optional embroidered logo on the hip or thigh for a premium raised finish",
       "Tapered leg with elastic ankle cuffs for a modern, streetwear-inspired silhouette",
       "Men's and women's sizes XS to 4XL and youth sizes YS to YXL for players, staff and fans in one order",
-      "No minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5478,7 +5478,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports jogger pants with a tapered athletic fit and soft fleece interior built for streaming sessions, lounge wear, casual team days, and cold-weather comfort. The elastic ankle cuffs and zippered side pockets give players a modern fitted silhouette that looks clean on camera and during team content. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for full-leg graphics and custom patterns, plus an optional embroidered logo for a stitched raised finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports jogger pants with a tapered athletic fit and soft fleece interior built for streaming sessions, lounge wear, casual team days, and cold-weather comfort. The elastic ankle cuffs and zippered side pockets give players a modern fitted silhouette that looks clean on camera and during team content. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, using full-panel sublimation for full-leg graphics and custom patterns, plus an optional embroidered logo for a stitched raised finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -5490,7 +5490,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -5543,7 +5543,7 @@ export const fullCatalog296 = [
       "Adjustable snapback closure in one style, with no separate sizing runs",
       "Curved or flat brim options to match your team's brand identity",
       "Moisture-wicking sweatband for long gaming sessions",
-      "No minimum order quantity required; volume pricing on caps as low as $17.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on caps as low as $17.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5557,7 +5557,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports caps with a structured 6-panel design and adjustable snapback closure built for tournament walkouts, stream appearances, content shoots, and fan merchandise. The curved or flat brim options and moisture-wicking sweatband give players a clean branded look on camera and at LAN events. Every cap is produced in-house overseas, direct from our Sialkot manufacturing plant, with your choice of decoration: embroidery for raised, dimensional logos and gamertags, or full-panel sublimation for all-over graphics across every panel. Curved or flat brim, adjustable snapback. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports caps with a structured 6-panel design and adjustable snapback closure built for tournament walkouts, stream appearances, content shoots, and fan merchandise. The curved or flat brim options and moisture-wicking sweatband give players a clean branded look on camera and at LAN events. Every cap is produced in-house overseas, direct from our Sialkot manufacturing plant, with your choice of decoration: embroidery for raised, dimensional logos and gamertags, or full-panel sublimation for all-over graphics across every panel. Curved or flat brim, adjustable snapback. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-caps",
     "tierPrices": {
       "tier1": 24.99,
@@ -5569,7 +5569,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 24.99
       },
       {
@@ -5621,7 +5621,7 @@ export const fullCatalog296 = [
       "Optional embroidered logo or patch for a raised, premium finish",
       "Multiple storage pockets outside the main compartment",
       "Ergonomic padded shoulder straps distribute weight evenly for comfortable all-day carry",
-      "No minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5635,7 +5635,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports backpacks with a padded laptop compartment for tournament travel, gaming events, and daily team use. One branded team bag carries the whole setup, with multiple storage pockets and shoulder straps. Every backpack is produced in-house overseas, direct from our Sialkot manufacturing plant, with full-panel sublimation for graphics across the entire bag, plus an optional embroidered logo or patch for a raised finish. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports backpacks with a padded laptop compartment for tournament travel, gaming events, and daily team use. One branded team bag carries the whole setup, with multiple storage pockets and shoulder straps. Every backpack is produced in-house overseas, direct from our Sialkot manufacturing plant, with full-panel sublimation for graphics across the entire bag, plus an optional embroidered logo or patch for a raised finish. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -5647,7 +5647,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -5699,7 +5699,7 @@ export const fullCatalog296 = [
       "Full sublimation with edge-to-edge graphics wrapping team branding and sponsor logos wrist to bicep",
       "Sold as a matching pair for both arms — or keep one as a spare",
       "Available in youth and adult sizes for a consistent compression fit in one team order",
-      "No minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -5713,7 +5713,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports arm sleeves, the gaming arm sleeves with a compression poly-spandex fit and moisture-wicking fabric, built for tournament play, streaming sessions, and daily practice. A non-slip silicone grip holds each sleeve in place. Sold as a matching pair and fully sublimated wrist to bicep. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, with full sublimation that prints your team logos, gamertags, sponsor branding, and custom patterns directly into the compression fabric, so there is no print layer to crack or peel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom esports arm sleeves, the gaming arm sleeves with a compression poly-spandex fit and moisture-wicking fabric, built for tournament play, streaming sessions, and daily practice. A non-slip silicone grip holds each sleeve in place. Sold as a matching pair and fully sublimated wrist to bicep. Every pair is produced in-house overseas, direct from our Sialkot manufacturing plant, with full sublimation that prints your team logos, gamertags, sponsor branding, and custom patterns directly into the compression fabric, so there is no print layer to crack or peel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-arm-sleeves",
     "tierPrices": {
       "tier1": 22.99,
@@ -5725,7 +5725,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -5777,9 +5777,9 @@ export const fullCatalog296 = [
       "Sponsor-logo zones on the chest, back and sleeves",
       "Optional embroidered crest, priced on your quote",
       "Youth YS–YXL through adult 4XL, all at the same tier price",
-      "No minimum order quantity required and zero hidden setup costs",
+      "15-set minimum order quantity required and zero hidden setup costs",
       "Free mockup within 12 hours, unlimited changes",
-      "Free rush when production allows"
+      "expedited production (rush fees apply) when production allows"
     ],
     "sizes": [
       "YS",
@@ -5793,7 +5793,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom esports jerseys for gaming orgs, clubs and school teams, with no minimum order. Every jersey carries your team design, logos, sponsor marks, gamertags and player numbers, dyed in by full sublimation and included in the price. Prices differ by cut: short-sleeve and sleeveless from $32.99, long-sleeve from $34.99 and quarter-zip from $38.99 per player for 1 to 24 pieces, and shipping anywhere in the USA is free. Every cut is lightweight moisture-wicking polyester that stays comfortable through long sessions. Send your logo or a sketch, and a free mockup comes back within 12 hours.",
+    "description": "Custom esports jerseys for gaming orgs, clubs and school teams, with 15-set team minimum order. Every jersey carries your team design, logos, sponsor marks, gamertags and player numbers, dyed in by full sublimation and included in the price. Prices differ by cut: short-sleeve and sleeveless from $32.99, long-sleeve from $41.99 and quarter-zip from $38.99 per player for 15 to 24 pieces, and shipping anywhere in the USA is free. Every cut is lightweight moisture-wicking polyester that stays comfortable through long sessions. Send your logo or a sketch, and a free mockup comes back within 12 hours.",
     "cloudinaryPublicId": "hamlosports/products/esports/custom-esports-jerseys",
     "tierPrices": {
       "tier1": 38.99,
@@ -5805,7 +5805,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -5860,7 +5860,7 @@ export const fullCatalog296 = [
       "9 to 11 Inch Flag Football-Appropriate Inseam",
       "Standalone Game-Day Short or Base Layer Under Athletic Shorts",
       "Sublimation and Screen Printing for Bold Marks. Tackle Twill and Embroidery Are Not Used",
-      "As Low as $32.99/Pair on 101+ Pairs, zero hidden setup costs, No Hidden Charges, Free Shipping Anywhere in the USA"
+      "As Low as $32.99/Pair on 101+ Pairs, zero hidden setup costs, No Hidden Charges, Express Air Shipping (Charges Apply) Anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -5874,7 +5874,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football compression shorts built for a clean team look on the field. 4-way stretch, moisture-wicking fabric keeps players comfortable through every sprint, cut, and flag pull. Fully sublimated with your team colors, logos, and player numbers, nothing printed on top. Wear them on their own as a flag-belt-clean game-day short, or layer them under athletic or training shorts as a base layer for hot-weather wicking. Sublimated team colors and numbers on the 4-way stretch knit. Tackle twill and embroidery are not used on a compression base layer. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football compression shorts built for a clean team look on the field. 4-way stretch, moisture-wicking fabric keeps players comfortable through every sprint, cut, and flag pull. Fully sublimated with your team colors, logos, and player numbers, nothing printed on top. Wear them on their own as a flag-belt-clean game-day short, or layer them under athletic or training shorts as a base layer for hot-weather wicking. Sublimated team colors and numbers on the 4-way stretch knit. Tackle twill and embroidery are not used on a compression base layer. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-compression-shorts",
     "tierPrices": {
       "tier1": 42.99,
@@ -5886,7 +5886,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -5939,7 +5939,7 @@ export const fullCatalog296 = [
       "Full Sublimation Printing Dyes Logos, Numbers, and Graphics into the Fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Unlimited Free Mockup Changes, Nothing Is Made Until You Approve the Design",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with Custom Sizing Available, No Upcharge on Any Size",
-      "No Minimums, Order 1 Jersey or Outfit the Entire League, Volume Pricing as Low as $39.99/Each on 101+ Pieces",
+      "15-Set Team Minimum (Single Re-Orders Supported), Volume Pricing as Low as $39.99/Each on 101+ Pieces",
       "Sublimation, Tackle Twill, Embroidery, and Screen Printing Available to Match Any Design Style"
     ],
     "sizes": [
@@ -5966,7 +5966,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -6019,7 +6019,7 @@ export const fullCatalog296 = [
       "100% polyester tricot performance shell, lightweight and breathable for warm-weather sideline wear and all-day comfort between games",
       "All four decoration methods supported on the tricot shell — dye-sublimation, tackle twill, embroidery, and screen printing",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimums: order 1 pair or 500+, with tiered volume pricing landing at $36.99/Pair on 101+ Pairs",
+      "15-Set Team Minimum (Single Re-Orders Supported), with tiered volume pricing landing at $36.99/Pair on 101+ Pairs",
       "Free US shipping — affordable team pricing, zero hidden setup costs, no hidden costs"
     ],
     "sizes": [
@@ -6034,7 +6034,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football joggers built for the way teams actually move off the field — modern tapered fit, elastic ankle cuffs, deep zip side pockets, and interior drawstring waistband on a 100% polyester tricot performance shell. Each pair is tailored to order with your sublimated team colors, logo, and branding included in the base unit rate. HAMLO SPORTS designs every pair with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first sketch to final stitch. Each pair takes all four decoration methods: full sublimation across the body, tackle twill leg numbers, embroidered crest, and screen-printed sponsor marks. No minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football joggers built for the way teams actually move off the field — modern tapered fit, elastic ankle cuffs, deep zip side pockets, and interior drawstring waistband on a 100% polyester tricot performance shell. Each pair is tailored to order with your sublimated team colors, logo, and branding included in the base unit rate. HAMLO SPORTS designs every pair with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first sketch to final stitch. Each pair takes all four decoration methods: full sublimation across the body, tackle twill leg numbers, embroidered crest, and screen-printed sponsor marks. 15-set team minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-joggers",
     "tierPrices": {
       "tier1": 44.99,
@@ -6046,7 +6046,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -6099,7 +6099,7 @@ export const fullCatalog296 = [
       "3-method decoration: sublimation across the body for team colors and graphics, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks (no tackle twill)",
       "Practice-tier training top — built for daily drills, conditioning days, and outdoor cool-weather sessions so game-day jerseys stay competition-ready",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on shirts as low as $27.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs, free shipping anywhere in the USA"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $27.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs, Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -6113,7 +6113,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Long Sleeve Training Shirts Crafted for competitive play, our custom flag football long sleeve training shirts built for daily practices, conditioning days, and outdoor drills, lightweight moisture-wicking polyester, crew neck, athletic fit, full arm coverage for cooler weather. Save your game-day jerseys for competition, Each shirt is tailored to order with your sublimated team colors, logo, and branding in the per-piece price. Decorated 3-method on a 100% polyester performance fabric: full sublimation across the body for team colors and graphics, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. Tackle twill is not used on training shirts. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Long Sleeve Training Shirts Crafted for competitive play, our custom flag football long sleeve training shirts built for daily practices, conditioning days, and outdoor drills, lightweight moisture-wicking polyester, crew neck, athletic fit, full arm coverage for cooler weather. Save your game-day jerseys for competition, Each shirt is tailored to order with your sublimated team colors, logo, and branding in the per-piece price. Decorated 3-method on a 100% polyester performance fabric: full sublimation across the body for team colors and graphics, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. Tackle twill is not used on training shirts. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-long-sleeve-training-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -6125,7 +6125,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -6178,7 +6178,7 @@ export const fullCatalog296 = [
       "Breathable Mesh Panel Ventilation for High-Intensity Training in Warm Weather and Indoor Facilities",
       "Flag-Belt-Friendly Cut That Sits Clean at the Waist, No Excess Material to Interfere During Live Reps",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with Custom Sizing Available, No Upcharge on Any Size",
-      "No Minimums, Order 1 Jersey or Outfit Your Whole Roster, Volume Pricing as Low as $30.99/Each on 101+ Pieces",
+      "15-Set Team Minimum (Single Re-Orders Supported), Volume Pricing as Low as $30.99/Each on 101+ Pieces",
       "Decorated by Sublimation Only: Training Numbers, Colors, and Logos Dyed into the Fabric (Raised Tackle-Twill Numbers Are Reserved for the Game Jersey)"
     ],
     "sizes": [
@@ -6193,7 +6193,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football practice jerseys for the daily grind, drills, scrimmages, and preseason camps. Moisture-wicking fabric with logos, numbers, and colors sublimated into the fabric so your squad looks organized and unified in training. These are not blank pinnies — they are fully branded, custom-designed training jerseys priced so you can order extras for tryouts, new players, and mid-season replacements without breaking your budget. Team colors, numbers, and logo sublimated in. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football practice jerseys for the daily grind, drills, scrimmages, and preseason camps. Moisture-wicking fabric with logos, numbers, and colors sublimated into the fabric so your squad looks organized and unified in training. These are not blank pinnies — they are fully branded, custom-designed training jerseys priced so you can order extras for tryouts, new players, and mid-season replacements without breaking your budget. Team colors, numbers, and logo sublimated in. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-practice-jerseys",
     "tierPrices": {
       "tier1": 38.99,
@@ -6205,7 +6205,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -6258,7 +6258,7 @@ export const fullCatalog296 = [
       "Embroidery available for a raised, premium chest crest or sleeve patch — stitched on the stable chest panel where minimal stretch keeps thread crisp",
       "Quarter-zip neckline with chin garage seals warmth at the throat or opens for ventilation when intensity climbs",
       "Youth (YS to YXL) through adult (XS to 4XL) with every player on your roster sized and priced the same, no upcharge on any size",
-      "No minimum order quantity required; volume pricing on pullovers as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pullovers as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -6272,7 +6272,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "$34.99/each on 101+ pieces.",
+    "description": "$41.99/each on 101+ pieces.",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-quarter-zip-pullover",
     "tierPrices": {
       "tier1": 44.99,
@@ -6284,7 +6284,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -6337,7 +6337,7 @@ export const fullCatalog296 = [
       "Full Sublimation Printing, Colors, Logos, and Numbers Dyed into the Fabric",
       "Athletic Above-the-Knee Cut, Unrestricted Movement",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No Minimums, Order 1 Pair or Outfit the Entire League with Volume Pricing as Low as $39.99/Each on 101+ Pieces"
+      "15-Set Team Minimum (Single Re-Orders Supported), $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -6351,7 +6351,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football shorts made for game day. Pocketless athletic cut, elastic drawstring waist, lightweight moisture-wicking polyester, and fully sublimated team graphics, with no print layer to crack or peel. Your sublimated colors, logo, and player numbers are included in the base unit rate. Every pair is cut to sit cleanly with flag belts. Team colors, logo, and player numbers are sublimated into the poly mesh at the per-pair price, with embroidery or screen printing available for crests and sponsor marks (no tackle twill on shorts). No minimum orders. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football shorts made for game day. Pocketless athletic cut, elastic drawstring waist, lightweight moisture-wicking polyester, and fully sublimated team graphics, with no print layer to crack or peel. Your sublimated colors, logo, and player numbers are included in the base unit rate. Every pair is cut to sit cleanly with flag belts. Team colors, logo, and player numbers are sublimated into the poly mesh at the per-pair price, with embroidery or screen printing available for crests and sponsor marks (no tackle twill on shorts). 15-set team minimum orders. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-shorts",
     "tierPrices": {
       "tier1": 46.99,
@@ -6363,7 +6363,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -6416,7 +6416,7 @@ export const fullCatalog296 = [
       "3-method decoration: sublimation across the body, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks (no tackle twill)",
       "Practice-tier training tank — built for hot-weather drills and indoor conditioning so the game-day sleeveless jersey stays competition-ready",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on tanks as low as $29.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs, free shipping anywhere in the USA"
+      "15-set minimum order quantity required; volume pricing on tanks as low as $29.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs, Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -6430,7 +6430,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Sleeveless Training Tank Crafted for competitive play, our custom flag football sleeveless training tanks for hot practice days: lightweight moisture-wicking polyester with an open shoulder design. Each tank is tailored to order with your sublimated team colors, logo, and branding included in the base unit rate. Decorated 3-method on 100% polyester performance mesh: full sublimation across the body for team colors and graphics, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. Tackle twill is not used on training tanks. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Sleeveless Training Tank Crafted for competitive play, our custom flag football sleeveless training tanks for hot practice days: lightweight moisture-wicking polyester with an open shoulder design. Each tank is tailored to order with your sublimated team colors, logo, and branding included in the base unit rate. Decorated 3-method on 100% polyester performance mesh: full sublimation across the body for team colors and graphics, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. Tackle twill is not used on training tanks. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-sleeveless-training-tank",
     "tierPrices": {
       "tier1": 38.99,
@@ -6442,7 +6442,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -6494,7 +6494,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs for a close fit at the wrists",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
       "Coordinates with your existing HAMLO SPORTS jerseys, shorts, and warm-up pants for a unified team look",
-      "No minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -6508,7 +6508,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Team Jackets Crafted for competitive play, our custom flag football team jackets for the sideline and tournament travel, with a full-length front zipper and ribbed cuffs. Each jacket is tailored to order with your sublimated team colors, logo, player names, and coaching staff details included in the base unit rate. Every flag football jacket we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Team Jackets Crafted for competitive play, our custom flag football team jackets for the sideline and tournament travel, with a full-length front zipper and ribbed cuffs. Each jacket is tailored to order with your sublimated team colors, logo, player names, and coaching staff details included in the base unit rate. Every flag football jacket we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-team-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -6520,7 +6520,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -6586,7 +6586,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Flag football uniform sets from HAMLO SPORTS give each player a matching jersey and shorts, sublimated in your team colors with your logo, names and numbers. Our flag football uniform packages have no minimum order, so you can order 1 set or outfit the whole league. Your whole order is made in the same dye batch, so the jersey and shorts colors match. Sublimated team colors, logo, names and numbers are included in the per-set price. Tackle twill is +$5 per name and +$5 per number, and your quote shows the price for embroidery or screen printing. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Flag football uniform sets from HAMLO SPORTS give each player a matching jersey and shorts, sublimated in your team colors with your logo, names and numbers. Our flag football uniform packages have 15-set team minimum order, so you can order 1 set or outfit the whole league. Your whole order is made in the same dye batch, so the jersey and shorts colors match. Sublimated team colors, logo, names and numbers are included in the per-set price. Tackle twill is +$5 per name and +$5 per number, and your quote shows the price for embroidery or screen printing. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-uniform-sets",
     "tierPrices": {
       "tier1": 89.99,
@@ -6598,7 +6598,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -6652,7 +6652,7 @@ export const fullCatalog296 = [
       "Decorated four ways: sublimation for body graphics, tackle twill for leg numbers, embroidery for a crest and screen printing for sponsor wordmarks",
       "100% polyester tricot performance fabric — lightweight, breathable, and stretch-free so the design lays flat on the leg",
       "Youth (YS-YXL) through adult (XS-4XL) at the per-pair rate with zero oversize upcharges",
-      "No minimum order quantity required with volume pricing as low as $36.99/each on 101+ pieces — no setup or design fees"
+      "15-set minimum order quantity required with volume pricing as low as $36.99/each on 101+ pieces — no setup or design fees"
     ],
     "sizes": [
       "YS",
@@ -6666,7 +6666,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom flag football warmup pants are the matched warmup bottom for the team-jacket set — 100% polyester tricot with an elastic drawstring waist, zip side pockets, custom side stripes, and your choice of open hem or cuffed ankle. Pre-game routines, sideline downtime, tournament travel, and bus rides to away games — your team colors, logo, and branding sublimated panel-for-panel with the rest of the kit. HAMLO SPORTS designs every pair with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first sketch to final stitch. Each pair takes all four decoration methods: full sublimation across the body, tackle twill leg numbers, embroidered crest, and screen-printed sponsor marks. No minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom flag football warmup pants are the matched warmup bottom for the team-jacket set — 100% polyester tricot with an elastic drawstring waist, zip side pockets, custom side stripes, and your choice of open hem or cuffed ankle. Pre-game routines, sideline downtime, tournament travel, and bus rides to away games — your team colors, logo, and branding sublimated panel-for-panel with the rest of the kit. HAMLO SPORTS designs every pair with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first sketch to final stitch. Each pair takes all four decoration methods: full sublimation across the body, tackle twill leg numbers, embroidered crest, and screen-printed sponsor marks. 15-set team minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-warmup-pants",
     "tierPrices": {
       "tier1": 48.99,
@@ -6678,7 +6678,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -6731,7 +6731,7 @@ export const fullCatalog296 = [
       "Side pockets with secure closures, stash your phone, keys, or mouthguard without worrying about items falling out during warm-ups",
       "Sublimation, tackle twill, embroidery, and screen printing available for full-color body, back numbers, chest logos, and sponsor marks",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jackets as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -6745,7 +6745,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Windbreaker Jackets Crafted for competitive play, our custom flag football windbreaker jackets built for outdoor tournaments and game-day weather, lightweight, packable wind-resistant polyester shell with adjustable hood, front zipper, and side pockets. Each windbreaker is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Every flag football windbreaker jacket we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Windbreaker Jackets Crafted for competitive play, our custom flag football windbreaker jackets built for outdoor tournaments and game-day weather, lightweight, packable wind-resistant polyester shell with adjustable hood, front zipper, and side pockets. Each windbreaker is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Every flag football windbreaker jacket we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-windbreaker-jackets",
     "tierPrices": {
       "tier1": 44.99,
@@ -6757,7 +6757,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -6813,7 +6813,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs and hem, seals in warmth at the wrists and waist with a clean, tailored finish",
       "Youth and adult sizes (YS to 4XL), men's, women's, and youth sizing with custom fit options available",
       "The ultimate flag football warmup hoodie, walk into the venue looking unified from the parking lot to the field",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -6827,7 +6827,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom flag football full zip hoodies built for sideline warmth, team travel, and pre-game presence. Fleece-lined interior with full-length zipper lets players layer between tournament games, ventilate during warmups, and pull on or off without disrupting gear. Fully sublimated with your team's colors, logos, and player names, dyed into the fabric, not printed on top. No minimum order, outfit your 7v7 roster, personalized hoodies for coaches, or gear up a rec league squad. Free professional design mockups, unlimited revisions, and Fast US Nationwide Delivery (Duties Pre-Cleared). Ready 2 to 3 weeks after you approve your design, then it arrives 3 to 5 days later. Need it sooner? Ask for a free rush. We'll say yes when production allows.",
+    "description": "Custom flag football full zip hoodies built for sideline warmth, team travel, and pre-game presence. Fleece-lined interior with full-length zipper lets players layer between tournament games, ventilate during warmups, and pull on or off without disrupting gear. Fully sublimated with your team's colors, logos, and player names, dyed into the fabric, not printed on top. 15-set team minimum order, outfit your 7v7 roster, personalized hoodies for coaches, or gear up a rec league squad. Free professional design mockups, unlimited revisions, and Express Air Shipping (3–5 Days, Shipping Charges Apply). Ready 2 to 3 weeks after you approve your design, then it arrives 3 to 5 days later. Need it sooner? Ask for a expedited production (rush fees apply). We'll say yes when production allows.",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -6839,7 +6839,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -6893,7 +6893,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) through adult (XS to 4XL) with every player, coach, and staff member covered at the same per-hoodie price",
       "Sideline-tier off-field fleece — sized to layer cleanly over a game jersey or compression base, paired across the kit for cool-weather drills, sidelines, and team travel",
       "Quarter-zip or half-zip variants available on request — let our design team know before production and we'll adjust the pattern",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces. zero hidden setup costs and free shipping anywhere in the USA"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces. zero hidden setup costs and Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -6907,7 +6907,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom flag football pullover hoodies built for sidelines, travel days, and every moment your team shares off the field. Fleece-lined interior, adjustable drawstring hood, kangaroo pocket, and ribbed cuffs, fully customized with your sublimated team colors, logo, player names, and numbers in the per-piece price. Four decoration methods on a fleece-lined hoodie: full sublimation across the body for team colors and graphics, tackle twill for a varsity-style sewn-on team name or back numbers, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom flag football pullover hoodies built for sidelines, travel days, and every moment your team shares off the field. Fleece-lined interior, adjustable drawstring hood, kangaroo pocket, and ribbed cuffs, fully customized with your sublimated team colors, logo, player names, and numbers in the per-piece price. Four decoration methods on a fleece-lined hoodie: full sublimation across the body for team colors and graphics, tackle twill for a varsity-style sewn-on team name or back numbers, embroidery for a stitched front-chest logo, and screen printing for bold opaque marks. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -6919,7 +6919,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -6971,8 +6971,8 @@ export const fullCatalog296 = [
       "Lightweight Moisture-Wicking Polyester Engineered for Hot-Weather Play. Keeps Players Dry and Comfortable Through Doubleheaders and Tournament Weekends",
       "Reinforced Armhole Stitching Prevents Fraying from Repeated Movement",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with No Upcharge on Extended Sizes, Every Player Gets the Same Quality Regardless of Size",
-      "No Minimums: Order 1 Jersey or Outfit the Whole League, Volume Pricing as Low as $31.99/Each on 101+ Pieces",
-      "Sublimated Team Logo, Player Names, and Numbers Included in the Per-Jersey Price — zero hidden setup costs, No Hidden Costs, Free Shipping Anywhere in the USA"
+      "15-Set Team Minimum (Single Re-Orders Supported), Volume Pricing as Low as $31.99/Each on 101+ Pieces",
+      "Sublimated Team Logo, Player Names, and Numbers Included in the Per-Jersey Price — zero hidden setup costs, No Hidden Costs, Express Air Shipping (Charges Apply) Anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -6986,7 +6986,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football sleeveless jerseys with open shoulders for warm weather. Every tank-style jersey is made to order with lightweight, moisture-wicking polyester for summer tournaments and league play. Sublimated team colors, logo, player names, and numbers included in the base unit rate. The sleeveless cut sits above the flag belt with zero excess fabric, so opponents grab flags, not jerseys. Your team colors, logo, player names, and numbers are built in at the per-jersey price — sublimated into the mesh, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football sleeveless jerseys with open shoulders for warm weather. Every tank-style jersey is made to order with lightweight, moisture-wicking polyester for summer tournaments and league play. Sublimated team colors, logo, player names, and numbers included in the base unit rate. The sleeveless cut sits above the flag belt with zero excess fabric, so opponents grab flags, not jerseys. Your team colors, logo, player names, and numbers are built in at the per-jersey price — sublimated into the mesh, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/flag-football-sleeveless-jerseys",
     "tierPrices": {
       "tier1": 38.99,
@@ -6998,7 +6998,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -7054,7 +7054,7 @@ export const fullCatalog296 = [
       "Youth and Adult Sizes (YS to 4XL) for Men's, Women's, and Youth, Custom Sizing Available Between Standard Fits",
       "Standalone Game-Day Short or Paired as Part of a Complete 7v7 Uniform Package with Matching Jerseys",
       "Sublimation and Screen Printing. Tackle Twill and Embroidery Are Not Used",
-      "As Low as $36.99/Pair on 101+ Pairs, No Minimums, zero hidden setup costs, No Hidden Charges, Free Shipping Anywhere in the USA"
+      "As Low as $36.99/Pair on 101+ Pairs, 15-set team MOQ. zero hidden setup costs, No Hidden Charges, Express Air Shipping (Charges Apply) Anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -7068,7 +7068,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football 7v7 shorts designed for the speed and intensity of competitive 7-on-7 play. Compression-fit with premium 4-way stretch fabric and a slip-resistant waistband. Built for tournament weekends, travel circuits, and elite 7-on-7 league competition. Team colors, logos, and player numbers are sublimated into the 4-way stretch fabric, with screen printing available for bold sponsor marks. Tackle twill and embroidery are not used on a compression base layer. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football 7v7 shorts designed for the speed and intensity of competitive 7-on-7 play. Compression-fit with premium 4-way stretch fabric and a slip-resistant waistband. Built for tournament weekends, travel circuits, and elite 7-on-7 league competition. Team colors, logos, and player numbers are sublimated into the 4-way stretch fabric, with screen printing available for bold sponsor marks. Tackle twill and embroidery are not used on a compression base layer. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-7-v-7-shorts",
     "tierPrices": {
       "tier1": 44.99,
@@ -7080,7 +7080,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -7133,7 +7133,7 @@ export const fullCatalog296 = [
       "Elastic Waistband with Interior Drawstring, Adjustable Fit",
       "Above-the-Knee Athletic Cut, Full Leg Movement for Agility Work, Sprints, and Dynamic Warm-Ups",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No Minimums, Order 1 Pair or Outfit the Whole Roster with Volume Pricing as Low as $29.99/Each on 101+ Pieces"
+      "15-Set Team Minimum (Single Re-Orders Supported), $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -7147,7 +7147,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football athletic shorts built for practice, warm-ups, sideline, and team travel. Relaxed-fit with side pockets, elastic drawstring waist, and lightweight moisture-wicking fabric, fully sublimated with your team colors, logo, and numbers. Built for off-field use: practice, warm-ups, sideline, and team travel. These are the relaxed-fit, pocketed counterpart to the pocketless game-day Custom Flag Football Shorts. They pair with any HAMLO SPORTS Flag Football Jersey for a coordinated team look on and off the field. Sublimated team colors, with embroidery or screen printing available for crests and sponsor marks. No minimum orders. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football athletic shorts built for practice, warm-ups, sideline, and team travel. Relaxed-fit with side pockets, elastic drawstring waist, and lightweight moisture-wicking fabric, fully sublimated with your team colors, logo, and numbers. Built for off-field use: practice, warm-ups, sideline, and team travel. These are the relaxed-fit, pocketed counterpart to the pocketless game-day Custom Flag Football Shorts. They pair with any HAMLO SPORTS Flag Football Jersey for a coordinated team look on and off the field. Sublimated team colors, with embroidery or screen printing available for crests and sponsor marks. 15-set team minimum orders. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-athletic-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -7159,7 +7159,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -7212,7 +7212,7 @@ export const fullCatalog296 = [
       "Sublimated full-panel team graphics plus embroidered front-panel logos for raised branding",
       "Lightweight and packable, folds flat inside a larger bag and takes up zero space when empty",
       "Sized to fit everything a flag football player needs for game day without being oversized or bulky",
-      "No minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -7226,7 +7226,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Cinch Bag Crafted for competitive play, our custom flag football cinch bags built for practices, tournaments, and game days, lightweight drawstring closure, front zippered pocket, reinforced bottom, and your team's full-color branding that ties back to your jerseys, shorts, and warm-ups. Every cinch bag is made to order with your sublimated team colors, logo, and design included in the base unit rate. Every flag football cinch bag we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Cinch Bag Crafted for competitive play, our custom flag football cinch bags built for practices, tournaments, and game days, lightweight drawstring closure, front zippered pocket, reinforced bottom, and your team's full-color branding that ties back to your jerseys, shorts, and warm-ups. Every cinch bag is made to order with your sublimated team colors, logo, and design included in the base unit rate. Every flag football cinch bag we deliver is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-cinch-bag",
     "tierPrices": {
       "tier1": 34.99,
@@ -7238,7 +7238,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -7290,8 +7290,8 @@ export const fullCatalog296 = [
       "Full Sublimation Printing, Graphics Stretch with the Fabric, with molecularly infused graphics that will never crack, peel, or fade — Screen Printing Available for Bold Marks",
       "Moisture-Wicking Fabric with Breathable Mesh Panels for Back-to-Back Games",
       "Youth (YS-YXL) Through Adult (XS-4XL) with zero oversize upcharges",
-      "No Minimums, Order 1 Jersey or Outfit the Whole League, Volume Pricing as Low as $32.99/Each on 101+ Pieces",
-      "Sublimated Team Logos, Names, and Numbers Included in the Per-Jersey Price — zero hidden setup costs, No Hidden Costs, Free Shipping Anywhere in the USA"
+      "15-Set Team Minimum (Single Re-Orders Supported), Volume Pricing as Low as $32.99/Each on 101+ Pieces",
+      "Sublimated Team Logos, Names, and Numbers Included in the Per-Jersey Price — zero hidden setup costs, No Hidden Costs, Express Air Shipping (Charges Apply) Anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -7305,7 +7305,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football compression jerseys built for competitive flag football, fast cuts, contested catches, nonstop movement. The compression fit leaves less loose fabric for defenders to grab. Every jersey includes your sublimated team colors, logos, player names, and numbers in the per-jersey price. The 4-way stretch polyester-spandex blend with a moisture-wicking finish keeps players dry when intensity ramps up. Team colors, logos, names, and numbers are sublimated into the stretch fabric at the per-jersey price, with screen-printed marks available. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football compression jerseys built for competitive flag football, fast cuts, contested catches, nonstop movement. The compression fit leaves less loose fabric for defenders to grab. Every jersey includes your sublimated team colors, logos, player names, and numbers in the per-jersey price. The 4-way stretch polyester-spandex blend with a moisture-wicking finish keeps players dry when intensity ramps up. Team colors, logos, names, and numbers are sublimated into the stretch fabric at the per-jersey price, with screen-printed marks available. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-compression-jerseys",
     "tierPrices": {
       "tier1": 39.99,
@@ -7317,7 +7317,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -7376,7 +7376,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design complete custom flag football compression uniform sets with matching jersey and shorts. 4-way stretch poly-spandex with a moisture-wicking finish. Both pieces are sublimated together so colors and graphics align across the kit Complete compression jersey + matching compression shorts set — both pieces sublimated in one run for color alignment 84% polyester / 16% spandex 4-way stretch knit Body-mapped compression fit hugs the torso so defenders grab flags, not fabric — flag-belt-friendly waistband Moisture-wicking finish pulls sweat away through doubleheaders and tournament weekends Sublimation + screen printing decoration: sublimated team colors, numbers, and graphics, with screen-printed marks for bold sponsor logos. Tackle twill and embroidery are not used Sublimated team logo, player names, and numbers included at the per-set price — no setup fees, no hidden costs, no per-color charges Youth (YS-YXL) through adult (XS-4XL) with no upcharge on any size No minimums, order 1 set or outfit the whole league with volume pricing as low as $67.99/Set on 101+ Sets.",
+    "description": "Design complete custom flag football compression uniform sets with matching jersey and shorts. 4-way stretch poly-spandex with a moisture-wicking finish. Both pieces are sublimated together so colors and graphics align across the kit Complete compression jersey + matching compression shorts set — both pieces sublimated in one run for color alignment 84% polyester / 16% spandex 4-way stretch knit Body-mapped compression fit hugs the torso so defenders grab flags, not fabric — flag-belt-friendly waistband Moisture-wicking finish pulls sweat away through doubleheaders and tournament weekends Sublimation + screen printing decoration: sublimated team colors, numbers, and graphics, with screen-printed marks for bold sponsor logos. Tackle twill and embroidery are not used Sublimated team logo, player names, and numbers included at the per-set price — no setup fees, no hidden costs, no per-color charges Youth (YS-YXL) through adult (XS-4XL) with no upcharge on any size 15-Set Team Minimum (Single Re-Orders Supported), $67.99/Set on 101+ Sets.",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-compression-uniforms",
     "tierPrices": {
       "tier1": 79.99,
@@ -7388,7 +7388,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -7439,7 +7439,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation printing, your design lives inside the material, and there is molecularly infused graphics that will never crack, peel, or fade",
       "Ventilated moisture-wicking polyester, lightweight enough for back-to-back 7v7 games",
       "Youth (YS to YXL) through adult (XS to 4XL) with every size on your roster covered at the same price and zero upcharge",
-      "No minimums, order 1 jersey or outfit the whole league with volume pricing as low as $29.99/each on 101+ pieces",
+      "15-Set Team Minimum (Single Re-Orders Supported), $29.99/each on 101+ pieces",
       "Sublimation, tackle twill, embroidery, and screen printing available, choose the decoration that fits your team's look",
       "Sublimated team logo, player names, and numbers included in the per-piece price, no hidden fees, no setup charges",
       "Free mockup in 12 hours, see your exact design before a single jersey goes into production"
@@ -7456,7 +7456,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom flag football hooded jerseys for 7v7 leagues, youth programs, and competitive adult teams, featuring a structured hood, athletic performance cut, and ventilated moisture-wicking polyester. Each jersey is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Your team colors, logo, player names, and numbers are built into the jersey at the per-jersey price — sublimated into the fabric, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). Order as few as 1 jersey or outfit your entire roster, no minimum required. Your free professional design mockup is ready within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom flag football hooded jerseys for 7v7 leagues, youth programs, and competitive adult teams, featuring a structured hood, athletic performance cut, and ventilated moisture-wicking polyester. Each jersey is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. Your team colors, logo, player names, and numbers are built into the jersey at the per-jersey price — sublimated into the fabric, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). Initial custom team orders start at a 15-set minimum (single re-orders supported for existing teams). Your free professional design mockup is ready within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-hooded-jerseys",
     "tierPrices": {
       "tier1": 36.99,
@@ -7468,7 +7468,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 36.99
       },
       {
@@ -7520,7 +7520,7 @@ export const fullCatalog296 = [
       "Full Sublimation Printing Across the Entire Jersey Including Sleeves, an Extended Canvas for Graphics and Team Branding",
       "Athletic Flag-Belt-Friendly Fit, No Excess Fabric at the Waist with the Same Clean Silhouette as Our Short Sleeve Jerseys",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with Custom Sizing Available, No Upcharge on Any Size",
-      "No Minimums, Order 1 Jersey or Outfit the Whole League with Volume Pricing as Low as $28.99/Each on 101+ Pieces",
+      "15-Set Team Minimum (Single Re-Orders Supported), $28.99/Each on 101+ Pieces",
       "Sublimation, Tackle Twill, Embroidery, and Screen Printing Available to Match Your Preferred Decoration Method"
     ],
     "sizes": [
@@ -7535,7 +7535,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom flag football long sleeve jerseys built for fall seasons, evening leagues, and cooler weather tournaments. Every jersey features full arm coverage with lightweight moisture-wicking polyester and the same flag-belt-friendly athletic cut as our short sleeve jerseys, more coverage, warmth, and design space for your team's graphics. Full-length sleeves give extra canvas for stripes, patterns, sponsor logos, and custom graphics. Your team colors, logo, names, and numbers are built in at the per-jersey price — sublimated into the fabric, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom flag football long sleeve jerseys built for fall seasons, evening leagues, and cooler weather tournaments. Every jersey features full arm coverage with lightweight moisture-wicking polyester and the same flag-belt-friendly athletic cut as our short sleeve jerseys, more coverage, warmth, and design space for your team's graphics. Full-length sleeves give extra canvas for stripes, patterns, sponsor logos, and custom graphics. Your team colors, logo, names, and numbers are built in at the per-jersey price — sublimated into the fabric, with tackle-twill numbers, an embroidered crest, or screen-printed sponsors as you choose (your quote shows their price). 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-long-sleeve-jerseys",
     "tierPrices": {
       "tier1": 34.99,
@@ -7547,7 +7547,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -7601,7 +7601,7 @@ export const fullCatalog296 = [
       "Full sublimation printing with extra leg panel space for bold, edge-to-edge graphics",
       "Youth and adult sizes (YS to 4XL), men's, women's, and youth with custom fit options available",
       "Sublimation + screen printing decoration: sublimated team colors, numbers, and graphics, with screen-printed marks for bold sponsor logos. Tackle twill and embroidery are not used",
-      "As low as $37.99/pair on 101+ pairs, no minimums, zero hidden setup costs, no hidden charges, free shipping anywhere in the USA"
+      "As low as $37.99/pair on 101+ pairs, 15-set team MOQ. zero hidden setup costs, no hidden charges, Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -7615,7 +7615,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom flag football high tight compression pants with coverage from waist to above the knee and more design space than standard compression shorts. 4-way stretch fabric with a high waistband sits securely above the hip. Every pair is sublimated into the 4-way stretch fabric: colors, logos, and numbers dyed in, so there is no print layer to crack or peel. Tackle twill and embroidery are not used on a compression base layer; screen printing handles bold sponsor marks. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom flag football high tight compression pants with coverage from waist to above the knee and more design space than standard compression shorts. 4-way stretch fabric with a high waistband sits securely above the hip. Every pair is sublimated into the 4-way stretch fabric: colors, logos, and numbers dyed in, so there is no print layer to crack or peel. Tackle twill and embroidery are not used on a compression base layer; screen printing handles bold sponsor marks. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-high-tight-compression-pant",
     "tierPrices": {
       "tier1": 44.99,
@@ -7627,7 +7627,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -7679,7 +7679,7 @@ export const fullCatalog296 = [
       "One size with an adjustable hook-and-loop back closure",
       "Sublimated bill-panel team graphics plus embroidered front-bill logo for a raised finish",
       "Lightweight, breathable construction built for flag football's nonstop pace and movement demands",
-      "No minimum order quantity required; volume pricing on visors as low as $19.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on visors as low as $19.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -7693,7 +7693,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Flag Football Visors Crafted for competitive play, our custom flag football visors designed for the way flag football is actually played, fast breaks in direct sunlight, outdoor tournaments, and nonstop movement between plays. Moisture-wicking sweatband and adjustable hook-and-loop closure for youth and adult players. Logo, colors, and design through embroidery, sublimation, or screen printing; sublimated designs are included in the base unit rate. Every visor we produce is made by our own team overseas, direct from our Sialkot manufacturing plant, from start to finish, never resold blanks with iron-on decals. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Flag Football Visors Crafted for competitive play, our custom flag football visors designed for the way flag football is actually played, fast breaks in direct sunlight, outdoor tournaments, and nonstop movement between plays. Moisture-wicking sweatband and adjustable hook-and-loop closure for youth and adult players. Logo, colors, and design through embroidery, sublimation, or screen printing; sublimated designs are included in the base unit rate. Every visor we produce is made by our own team overseas, direct from our Sialkot manufacturing plant, from start to finish, never resold blanks with iron-on decals. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/flag-football/custom-flag-football-visors",
     "tierPrices": {
       "tier1": 29.99,
@@ -7705,7 +7705,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 29.99
       },
       {
@@ -7752,8 +7752,8 @@ export const fullCatalog296 = [
     "isNew": true,
     "isBestseller": false,
     "features": [
-      "No minimum order quantity required: one jersey or a full roster",
-      "From $49.99 per player at 1 to 24, down to $34.99 at 101+",
+      "15-set minimum order quantity required: one jersey or a full roster",
+      "From $49.99 per player at 15 to 24, down to $41.99 at 101+",
       "Shipping anywhere in the USA included",
       "Free mockup within 12 hours, with unlimited changes before you approve",
       "Your whole order is made in the same dye batch, so colors match",
@@ -7772,7 +7772,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "HAMLO SPORTS makes custom football game jerseys in your team colors, from $49.99 per player for 1 to 24 jerseys. US shipping is included, and there's no minimum order. Your jerseys are ready 2 to 3 weeks after you approve your design, then take 3 to 5 days to reach you. Want to see home, away and alternate styles side by side? Browse our custom football jerseys. Order game jerseys on their own, with pants, or for every team in your league. Your free mockup arrives within 12 hours.",
+    "description": "HAMLO SPORTS makes custom football game jerseys in your team colors, from $49.99 per player for 15 to 24 jerseys. US shipping is included, and there's 15-set team minimum order. Your jerseys are ready 2 to 3 weeks after you approve your design, then take 3 to 5 days to reach you. Want to see home, away and alternate styles side by side? Browse our custom football jerseys. Order game jerseys on their own, with pants, or for every team in your league. Your free mockup arrives within 12 hours.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-game-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -7784,7 +7784,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -7831,8 +7831,8 @@ export const fullCatalog296 = [
     "isNew": false,
     "isBestseller": true,
     "features": [
-      "No minimum order quantity required: one pair or a full roster, at the same price tiers",
-      "$49.99 per pair at 1 to 24, down to $39.99 at 101+, shipping included",
+      "15-set minimum order quantity required: one pair or a full roster, at the same price tiers",
+      "$49.99 per pair at 15 to 24, down to $39.99 at 101+, shipping included",
       "Your colors, stripes and logo, shown on your free mockup before anything is made",
       "Home and away colors on the same quote",
       "Counts toward your price tier with jerseys and other items on the same quote",
@@ -7850,7 +7850,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "HAMLO SPORTS makes custom football pants in your team colors, from $49.99 per player at 1 to 24. Shipping anywhere in the USA is included, and there's no minimum order. Pants are ready 2 to 3 weeks after you approve your design, then 3 to 5 days to ship. Order football game pants on their own, in a full uniform set, or on the same quote as your jerseys. Your free mockup arrives within 12 hours.",
+    "description": "HAMLO SPORTS makes custom football pants in your team colors, from $49.99 per player at 15 to 24. Shipping anywhere in the USA is included, and there's 15-set team minimum order. Pants are ready 2 to 3 weeks after you approve your design, then 3 to 5 days to ship. Order football game pants on their own, in a full uniform set, or on the same quote as your jerseys. Your free mockup arrives within 12 hours.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -7862,7 +7862,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -7914,7 +7914,7 @@ export const fullCatalog296 = [
       "Full-Color Sublimation Prints Colors, Logos, and Numbers Directly Into the Fabric",
       "Tackle Twill, Embroidery, and Screen Printing Also Available for the Traditional Sewn-On Varsity-Program Look",
       "Moisture-Wicking Performance Polyester for Fourth-Quarter Drives and August Two-a-Days",
-      "No minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
+      "15-set minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
     ],
     "sizes": [
       "YS",
@@ -7928,7 +7928,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Professional Football Uniforms for Friday Night Lights, College Club Programs, Semi-Pro Squads, and Tournament Play: a Performance Polyester Jersey and Pants Set in Your Team Colors, with Custom Sizing Available for All Teams and Full-Color Sublimation Built into the Fabric, with No Print Layer to Crack or Peel. Every Professional Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Your Whole Order is Made in the Same Dye Batch, So Jersey and Pants Colors Match, with Custom Sizing Cut to Each Player on the Roster When You Need It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Our custom football jerseys page shows this jersey next to the away, alternate and practice styles.",
+    "description": "Crafted for competitive play, our custom Professional Football Uniforms for Friday Night Lights, College Club Programs, Semi-Pro Squads, and Tournament Play: a Performance Polyester Jersey and Pants Set in Your Team Colors, with Custom Sizing Available for All Teams and Full-Color Sublimation Built into the Fabric, with No Print Layer to Crack or Peel. Every Professional Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Your Whole Order is Made in the Same Dye Batch, So Jersey and Pants Colors Match, with Custom Sizing Cut to Each Player on the Roster When You Need It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Our custom football jerseys page shows this jersey next to the away, alternate and practice styles.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-professional-football-uniforms",
     "tierPrices": {
       "tier1": 97.98,
@@ -7940,7 +7940,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 97.98
       },
       {
@@ -7992,7 +7992,7 @@ export const fullCatalog296 = [
       "Built for Statement Games: Blackouts, Color Rush Themes, Inverted Colorways, and Throwback Designs",
       "Full-Color Sublimation Bonds Bold Colorways, Gradient Patterns, and Vintage Graphics into the Fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle Twill, Embroidery, and Screen Printing Also Available for Heritage Sewn-On Numbers and Sponsor Patches",
-      "No minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
+      "15-set minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
     ],
     "sizes": [
       "YS",
@@ -8006,7 +8006,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Alternate Football Uniforms That Give Your Program a Second Identity for Rivalry Games, Homecoming Nights, and Marquee Matchups. Each Set Includes Jersey and Pants Designed for Statement Looks: Blackouts, Color Rush Themes, Inverted Colorways, and Throwback Designs Customized to Your Vision. Every Alternate Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility to Complement Your Primary Set So Your Program Looks Cohesive Across All Rotations. Order the Alternate Together with Your Primary or Away Sets and the Whole Order is Made in the Same Dye Batch, So the Colors Match. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Need a home or away set to go with it? See them on our custom football jerseys page.",
+    "description": "Crafted for competitive play, our custom Alternate Football Uniforms That Give Your Program a Second Identity for Rivalry Games, Homecoming Nights, and Marquee Matchups. Each Set Includes Jersey and Pants Designed for Statement Looks: Blackouts, Color Rush Themes, Inverted Colorways, and Throwback Designs Customized to Your Vision. Every Alternate Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility to Complement Your Primary Set So Your Program Looks Cohesive Across All Rotations. Order the Alternate Together with Your Primary or Away Sets and the Whole Order is Made in the Same Dye Batch, So the Colors Match. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Need a home or away set to go with it? See them on our custom football jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-alternate-football-uniforms",
     "tierPrices": {
       "tier1": 97.98,
@@ -8018,7 +8018,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 97.98
       },
       {
@@ -8069,7 +8069,7 @@ export const fullCatalog296 = [
       "Reinforced Knees on the Game Pants",
       "Multiple Decoration Methods — Full Sublimation for Team Colors and Numbers, Plus Tackle Twill, Embroidery, and Screen Printing for Player Names, Sponsor Patches, and Sewn Team Logos",
       "Youth Football Uniform Packages Cost the Same as Adult Sets: YS to YXL and XS to 4XL, No Upcharge on Any Size",
-      "No minimum order quantity required, Volume Pricing on Uniforms as Low as $72.98/Each on 101+ Uniforms"
+      "15-set minimum order quantity required, Volume Pricing on Uniforms as Low as $72.98/Each on 101+ Uniforms"
     ],
     "sizes": [
       "YS",
@@ -8083,7 +8083,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Football Uniform Sets and Packages That Suit Up Your Whole Roster in One Order: Jersey and Pants Sublimated to Match in Your Team Colors, with Player Names, Numbers, and Logos Built into Performance Polyester for Friday Night Games and Tackle Play. The Game Pants Have Reinforced Knees, and the Sublimated Graphic Has No Print Layer to Crack or Peel. Every Uniform Set is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Your Whole Order is Made in the Same Dye Batch, So Jersey and Pants Colors Match. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Need pants on their own, or a second pair for away games? See our custom football game pants. Adding a player mid-season? Order one custom football game jersey, priced at your team's original tier.",
+    "description": "Football Uniform Sets and Packages That Suit Up Your Whole Roster in One Order: Jersey and Pants Sublimated to Match in Your Team Colors, with Player Names, Numbers, and Logos Built into Performance Polyester for Friday Night Games and Tackle Play. The Game Pants Have Reinforced Knees, and the Sublimated Graphic Has No Print Layer to Crack or Peel. Every Uniform Set is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Your Whole Order is Made in the Same Dye Batch, So Jersey and Pants Colors Match. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Need pants on their own, or a second pair for away games? See our custom football game pants. Adding a player mid-season? Order one custom football game jersey, priced at your team's original tier.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-uniform-sets",
     "tierPrices": {
       "tier1": 97.98,
@@ -8095,7 +8095,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 97.98
       },
       {
@@ -8147,7 +8147,7 @@ export const fullCatalog296 = [
       "Designed to Coordinate with Your Home Set — Same Logo Treatments, Font, and Layout in a Contrast Colorway",
       "Full-Color Sublimation Bonds Away Colors, Logos, and Numbers Into the Fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle Twill, Embroidery, and Screen Printing Also Available for the Traditional Sewn-On Varsity-Program Look",
-      "No minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
+      "15-set minimum order quantity required, Volume Pricing as Low as $72.98/Set on 101+ Sets"
     ],
     "sizes": [
       "YS",
@@ -8161,7 +8161,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Away Football Uniforms That Carry Your Program's Identity on the Road: Contrast Colorway Jersey and Pants Made to Pair with Your Home Set. Coordinated by Our Design Team Alongside Your Primary Uniforms So Color Palette, Font Treatment, and Logo Placement Stay Connected Across the Full Rotation, with Custom Sizing Available for All Teams at No Extra Charge. Every Away Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Order Home and Away Together and Both Sets are Made in the Same Dye Batch, So the Colors Match. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Planning home and away looks? See the home, away and alternate sets together on our custom football jerseys page.",
+    "description": "Crafted for competitive play, our custom Away Football Uniforms That Carry Your Program's Identity on the Road: Contrast Colorway Jersey and Pants Made to Pair with Your Home Set. Coordinated by Our Design Team Alongside Your Primary Uniforms So Color Palette, Font Treatment, and Logo Placement Stay Connected Across the Full Rotation, with Custom Sizing Available for All Teams at No Extra Charge. Every Away Uniform is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from Pattern Cut to Final Print. Order Home and Away Together and Both Sets are Made in the Same Dye Batch, So the Colors Match. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Planning home and away looks? See the home, away and alternate sets together on our custom football jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-professional-away-football-uniforms",
     "tierPrices": {
       "tier1": 97.98,
@@ -8173,7 +8173,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 97.98
       },
       {
@@ -8227,7 +8227,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
       "Built Lighter and Priced Lower Than Game-Day Sets so Players Train Hard Without Wearing Out Primary Uniforms",
       "Optional Tear-Away Mesh Edge or Pinnie-Cut Variant for Programs that Run Position-Group Splits",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8241,7 +8241,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Practice Jerseys Built for Daily Training, Scrimmages, and Conditioning Sessions. Lightweight Breathable Mesh with Quick-Dry Technology, Customized with Your Team Colors, Logos, and Player Numbers. Optional Reversible Design Available for Offense-vs-Defense Splits Without Buying Two Separate Practice Sets. Every Practice Jersey is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Attention as Our Game-Day Sets — Built Lighter and Priced Lower So Players Train Hard Without Wearing Out Primary Uniforms. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare our game, practice and fan jerseys and uniform sets on our custom football jerseys page.",
+    "description": "Crafted for competitive play, our custom Football Practice Jerseys Built for Daily Training, Scrimmages, and Conditioning Sessions. Lightweight Breathable Mesh with Quick-Dry Technology, Customized with Your Team Colors, Logos, and Player Numbers. Optional Reversible Design Available for Offense-vs-Defense Splits Without Buying Two Separate Practice Sets. Every Practice Jersey is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Attention as Our Game-Day Sets — Built Lighter and Priced Lower So Players Train Hard Without Wearing Out Primary Uniforms. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare our game, practice and fan jerseys and uniform sets on our custom football jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-practice-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -8253,7 +8253,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -8307,7 +8307,7 @@ export const fullCatalog296 = [
       "Sublimation, Embroidery, and Screen Printing Available (Tackle Twill Not Offered on Fan Jerseys — Heritage Sewn-On Numbers Stay on the Game-Day Set)",
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges — So the Whole Family Can Match",
       "Perfect for Parent Groups, Booster Club Fundraisers, Senior Night Family Sets, and Alumni Reunion Orders",
-      "No minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jerseys as Low as $36.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8321,7 +8321,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Fan Jerseys for Parents, Boosters, Alumni, and Supporters Who Want to Represent the Team on Game Night. Lightweight Comfort-Fit Replica with Sublimated Team Colors, Logos, and Graphics. Personalize with Supporter Names, Favorite Player Numbers, or Booster Club Branding. Every Fan Jersey is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team's Design and Colors, So Fans Look Like Part of the Program, Not an Afterthought. Order Fan Jerseys Together with Your Team's Game-Day Set and the Whole Order is Made in the Same Dye Batch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare our game, practice and fan jerseys and uniform sets on our custom football jerseys page.",
+    "description": "Crafted for competitive play, our custom Football Fan Jerseys for Parents, Boosters, Alumni, and Supporters Who Want to Represent the Team on Game Night. Lightweight Comfort-Fit Replica with Sublimated Team Colors, Logos, and Graphics. Personalize with Supporter Names, Favorite Player Numbers, or Booster Club Branding. Every Fan Jersey is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team's Design and Colors, So Fans Look Like Part of the Program, Not an Afterthought. Order Fan Jerseys Together with Your Team's Game-Day Set and the Whole Order is Made in the Same Dye Batch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare our game, practice and fan jerseys and uniform sets on our custom football jerseys page.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-fan-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -8333,7 +8333,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -8387,7 +8387,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) Through Adult (XS to 4XL) at One Price, No Extended-Size Upcharges",
       "Sideline, Travel, and Pre-Game Layer — Worn Before Pad-Up, On the Bench Between Possessions, and on the Bus to Away Games",
       "Made in Your Team's Game-Day Colors with Your Team Logos",
-      "No minimum order quantity required, Volume Pricing on Hoodies as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Hoodies as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8401,7 +8401,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Full Zip Hoodies Built for Sideline Warmth, Bench Time, Pre-Game Layering, and Team Travel Days. The Full-Length Zipper Means Players and Coaches Can Throw it On or Strip it Off Quickly Between Possessions or Before Pad-Up. Heavyweight Fleece Decorated with Embroidered Team Logos, Tackle-Twill Player Numbers, and Screen-Printed Program Branding to Match Your On-Field Identity. Every Hoodie is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each full zip hoodie counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Full Zip Hoodies Built for Sideline Warmth, Bench Time, Pre-Game Layering, and Team Travel Days. The Full-Length Zipper Means Players and Coaches Can Throw it On or Strip it Off Quickly Between Possessions or Before Pad-Up. Heavyweight Fleece Decorated with Embroidered Team Logos, Tackle-Twill Player Numbers, and Screen-Printed Program Branding to Match Your On-Field Identity. Every Hoodie is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each full zip hoodie counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -8413,7 +8413,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -8465,7 +8465,7 @@ export const fullCatalog296 = [
       "Performance Fleece Keeps Players Warm Through Cold Games and Early Morning Travel Without Heavy Jacket Bulk",
       "Adjustable Drawcord Hood Pulls Snug on Cold Sidelines and Loosens for Travel Days",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges — One Order for the Whole Program",
-      "No minimum order quantity required, Volume Pricing on Hoodies as Low as $38.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Hoodies as Low as $38.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8479,7 +8479,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Pullover Hoodies Built for Game-Day Warmth, Team Travel, and Booster Club Sales. The Over-the-Head Design with Classic Kangaroo Pocket Delivers an Unbroken Front Panel for Bold Team Logos, Mascots, and Sponsor Graphics. Performance Fleece Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing. Every Hoodie is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team's Design and Colors. Players Wear Them Post-Game, Parents at the Booster Table, Coaches on Cold Practice Days. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each pullover hoodie counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Pullover Hoodies Built for Game-Day Warmth, Team Travel, and Booster Club Sales. The Over-the-Head Design with Classic Kangaroo Pocket Delivers an Unbroken Front Panel for Bold Team Logos, Mascots, and Sponsor Graphics. Performance Fleece Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing. Every Hoodie is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with Your Team's Design and Colors. Players Wear Them Post-Game, Parents at the Booster Table, Coaches on Cold Practice Days. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each pullover hoodie counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -8491,7 +8491,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -8543,7 +8543,7 @@ export const fullCatalog296 = [
       "Lightweight 100% Polyester with Moisture-Wicking Performance — Comfortable from Warm Pre-Season Practices to Cool Playoff Sidelines",
       "Polished Staff Silhouette Ideal for Coaches, Athletic Directors, Booster Members, and Recruiting Visits",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges — Outfit the Entire Staff in One Order",
-      "No minimum order quantity required, Volume Pricing on Pullovers as Low as $34.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pullovers as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8557,7 +8557,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Quarter Zip Pullovers for Coaches, Staff, and Players Who Want a Polished Sideline Layer Without a Hoodie's Casual Look. Raised Collar and Quarter-Length Zipper Give Ventilation Control and a Clean Neckline that Reads Sharp on Camera, in the Press Box, and on the Recruiting Trail. Lightweight 100% Polyester Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing — Your Team Colors, Logos, and Names Built In. Every Quarter Zip is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Design Files and Color-Matching as Your Game-Day Uniforms — Your Sideline Crew Matches the Players on the Field. No Minimum Order, No Hidden Logo or Artwork Fees. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each quarter zip pullover counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Quarter Zip Pullovers for Coaches, Staff, and Players Who Want a Polished Sideline Layer Without a Hoodie's Casual Look. Raised Collar and Quarter-Length Zipper Give Ventilation Control and a Clean Neckline that Reads Sharp on Camera, in the Press Box, and on the Recruiting Trail. Lightweight 100% Polyester Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing — Your Team Colors, Logos, and Names Built In. Every Quarter Zip is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Design Files and Color-Matching as Your Game-Day Uniforms — Your Sideline Crew Matches the Players on the Field. 15-set team minimum order, No Hidden Logo or Artwork Fees. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each quarter zip pullover counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-quarter-zipper-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -8569,7 +8569,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -8622,7 +8622,7 @@ export const fullCatalog296 = [
       "Three Decoration Methods Available: Sublimation, Embroidery and Screen Printing. Tackle Twill Is Not Used",
       "Layers Cleanly Over Jerseys, Shoulder Pads, or Hoodies Without Adding Bulk or Restricting Arm Movement",
       "Youth (YS to YXL) Through Adult (XS to 4XL) Sizing with zero oversize upcharges, Including Custom Measurements",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $34.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8636,7 +8636,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Windbreakers Built for Sideline Conditions: Water-Resistant Shell, Full-Zip Front and a Packable Design that Fits Inside Any Equipment Bag. Decorated with Sublimation, Embroidery or Screen Printing. Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Windbreaker is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from the First Concept Sketch to the Final Stitch: Not a Plain Jacket with a Logo Added, But a Fully Custom Jacket Built from Scratch to Match Your Team's Identity. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each windbreaker counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Windbreakers Built for Sideline Conditions: Water-Resistant Shell, Full-Zip Front and a Packable Design that Fits Inside Any Equipment Bag. Decorated with Sublimation, Embroidery or Screen Printing. Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Windbreaker is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from the First Concept Sketch to the Final Stitch: Not a Plain Jacket with a Logo Added, But a Fully Custom Jacket Built from Scratch to Match Your Team's Identity. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each windbreaker counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-windbreakers",
     "tierPrices": {
       "tier1": 44.99,
@@ -8648,7 +8648,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -8700,7 +8700,7 @@ export const fullCatalog296 = [
       "Embroidered Player Names, Jersey Numbers, Graduation Years, and Custom Details Placed Exactly Where You Want Them",
       "Quilted Satin Interior Lining for a Premium Feel that Separates a Real Varsity Jacket from a Costume-Grade Knockoff",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges, Including Custom Measurements for Hard-to-Fit Players",
-      "No minimum order quantity required — Order 1 Jacket for Senior Night or 100+ for the Full Roster, Volume Pricing as Low as $94.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required — Order 1 Jacket for Senior Night or 100+ for the Full Roster, Volume Pricing as Low as $94.99/Each on 101+ Pieces",
       "Wool, Leather, Chenille Patches, and Embroidery Available — zero hidden setup costs, No Hidden Costs"
     ],
     "sizes": [
@@ -8715,7 +8715,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Varsity Letterman Jackets Your Players Keep Long After the Final Whistle. Premium Wool Body, Genuine Leather Sleeves, Raised Chenille Letter Patches, Quilted Satin Lining, Snap-Button Front — All in Your Team's Exact Colors. Every Jacket Made to Order with Your School Logo, Player Name, Graduation Year, and Custom Embroidery. Every Varsity Jacket is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from First Patch Layout to Final Snap Button — Not a Blank Jacket with a Logo Ironed On, But a Fully Custom Letterman Built from Scratch for Your Football Program's Identity and Legacy. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each varsity jacket counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Varsity Letterman Jackets Your Players Keep Long After the Final Whistle. Premium Wool Body, Genuine Leather Sleeves, Raised Chenille Letter Patches, Quilted Satin Lining, Snap-Button Front — All in Your Team's Exact Colors. Every Jacket Made to Order with Your School Logo, Player Name, Graduation Year, and Custom Embroidery. Every Varsity Jacket is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from First Patch Layout to Final Snap Button — Not a Blank Jacket with a Logo Ironed On, But a Fully Custom Letterman Built from Scratch for Your Football Program's Identity and Legacy. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each varsity jacket counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-varsity-jackets",
     "tierPrices": {
       "tier1": 109.99,
@@ -8727,7 +8727,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 109.99
       },
       {
@@ -8781,7 +8781,7 @@ export const fullCatalog296 = [
       "Deep Side Pockets Hold Phones, Wallets, and Keys",
       "Youth (YS to YXL) Through Adult (XS to 4XL) Sizing with zero oversize upcharges, Including Custom Measurements",
       "Coordinates with Our Custom Hoodies, Quarter Zips, and Windbreakers for a Full Sweatsuit Sideline Look",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $34.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8795,7 +8795,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Sweatpants Built for Sideline Warmth, Travel Days, and Cold-Weather Practice. Performance Fleece with a Soft Brushed Interior, Elastic Drawstring Waistband, and Deep Side Pockets. Tapered Jogger or Straight Leg Cut. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing: Your Team Colors, Logo, Player Names, and Program Branding; Tackle Twill is $5 per Name and $5 per Number. Every Football Sweatpants Pair is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility: Not a Plain Sweat with a Heat-Pressed Logo, But Your Design Built into the Garment from the First Stitch. Coordinates with Our Custom Hoodies, Quarter Zips, and Windbreakers for a Full Sweatsuit Look. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
+    "description": "Crafted for competitive play, our custom Football Sweatpants Built for Sideline Warmth, Travel Days, and Cold-Weather Practice. Performance Fleece with a Soft Brushed Interior, Elastic Drawstring Waistband, and Deep Side Pockets. Tapered Jogger or Straight Leg Cut. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing: Your Team Colors, Logo, Player Names, and Program Branding; Tackle Twill is $5 per Name and $5 per Number. Every Football Sweatpants Pair is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility: Not a Plain Sweat with a Heat-Pressed Logo, But Your Design Built into the Garment from the First Stitch. Coordinates with Our Custom Hoodies, Quarter Zips, and Windbreakers for a Full Sweatsuit Look. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-sweatpants",
     "tierPrices": {
       "tier1": 49.99,
@@ -8807,7 +8807,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -8861,7 +8861,7 @@ export const fullCatalog296 = [
       "Three Decoration Methods Available: Sublimation, Embroidery, and Screen Printing. Tackle Twill Is Not Offered on Practice T-Shirts",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with No Upcharge — Covers Players, Coaches, Parents, and Fan Gear in One Order",
       "Multi-Purpose Bulk Orders: Coaching Staff Wear, Summer Camps, Booster Fundraisers, Spirit Wear, and Parent-Group Gear",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $24.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -8875,7 +8875,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Short Sleeve T-Shirts Built for Daily Training, Summer Camps, Spirit Wear, and Booster Fundraisers. Lightweight Moisture-Wicking Polyester with a Breathable Athletic Fit. Decorated with Sublimation, Embroidery, or Screen Printing — Your Team Colors, Logo, Player Names, and Program Branding. Every T-Shirt is Made to Order factory-direct in our Sialkot, Pakistan export manufacturing facility — Not a Blank Tee with a Screen-Printed Logo, But Your Design Built into the Garment from the First Stitch. Order for Players, Coaches, Parents, Booster Clubs, or Camp Fundraisers. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
+    "description": "Crafted for competitive play, our custom Football Short Sleeve T-Shirts Built for Daily Training, Summer Camps, Spirit Wear, and Booster Fundraisers. Lightweight Moisture-Wicking Polyester with a Breathable Athletic Fit. Decorated with Sublimation, Embroidery, or Screen Printing — Your Team Colors, Logo, Player Names, and Program Branding. Every T-Shirt is Made to Order factory-direct in our Sialkot, Pakistan export manufacturing facility — Not a Blank Tee with a Screen-Printed Logo, But Your Design Built into the Garment from the First Stitch. Order for Players, Coaches, Parents, Booster Clubs, or Camp Fundraisers. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -8887,7 +8887,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -8940,7 +8940,7 @@ export const fullCatalog296 = [
       "Quick-Dry Moisture-Wicking Polyester for Morning Dew, Midday Heat, and Late-Night Friday Games",
       "Athletic Performance Fit with Reinforced Shoulder Seams — Worn Standalone on the Sideline or as a Cold-Weather Training Top",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $26.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $26.99/Each on 101+ Pieces",
       "Coordinates with the Full HAMLO SPORTS Football Catalog: Same Design, Colors, and Branding Across Practice, Sideline, and Game-Day Gear"
     ],
     "sizes": [
@@ -8955,7 +8955,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Long Sleeve T-Shirts Built for Training Sessions, Pregame Warmups, and Cold-Weather Sideline Coverage. Every Shirt Features Breathable Mesh Ventilation Panels and Quick-Dry Polyester that Keeps Players Comfortable from Early Fall Camp Through Late-Season Friday Nights. Decorated with Sublimation, Embroidery, or Screen Printing. Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Football Shirt is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch: Your Design Brought to Life Exactly How You Imagined It. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
+    "description": "Crafted for competitive play, our custom Football Long Sleeve T-Shirts Built for Training Sessions, Pregame Warmups, and Cold-Weather Sideline Coverage. Every Shirt Features Breathable Mesh Ventilation Panels and Quick-Dry Polyester that Keeps Players Comfortable from Early Fall Camp Through Late-Season Friday Nights. Decorated with Sublimation, Embroidery, or Screen Printing. Sublimated Team Colors, Logo, Player Names, and Numbers included in the base unit rate. Every Football Shirt is Designed by Our In-House Team and Made factory-direct in our Sialkot, Pakistan export manufacturing facility, from the First Sketch to the Final Stitch: Your Design Brought to Life Exactly How You Imagined It. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -8967,7 +8967,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -9020,7 +9020,7 @@ export const fullCatalog296 = [
       "Moisture-Wicking Fabric Pulls Sweat Away to Keep Players Dry from Warm-Ups Through the Fourth Quarter",
       "Two Decoration Methods Available: Sublimation for Full-Color Designs and Screen Printing for Printed Logos. Tackle Twill and Embroidery Are Not Used",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Shirts as Low as $29.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Shirts as Low as $29.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9046,7 +9046,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -9099,7 +9099,7 @@ export const fullCatalog296 = [
       "Three Decoration Methods Available: Sublimation, Embroidery, and Screen Printing. Tackle Twill Is Not Offered on Practice or Training Gear",
       "Reorders Welcome When New Players Join Mid-Season",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $26.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $26.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9113,7 +9113,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Training Shorts Built for Conditioning Sessions, Speed Work, Weight Room Days, and Off-Pad Drills. Lightweight Moisture-Wicking Polyester with an Elastic Waistband and Side Pockets. Decorated with Sublimation, Embroidery, or Screen Printing, with Your Team Colors, Logos, and Player Numbers on Every Pair. Every Football Training Shorts Pair is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility Using the Same Design Files and Color-Matching Process as Your Game-Day Uniforms — Your Team Looks Cohesive from Full-Pad Practice to Summer Conditioning Camp. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
+    "description": "Crafted for competitive play, our custom Football Training Shorts Built for Conditioning Sessions, Speed Work, Weight Room Days, and Off-Pad Drills. Lightweight Moisture-Wicking Polyester with an Elastic Waistband and Side Pockets. Decorated with Sublimation, Embroidery, or Screen Printing, with Your Team Colors, Logos, and Player Numbers on Every Pair. Every Football Training Shorts Pair is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility Using the Same Design Files and Color-Matching Process as Your Game-Day Uniforms — Your Team Looks Cohesive from Full-Pad Practice to Summer Conditioning Camp. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Outfitting the whole program? Our football uniforms page shows the game, practice and sideline pieces in one place.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -9125,7 +9125,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -9177,7 +9177,7 @@ export const fullCatalog296 = [
       "Dual-Purpose Design Works as a Base Layer Under Game Pants or as Standalone Shorts for 7v7 and Training",
       "Two Decoration Methods Available: Sublimation for Full-Color Designs and Screen Printing for Printed Logos. Tackle Twill and Embroidery Are Not Used",
       "Youth (YS to YXL) Through Adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $34.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $41.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9191,7 +9191,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Compression Shorts Designed as a Base Layer Under Game Pants or as Standalone Shorts for 7v7 and Flag Football. Form-Fitting Poly-Spandex 4-Way Stretch Knit Decorated with Sublimation or Screen Printing: Your Team Colors, Logos, and Numbers Printed Directly into the Fabric. Every Football Compression Shorts Pair is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Design Files and Color-Matching Process as Your Game-Day Uniforms — Your Program Wears a Unified Look from Base Layer to Outer Shell. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Order it in your team colors with your custom football uniforms.",
+    "description": "Crafted for competitive play, our custom Football Compression Shorts Designed as a Base Layer Under Game Pants or as Standalone Shorts for 7v7 and Flag Football. Form-Fitting Poly-Spandex 4-Way Stretch Knit Decorated with Sublimation or Screen Printing: Your Team Colors, Logos, and Numbers Printed Directly into the Fabric. Every Football Compression Shorts Pair is Produced factory-direct in our Sialkot, Pakistan export manufacturing facility with the Same Design Files and Color-Matching Process as Your Game-Day Uniforms — Your Program Wears a Unified Look from Base Layer to Outer Shell. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order it in your team colors with your custom football uniforms.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-compression-shorts",
     "tierPrices": {
       "tier1": 42.99,
@@ -9203,7 +9203,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -9256,7 +9256,7 @@ export const fullCatalog296 = [
       "Four Decoration Methods Available: Sublimation, Tackle Twill, Embroidery, and Screen Printing — Pick the Method that Fits Each Design Element",
       "Padded Adjustable Shoulder Strap with Reinforced Attachments Distributes Weight for Comfortable Carrying",
       "Zippers with Branded Pulls",
-      "No minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces",
+      "15-set minimum order quantity required, Volume Pricing on Bags as Low as $74.99/Each on 101+ Pieces",
       "Coordinates with the Full HAMLO SPORTS Football Catalog: Same Design, Colors, and Branding Across All Gear"
     ],
     "sizes": [
@@ -9271,7 +9271,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Duffle Bags That Carry the Full Load: Helmets, Shoulder Pads, Cleats, Gloves, and Every Layer from Bus Ride to Final Whistle. Large-Capacity Heavy-Duty Polyester Construction with Reinforced Bottom, Separate Cleat Compartment, Padded Shoulder Strap, and Branded Zipper Pulls. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing. Your Colors, Logo, Player Names, Numbers, and Program Branding Built In. Every Duffle Bag is Designed by Our In-House Team and Built factory-direct in our Sialkot, Pakistan export manufacturing facility to Coordinate with Our Custom Football Hoodies, Windbreakers, Sweatpants, and T-Shirts, So Travel, Sideline and Practice Gear All Match. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Need the uniforms too? See the jerseys and uniform sets on our custom football uniforms page.",
+    "description": "Crafted for competitive play, our custom Football Duffle Bags That Carry the Full Load: Helmets, Shoulder Pads, Cleats, Gloves, and Every Layer from Bus Ride to Final Whistle. Large-Capacity Heavy-Duty Polyester Construction with Reinforced Bottom, Separate Cleat Compartment, Padded Shoulder Strap, and Branded Zipper Pulls. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing. Your Colors, Logo, Player Names, Numbers, and Program Branding Built In. Every Duffle Bag is Designed by Our In-House Team and Built factory-direct in our Sialkot, Pakistan export manufacturing facility to Coordinate with Our Custom Football Hoodies, Windbreakers, Sweatpants, and T-Shirts, So Travel, Sideline and Practice Gear All Match. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Need the uniforms too? See the jerseys and uniform sets on our custom football uniforms page.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -9283,7 +9283,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -9336,7 +9336,7 @@ export const fullCatalog296 = [
       "Lightweight Breathable Construction with Flexible Knuckle Gussets — Full Finger Movement Without Bulk",
       "Adjustable Hook-and-Loop Wrist Strap",
       "Youth (YS to YL) Through Adult (S to XXL) Sizing with zero oversize upcharges — Every Receiver, Back, and Linebacker on the Roster Equipped",
-      "No minimum order quantity required, Volume Pricing on Pairs as Low as $19.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Pairs as Low as $19.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9350,7 +9350,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Gloves with High-Tack Silicone Grip Palms for Ball Control, Sublimated Polyester Backhand with Your Full Team Design, and Adjustable Hook-and-Loop Wrist Closure. Every Pair Produced with Your Sublimated Team Colors, Logo, Names, and Numbers in the Per-Piece Price. Every Custom Football Gloves Pair is Designed by Our In-House Team and Built factory-direct in our Sialkot, Pakistan export manufacturing facility: Sublimated Polyester Backhand with Unlimited Graphics Fused into the Fabric, Paired with a Silicone Performance Palm. Not Generic Gloves with a Logo Stamped On, Built from Scratch to Match Your Program's Identity. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Order it in your team colors with your custom football uniforms.",
+    "description": "Crafted for competitive play, our custom Football Gloves with High-Tack Silicone Grip Palms for Ball Control, Sublimated Polyester Backhand with Your Full Team Design, and Adjustable Hook-and-Loop Wrist Closure. Every Pair Produced with Your Sublimated Team Colors, Logo, Names, and Numbers in the Per-Piece Price. Every Custom Football Gloves Pair is Designed by Our In-House Team and Built factory-direct in our Sialkot, Pakistan export manufacturing facility: Sublimated Polyester Backhand with Unlimited Graphics Fused into the Fabric, Paired with a Silicone Performance Palm. Not Generic Gloves with a Logo Stamped On, Built from Scratch to Match Your Program's Identity. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order it in your team colors with your custom football uniforms.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-gloves",
     "tierPrices": {
       "tier1": 29.99,
@@ -9362,7 +9362,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 29.99
       },
       {
@@ -9416,7 +9416,7 @@ export const fullCatalog296 = [
       "Washable Layer Between Each Player's Head and Shared Helmet Padding",
       "Matching Skull Caps Show Your Team Colors on the Sideline When Helmets Come Off",
       "Youth (YS to YL) Through Adult (S to XL) Sizing",
-      "No minimum order quantity required, Volume Pricing on Caps as Low as $16.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Caps as Low as $16.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9442,7 +9442,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 24.99
       },
       {
@@ -9491,7 +9491,7 @@ export const fullCatalog296 = [
     "features": [
       "Knee-Length Cut from Shoulders to Knees",
       "Four Decoration Methods Available: Sublimation, Tackle Twill, Embroidery, and Screen Printing — Pick the Method that Fits Each Design Element",
-      "No minimum order quantity required, Volume Pricing on Capes as Low as $39.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Capes as Low as $39.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -9505,7 +9505,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Football Capes Built for the Sideline, with a Knee-Length Cut. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing — Your Colors, Logo, and Program Name Built in. Every Football Cape is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from First Mockup to Final Stitch. No Minimum Order. Free Professional Design Mockup within 12 Hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each cape counts as one more.",
+    "description": "Crafted for competitive play, our custom Football Capes Built for the Sideline, with a Knee-Length Cut. Decorated with Sublimation, Tackle Twill, Embroidery, or Screen Printing — Your Colors, Logo, and Program Name Built in. Every Football Cape is Designed by Our In-House Team and Produced factory-direct in our Sialkot, Pakistan export manufacturing facility from First Mockup to Final Stitch. 15-set team minimum order. Free Professional Design Mockup within 12 Hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add it to your team's football uniform order: each set counts as one item toward your price tier, and each cape counts as one more.",
     "cloudinaryPublicId": "hamlosports/products/football/custom-football-cape",
     "tierPrices": {
       "tier1": 44.99,
@@ -9517,7 +9517,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -9570,7 +9570,7 @@ export const fullCatalog296 = [
       "Long and short lengths at the same price, and you can mix both lengths in one order",
       "Sized by shin guard, not jersey size: Youth 20\", Junior 24\", Intermediate 27\", Senior 30\" and Senior XL 32\" (see the size guide below)",
       "Socks and jerseys on one quote count together toward your price tier, so adding socks can lower the price of both",
-      "No minimum order quantity required; from $22.99 a pair at 1 to 24 down to $14.99 a pair at 101+, zero hidden setup costs"
+      "15-set minimum order quantity required; from $22.99 a pair at 15 to 24 down to $14.99 a pair at 101+, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9596,7 +9596,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -9650,7 +9650,7 @@ export const fullCatalog296 = [
       "Fight strap sewn into the back hem on request (check your league rules), built to stay secured through scrums and engagements",
       "Youth through adult sizing with goalie cut available — same body construction across the roster from youngest mites to varsity captains and league-rec adult skaters",
       "Sold as the home jersey only — no socks, no pants — perfect for midseason replacements, alternate captains, or pairing against an existing matching home colorway",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9664,7 +9664,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom ice hockey game day home jerseys built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut that fits over shoulder pads, elbow pads, and rib protection without restricting the shot, stride, or check. Sublimated team colorway and side panels, tackle twill back nameplate and player number, embroidered chest crest, and optional screen-printed sponsor patches available; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote — no setup fees. HAMLO SPORTS builds each home jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, with the same single-layer 180 GSM polyester mesh body and pad-compatible cut, with a fight strap on request. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). For the away jersey and the rest of the set, see our custom ice hockey jerseys. Pull our compression base layer on under the hockey pads before the jersey goes on.",
+    "description": "Design custom ice hockey game day home jerseys built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut that fits over shoulder pads, elbow pads, and rib protection without restricting the shot, stride, or check. Sublimated team colorway and side panels, tackle twill back nameplate and player number, embroidered chest crest, and optional screen-printed sponsor patches available; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote — no setup fees. HAMLO SPORTS builds each home jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, with the same single-layer 180 GSM polyester mesh body and pad-compatible cut, with a fight strap on request. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). For the away jersey and the rest of the set, see our custom ice hockey jerseys. Pull our compression base layer on under the hockey pads before the jersey goes on.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-game-day-home-jersey",
     "tierPrices": {
       "tier1": 49.99,
@@ -9676,7 +9676,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -9730,7 +9730,7 @@ export const fullCatalog296 = [
       "Fight strap sewn into the back hem on request (check your league rules), built to stay secured through scrums, board engagements, and faceoff battles in opposing barns",
       "Youth through adult sizing with goalie cut available — same body construction across the roster",
       "Sold as the away jersey only, with no socks or pants: for replacing road jerseys or adding tournament call-ups",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9744,7 +9744,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom ice hockey game day away jerseys built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. Sublimated contrasting away colorway and side panels, tackle twill back nameplate and player number, embroidered chest crest, and optional screen-printed sponsor patches available; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote — built so the visiting bench reads instantly from across the bowl. HAMLO SPORTS builds the away jersey direct from our specialized Sialkot, Pakistan manufacturing facility from the same single-layer 180 GSM polyester mesh body and pad-compatible cut as the home jersey, with a fight strap on request. Same build, in your contrasting away colorway. When ordered together with the home set, the home and away runs are produced from the same dye batch so the colors match across both jerseys, and the away crest placement, back numbering, and sleeve striping all coordinate with the home look. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Choose the home version and every other style from our custom ice hockey jerseys.",
+    "description": "Design custom ice hockey game day away jerseys built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. Sublimated contrasting away colorway and side panels, tackle twill back nameplate and player number, embroidered chest crest, and optional screen-printed sponsor patches available; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote — built so the visiting bench reads instantly from across the bowl. HAMLO SPORTS builds the away jersey direct from our specialized Sialkot, Pakistan manufacturing facility from the same single-layer 180 GSM polyester mesh body and pad-compatible cut as the home jersey, with a fight strap on request. Same build, in your contrasting away colorway. When ordered together with the home set, the home and away runs are produced from the same dye batch so the colors match across both jerseys, and the away crest placement, back numbering, and sleeve striping all coordinate with the home look. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Choose the home version and every other style from our custom ice hockey jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-game-day-away-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -9756,7 +9756,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -9809,7 +9809,7 @@ export const fullCatalog296 = [
       "Youth (YS-YXL) through adult (XS-4XL) sizing with goalie cut available at no upcharge — wider chest and arms to accommodate goalie pads even during practice",
       "Built for practice, not league games; for games, see our Custom Ice Hockey Game Day Home and Away Jerseys",
       "NOT reversible — single design on one side; for shirts-vs-skins scrimmage rotation, see our Custom Ice Hockey Reversible Jerseys with two complete designs on one jersey",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9823,7 +9823,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey practice jerseys built for daily training rotation on a lightweight single-layer polyester mesh body with quick-dry moisture wicking. Made for high-rep drills, conditioning skates, and 3 to 5 practices a week. Sublimated team logo, colors, and player numbers are included in the standard jersey pricing. HAMLO SPORTS produces the practice jersey direct from our specialized Sialkot, Pakistan manufacturing facility as a daily-rotation training jersey, at the same per-jersey price tier as our Custom Ice Hockey Game Day Home and Away Jerseys. For shirts-vs-skins scrimmage rotation, see our reversible hockey jerseys instead (single jersey with two complete designs). Need game socks to go with them? Add our custom hockey socks to the same quote. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Practice jerseys pair with the game day styles in our custom hockey jerseys. Carry practice jerseys to the rink in our custom hockey bags.",
+    "description": "Crafted for competitive play, our custom ice hockey practice jerseys built for daily training rotation on a lightweight single-layer polyester mesh body with quick-dry moisture wicking. Made for high-rep drills, conditioning skates, and 3 to 5 practices a week. Sublimated team logo, colors, and player numbers are included in the standard jersey pricing. HAMLO SPORTS produces the practice jersey direct from our specialized Sialkot, Pakistan manufacturing facility as a daily-rotation training jersey, at the same per-jersey price tier as our Custom Ice Hockey Game Day Home and Away Jerseys. For shirts-vs-skins scrimmage rotation, see our reversible hockey jerseys instead (single jersey with two complete designs). Need game socks to go with them? Add our custom hockey socks to the same quote. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Practice jerseys pair with the game day styles in our custom hockey jerseys. Carry practice jerseys to the rink in our custom hockey bags.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-practice-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -9835,7 +9835,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -9888,7 +9888,7 @@ export const fullCatalog296 = [
       "Numbers, team logos, and player names included on both sides at the per-jersey price; same number can repeat on both faces, or each face can carry a different number",
       "Youth (YS-YXL) through adult (XS-4XL) sizing with goalie cut available at no upcharge — same body construction across the roster",
       "Sublimation on both faces, no sewn-on decoration",
-      "No minimum order quantity required; volume pricing on jerseys as low as $79.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $79.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9902,7 +9902,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey reversible jerseys with two complete sublimated designs on one jersey. Flip it inside-out to switch colors during scrimmages, shirts-vs-skins drills, practice rotations, and rec league play. The two ~160 GSM polyester layers take full-panel sublimation, one design per layer, so each side is its own complete team look (team-color base with sleeve stripes, numbers, and crest dyed into the fabric), and there is no print layer to crack or peel. HAMLO SPORTS builds each reversible jersey from two ~160 GSM polyester layers sewn together, with separate full-panel sublimation on each face. Two complete designs on one jersey; perfect for coaches running shirts-vs-skins scrimmages or rec-league rotations where players swap sides mid-session. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compare this reversible jersey with the other styles in our custom hockey jerseys. Next to the reversibles, our hockey shells give the bench another option.",
+    "description": "Crafted for competitive play, our custom ice hockey reversible jerseys with two complete sublimated designs on one jersey. Flip it inside-out to switch colors during scrimmages, shirts-vs-skins drills, practice rotations, and rec league play. The two ~160 GSM polyester layers take full-panel sublimation, one design per layer, so each side is its own complete team look (team-color base with sleeve stripes, numbers, and crest dyed into the fabric), and there is no print layer to crack or peel. HAMLO SPORTS builds each reversible jersey from two ~160 GSM polyester layers sewn together, with separate full-panel sublimation on each face. Two complete designs on one jersey; perfect for coaches running shirts-vs-skins scrimmages or rec-league rotations where players swap sides mid-session. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compare this reversible jersey with the other styles in our custom hockey jerseys. Next to the reversibles, our hockey shells give the bench another option.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-reversible-jerseys",
     "tierPrices": {
       "tier1": 89.99,
@@ -9914,7 +9914,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -9968,7 +9968,7 @@ export const fullCatalog296 = [
       "Fight strap sewn into the back hem on request (check your league rules), built to stay secured through scrums and engagements",
       "Color blocking is built into the sublimation file (not stitched on as separate fabric panels)",
       "Youth (YS-YXL) through adult (XS-4XL) sizing with goalie cut available at no upcharge — same two-tone design scales across the roster from mites to varsity captains",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -9982,7 +9982,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "third/alternate jersey alongside an existing home + away set. Color blocking is built into the sublimation file, not stitched on as panels. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Before you settle on two-tone, look at our custom sublimated hockey jerseys as well. Order our custom hockey shells on the same quote as the two-tone jerseys.",
+    "description": "third/alternate jersey alongside an existing home + away set. Color blocking is built into the sublimation file, not stitched on as panels. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Before you settle on two-tone, look at our custom sublimated hockey jerseys as well. Order our custom hockey shells on the same quote as the two-tone jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-two-tone-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -9994,7 +9994,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -10048,7 +10048,7 @@ export const fullCatalog296 = [
       "Pad-compatible athletic jersey cut layers over shoulder pads, elbow pads, and rib protection without restricting shooting, skating, or stick handling — and fight strap sewn into the back hem on request",
       "Open-tube hockey socks in 160 GSM polyester mesh, no foot, with the same sublimated team design as the jersey — no generic solid-color commodity socks clashing with the team identity",
       "Youth through adult sizing with goalie cut jersey available — wider chest and arms to accommodate goalie pads, same sock design for the netminder",
-      "No minimum order quantity required; volume pricing on uniform sets as low as $52.99/each on 101+ sets, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on uniform sets as low as $52.99/each on 101+ sets, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10062,7 +10062,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey home uniforms as a complete jersey + matching socks package — one order, one price, one coordinated colorway. The jersey is built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. The matching socks are 160 GSM polyester mesh, an open tube with no foot, sublimated with the same team striping and color-blocking as the jersey, so the visible game-day uniform reads as one head-to-skate identity rather than a jersey paired with mismatched commodity hosiery. HAMLO SPORTS produces the jersey + sock set direct from our specialized Sialkot, Pakistan manufacturing facility, all in the same dye batch, so the jersey trim, sock stripes and team-color base match on the ice. Hockey pants and breezer shells stay neutral team colors and aren't included in the set (we sell those separately as the hockey shell); the home uniform set is the player-visible identity. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Your away set and practice styles are with the rest of our custom hockey jerseys.",
+    "description": "Crafted for competitive play, our custom ice hockey home uniforms as a complete jersey + matching socks package — one order, one price, one coordinated colorway. The jersey is built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. The matching socks are 160 GSM polyester mesh, an open tube with no foot, sublimated with the same team striping and color-blocking as the jersey, so the visible game-day uniform reads as one head-to-skate identity rather than a jersey paired with mismatched commodity hosiery. HAMLO SPORTS produces the jersey + sock set direct from our specialized Sialkot, Pakistan manufacturing facility, all in the same dye batch, so the jersey trim, sock stripes and team-color base match on the ice. Hockey pants and breezer shells stay neutral team colors and aren't included in the set (we sell those separately as the hockey shell); the home uniform set is the player-visible identity. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Your away set and practice styles are with the rest of our custom hockey jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-home-uniforms",
     "tierPrices": {
       "tier1": 70.99,
@@ -10074,7 +10074,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 70.99
       },
       {
@@ -10128,7 +10128,7 @@ export const fullCatalog296 = [
       "Pad-compatible athletic jersey cut layers over shoulder pads, elbow pads, and rib protection without restricting shooting, skating, or stick handling — and fight strap sewn into the back hem on request",
       "Open-tube hockey socks in 160 GSM polyester mesh, no foot, with the same sublimated team design as the jersey, pulled on over the shin guards and held up with a garter or sock tape",
       "Youth through adult sizing with goalie cut jersey available — wider chest and arms to accommodate goalie pads, same sock design for the netminder so the away identity is consistent across the roster",
-      "No minimum order quantity required; volume pricing on uniform sets as low as $52.99/each on 101+ sets, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on uniform sets as low as $52.99/each on 101+ sets, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10142,7 +10142,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey away uniforms as a complete jersey + matching socks package built to represent your program on any sheet of ice in a contrasting away colorway. The jersey is built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. The matching socks are 160 GSM polyester mesh, an open tube with no foot, sublimated in the same away team striping and color-blocking as the jersey, so the visiting bench reads as one head-to-skate identity from across the bowl. HAMLO SPORTS produces the away jersey + sock set direct from our specialized Sialkot, Pakistan manufacturing facility and, when both sets are ordered together, in the same dye batch as the home set: same crest, same identity, contrasting team-color base. Hockey pants and breezer shells stay neutral team colors and aren't included (we sell those separately as the hockey shell); the away set is the player-visible road identity. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). To plan home and away together, start with our custom hockey jerseys.",
+    "description": "Crafted for competitive play, our custom ice hockey away uniforms as a complete jersey + matching socks package built to represent your program on any sheet of ice in a contrasting away colorway. The jersey is built on single-layer 180 GSM polyester mesh with a fight strap sewn into the back hem on request and a pad-compatible athletic cut over shoulder pads, elbow pads, and rib protection. The matching socks are 160 GSM polyester mesh, an open tube with no foot, sublimated in the same away team striping and color-blocking as the jersey, so the visiting bench reads as one head-to-skate identity from across the bowl. HAMLO SPORTS produces the away jersey + sock set direct from our specialized Sialkot, Pakistan manufacturing facility and, when both sets are ordered together, in the same dye batch as the home set: same crest, same identity, contrasting team-color base. Hockey pants and breezer shells stay neutral team colors and aren't included (we sell those separately as the hockey shell); the away set is the player-visible road identity. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). To plan home and away together, start with our custom hockey jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-away-uniforms",
     "tierPrices": {
       "tier1": 70.99,
@@ -10154,7 +10154,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 70.99
       },
       {
@@ -10207,7 +10207,7 @@ export const fullCatalog296 = [
       "Sublimated team logo, colors, and large player numbers included in the per-piece price",
       "Youth (YS to YXL) through adult (XS to 4XL) with goalie cut available at no upcharge",
       "Order multiple shell colors for split-team scrimmages and station drills",
-      "No minimum order quantity required; volume pricing on shells as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on shells as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10221,7 +10221,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey shells: lightweight open-mesh practice pinnies that pull on over shoulder pads. Each shell is tailored to order with your sublimated team colors, logo, and large player numbers included. Use them to sort lines, split groups, and identify teams during drills and scrimmages. HAMLO SPORTS designs each shell with our in-house team and produces it factory-direct in our Sialkot, Pakistan export manufacturing facility. It is decorated by sublimation and screen printing only. No add-on charges: your team color, logo, and numbers are sublimated into the mesh at the per-shell price. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). See the full lineup of our custom hockey jerseys on the hockey page.",
+    "description": "Crafted for competitive play, our custom ice hockey shells: lightweight open-mesh practice pinnies that pull on over shoulder pads. Each shell is tailored to order with your sublimated team colors, logo, and large player numbers included. Use them to sort lines, split groups, and identify teams during drills and scrimmages. HAMLO SPORTS designs each shell with our in-house team and produces it factory-direct in our Sialkot, Pakistan export manufacturing facility. It is decorated by sublimation and screen printing only. No add-on charges: your team color, logo, and numbers are sublimated into the mesh at the per-shell price. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). See the full lineup of our custom hockey jerseys on the hockey page.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-shells",
     "tierPrices": {
       "tier1": 44.99,
@@ -10233,7 +10233,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -10285,7 +10285,7 @@ export const fullCatalog296 = [
       "Lightweight polyester tricot with a breathable mesh lining that stays comfortable from parking lot to bench to post-game, layers over gear without bulk",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges — coaches and players in one order",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: pair with the team track pants for a complete tracksuit, or with the fleece hoodies and joggers",
-      "No minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10299,7 +10299,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey track jackets on a lightweight polyester tricot shell with a breathable mesh lining and a full-zip front: the smooth warm-up silhouette for rink warm-ups, team travel, and arena arrivals, layering over gear without adding bulk. Each jacket is tailored to order with your sublimated team colors, crest, player names, and coach details included in the base unit rate. The smooth poly tricot takes full sublimation, so the jacket carries the same dye-fused team colorway as the jersey and hoodies, logo and all. Pair it with the team track pants for a complete tracksuit in one coordinated colorway. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Track jackets cover the trip to the rink, and the game look starts with our custom hockey team jerseys.",
+    "description": "Crafted for competitive play, our custom ice hockey track jackets on a lightweight polyester tricot shell with a breathable mesh lining and a full-zip front: the smooth warm-up silhouette for rink warm-ups, team travel, and arena arrivals, layering over gear without adding bulk. Each jacket is tailored to order with your sublimated team colors, crest, player names, and coach details included in the base unit rate. The smooth poly tricot takes full sublimation, so the jacket carries the same dye-fused team colorway as the jersey and hoodies, logo and all. Pair it with the team track pants for a complete tracksuit in one coordinated colorway. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Track jackets cover the trip to the rink, and the game look starts with our custom hockey team jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -10311,7 +10311,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -10365,7 +10365,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) through adult (XS to 4XL) so players, coaches, parents, and boosters all match",
       "Perfect for spirit wear, booster fundraisers, end-of-season gifts, and everyday team identity beyond the rink",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: matching full-zip hoodies, quarter-zip pullovers, jogger pants, and track suits",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10379,7 +10379,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey pullover hoodies on a performance fleece with a soft brushed interior, kangaroo pocket, and fully sublimated team graphics that match your on-ice uniform. Every hoodie carries your team crest, colors, player names, numbers, and sponsor logos on an unbroken front panel. It is the classic team hoodie your whole program wears from the rink to the bus and everywhere in between. The fleece takes full sublimation, so the pullover wears the same dye-fused team colorway as the jersey. The unbroken front panel (no zipper splitting the design) gives the crest a clean centered canvas. Pick the pullover for that classic look, or the full-zip for fast on/off. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Keep this hoodie for the stands and pick game wear from our team hockey jerseys. On cold travel days, add our hockey bomber jackets to the order.",
+    "description": "Crafted for competitive play, our custom ice hockey pullover hoodies on a performance fleece with a soft brushed interior, kangaroo pocket, and fully sublimated team graphics that match your on-ice uniform. Every hoodie carries your team crest, colors, player names, numbers, and sponsor logos on an unbroken front panel. It is the classic team hoodie your whole program wears from the rink to the bus and everywhere in between. The fleece takes full sublimation, so the pullover wears the same dye-fused team colorway as the jersey. The unbroken front panel (no zipper splitting the design) gives the crest a clean centered canvas. Pick the pullover for that classic look, or the full-zip for fast on/off. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Keep this hoodie for the stands and pick game wear from our team hockey jerseys. On cold travel days, add our hockey bomber jackets to the order.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -10391,7 +10391,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -10445,7 +10445,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) through adult (XS to 4XL) so players, coaches, parents, and fans all wear the same team look",
       "Order for the full roster or the entire program — players, staff, families, and boosters in one coordinated run",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: matching pullover hoodies, quarter-zip pullovers, jogger pants, and track suits",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10459,7 +10459,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey full zip hoodies on a performance fleece with a soft brushed interior and fully sublimated team graphics that match your on-ice uniform. Every hoodie includes your sublimated team crest, colors, player names, numbers, and sponsor logos. It is the off-ice layer your entire program wears from the parking lot to the bench and back. The fleece takes full sublimation, so the hoodie carries the same sublimated team colorway as the jersey. A full-zip front layers on and off over a base layer in cramped locker rooms without messing up hair or a cap. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Put the full zip hoodie on the same quote as your custom hockey team jerseys. Coaches and parents can pick from our hockey quarter-zip pullovers too.",
+    "description": "Crafted for competitive play, our custom ice hockey full zip hoodies on a performance fleece with a soft brushed interior and fully sublimated team graphics that match your on-ice uniform. Every hoodie includes your sublimated team crest, colors, player names, numbers, and sponsor logos. It is the off-ice layer your entire program wears from the parking lot to the bench and back. The fleece takes full sublimation, so the hoodie carries the same sublimated team colorway as the jersey. A full-zip front layers on and off over a base layer in cramped locker rooms without messing up hair or a cap. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Put the full zip hoodie on the same quote as your custom hockey team jerseys. Coaches and parents can pick from our hockey quarter-zip pullovers too.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -10471,7 +10471,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -10523,7 +10523,7 @@ export const fullCatalog296 = [
       "Chenille patches, tackle twill, and embroidery on chest, back, and sleeves — the classic varsity decoration set (wool will not take sublimation, and screen printing does not hold on a structured wool shell)",
       "Full-zip front with side pockets",
       "Youth (YS to YXL) through adult (XS to 4XL) with no upcharge on extended sizes",
-      "No minimums, order 1 jacket or 500 with volume pricing as low as $84.99/Each on 101+ Pieces"
+      "15-set team MOQ. 15-set team MOQ (single re-orders supported) with volume pricing as low as $84.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -10549,7 +10549,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -10600,7 +10600,7 @@ export const fullCatalog296 = [
       "Adjustable hood with a drawcord",
       "Embroidery, tackle twill, and woven/heat-applied patches put your crest, names, and sponsors on the shell (the insulated shell will not take sublimation or screen printing)",
       "Youth (YS to YXL) through adult (XS to 4XL) with no upcharge on extended sizes",
-      "No minimums, order 1 parka or 500 with volume pricing as low as $60/Each on 101+ Pieces"
+      "15-set team MOQ. 15-set team MOQ (single re-orders supported) with volume pricing as low as $60/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -10614,7 +10614,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey parka winter jackets made for cold rinks, outdoor ponds, and winter sidelines. Insulated quilted fill and an adjustable hood, for coaches, players, and parents. Each parka is tailored to order with your team colors, crest, names, and sponsors, and your quote shows the decoration price. Your team colors, crest, names, and sponsors are embroidered, twilled, and patched onto the shell, and your quote shows the decoration price. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). The parka is one part of our custom hockey jerseys and team apparel, so the whole club can wear your colors.",
+    "description": "Crafted for competitive play, our custom ice hockey parka winter jackets made for cold rinks, outdoor ponds, and winter sidelines. Insulated quilted fill and an adjustable hood, for coaches, players, and parents. Each parka is tailored to order with your team colors, crest, names, and sponsors, and your quote shows the decoration price. Your team colors, crest, names, and sponsors are embroidered, twilled, and patched onto the shell, and your quote shows the decoration price. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). The parka is one part of our custom hockey jerseys and team apparel, so the whole club can wear your colors.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-parka-winter-jackets",
     "tierPrices": {
       "tier1": 69.99,
@@ -10626,7 +10626,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 69.99
       },
       {
@@ -10680,7 +10680,7 @@ export const fullCatalog296 = [
       "Side stripe detailing designed to match your jersey and track jacket for a fully coordinated game-day look",
       "Youth (YS to YXL) through adult (XS to 4XL) with no size upcharges — outfit players and coaches in one order",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: pair with the team track jacket for a complete tracksuit",
-      "No minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10694,7 +10694,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey track pants built for the walk from the parking lot to the bench, elastic waistband with internal drawstring, zippered ankle openings that slide over skates without catching, and side stripe detailing matched to your jersey's color scheme. Each pair is tailored to order with your sublimated team colors, logo, and optional player names included in the base unit rate. The smooth polyester tricot takes full sublimation, so the side stripes and team color match the jersey and the track jacket, with no add-on stripe. Pair them with the team track jacket for a complete tracksuit in one coordinated colorway. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Add track pants for travel days after you choose your hockey team uniforms. Wear the track pants with a custom hockey bomber jacket on the way to the rink.",
+    "description": "Crafted for competitive play, our custom ice hockey track pants built for the walk from the parking lot to the bench, elastic waistband with internal drawstring, zippered ankle openings that slide over skates without catching, and side stripe detailing matched to your jersey's color scheme. Each pair is tailored to order with your sublimated team colors, logo, and optional player names included in the base unit rate. The smooth polyester tricot takes full sublimation, so the side stripes and team color match the jersey and the track jacket, with no add-on stripe. Pair them with the team track jacket for a complete tracksuit in one coordinated colorway. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add track pants for travel days after you choose your hockey team uniforms. Wear the track pants with a custom hockey bomber jacket on the way to the rink.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-track-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -10706,7 +10706,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -10758,7 +10758,7 @@ export const fullCatalog296 = [
       "Soft, breathable three-season team tee",
       "Regular, athletic, or relaxed fit",
       "Coordinates with your on-ice jersey colorway",
-      "Youth and adult sizes — No minimum order quantity required"
+      "Youth and adult sizes — 15-set minimum order quantity required"
     ],
     "sizes": [
       "YS",
@@ -10784,7 +10784,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -10837,7 +10837,7 @@ export const fullCatalog296 = [
       "Works as a base layer under jerseys and jackets or a standalone team tee for travel days, pregame warmups, and team events",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
       "Coordinates with the full HAMLO SPORTS ice hockey line: match it with the short sleeve tee, compression base layer, and sideline hoodies",
-      "No minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10851,7 +10851,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey long sleeve t-shirts that give your program three-season coverage from early fall skates through spring tournaments. A soft jersey knit with extended sleeve coverage and a relaxed athletic fit that works as a standalone tee or a base layer when rink temperatures drop. Made to order with sublimated team colors, crest, names, numbers, and sponsors included in the base unit rate. The tee takes full sublimation, so the team colorway and graphics dye into the fabric instead of a logo added later. Sublimation, embroidery and screen printing all carry on the lightweight knit. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Long sleeve tees are for the off-ice days, and the season kit starts with our custom hockey uniforms. For under the gear, look at our hockey compression base layers.",
+    "description": "Crafted for competitive play, our custom ice hockey long sleeve t-shirts that give your program three-season coverage from early fall skates through spring tournaments. A soft jersey knit with extended sleeve coverage and a relaxed athletic fit that works as a standalone tee or a base layer when rink temperatures drop. Made to order with sublimated team colors, crest, names, numbers, and sponsors included in the base unit rate. The tee takes full sublimation, so the team colorway and graphics dye into the fabric instead of a logo added later. Sublimation, embroidery and screen printing all carry on the lightweight knit. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Long sleeve tees are for the off-ice days, and the season kit starts with our custom hockey uniforms. For under the gear, look at our hockey compression base layers.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -10863,7 +10863,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -10917,7 +10917,7 @@ export const fullCatalog296 = [
       "Youth (YS to YXL) through adult (XS to 4XL) so coaching staff, parents, and players all coordinate",
       "Layers under a jacket at outdoor rinks or over a dress shirt for team banquets — the most versatile off-ice piece",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: matching full-zip hoodies, pullover hoodies, jogger pants, and track suits",
-      "No minimum order quantity required; volume pricing on pullovers as low as $34.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pullovers as low as $41.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -10931,7 +10931,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey quarter zip pullovers in lightweight moisture-wicking performance fabric with an athletic fit and stand-up collar. Every pullover includes your sublimated team crest, colors, and custom graphics, the polished sideline layer your coaching staff, players, and program leadership wear behind the bench, at team events, and on tournament travel days. Lighter than the team fleece hoodies, the quarter-zip is the breathable performance layer coaches and staff live in behind the bench. It's fully custom, sublimated to coordinate with your on-ice uniform and off-ice hoodies in one cohesive program look. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). The quarter-zip pullover works for coaches and parents, and players start with our team hockey jerseys.",
+    "description": "Crafted for competitive play, our custom ice hockey quarter zip pullovers in lightweight moisture-wicking performance fabric with an athletic fit and stand-up collar. Every pullover includes your sublimated team crest, colors, and custom graphics, the polished sideline layer your coaching staff, players, and program leadership wear behind the bench, at team events, and on tournament travel days. Lighter than the team fleece hoodies, the quarter-zip is the breathable performance layer coaches and staff live in behind the bench. It's fully custom, sublimated to coordinate with your on-ice uniform and off-ice hoodies in one cohesive program look. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). The quarter-zip pullover works for coaches and parents, and players start with our team hockey jerseys.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-quarter-zipper-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -10943,7 +10943,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -10995,7 +10995,7 @@ export const fullCatalog296 = [
       "Sublimation, screen printing, or embroidery for full-coverage team branding from waistband to hem (no tackle twill on training shorts)",
       "Side pockets secure phones, keys, and wallets during gym sessions and team travel days",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimums, order 1 pair or 500 with volume pricing as low as $26.99/Each on 101+ Pieces"
+      "15-set team MOQ. 15-set team MOQ (single re-orders supported) with volume pricing as low as $26.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -11009,7 +11009,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey training shorts built for every off-ice session, dryland conditioning, summer agility work, gym training, plyometrics, and camp circuits. Lightweight moisture-wicking fabric, elastic waistband with drawstring, side pockets, and a breathable open-leg cut that lets players move without restriction. Made to order with sublimated team colors, crest, player names, and logos included in the base unit rate. Sublimated team colors, crest, player names, and logos are included in the standard unit rate, with no setup fees and no hidden costs. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Training shorts are for dryland work, and for game night you can see our custom hockey uniforms.",
+    "description": "Crafted for competitive play, our custom ice hockey training shorts built for every off-ice session, dryland conditioning, summer agility work, gym training, plyometrics, and camp circuits. Lightweight moisture-wicking fabric, elastic waistband with drawstring, side pockets, and a breathable open-leg cut that lets players move without restriction. Made to order with sublimated team colors, crest, player names, and logos included in the base unit rate. Sublimated team colors, crest, player names, and logos are included in the standard unit rate, with no setup fees and no hidden costs. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Training shorts are for dryland work, and for game night you can see our custom hockey uniforms.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -11021,7 +11021,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -11074,7 +11074,7 @@ export const fullCatalog296 = [
       "Zippered side pockets and a rear pocket keep phones, keys, and wallets secure during team travel",
       "Youth (YS to YXL) through adult (XS to 4XL) with no upcharge on extended sizes",
       "Coordinates with the full HAMLO SPORTS ice hockey sideline line: pair with the team full-zip or pullover hoodies for a complete sweatsuit",
-      "No minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pants as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11088,7 +11088,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey jogger pants in a performance fleece your team can wear from the rink to the street. Tapered leg, ribbed elastic ankle cuffs, soft brushed fleece interior, and an elastic drawstring waist built for comfort during team travel, pre-game arrivals, and post-practice cooldowns. Each pair is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. The fleece takes full sublimation, so the joggers carry the same sublimated team colorway as the jersey and hoodies. Pair them with the team full-zip or pullover hoodies for a complete sideline sweatsuit in one coordinated colorway. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Joggers are for the bus and the warmup, and our team hockey jerseys are for the game. On the coldest game nights, throw our hockey parka over the joggers.",
+    "description": "Crafted for competitive play, our custom ice hockey jogger pants in a performance fleece your team can wear from the rink to the street. Tapered leg, ribbed elastic ankle cuffs, soft brushed fleece interior, and an elastic drawstring waist built for comfort during team travel, pre-game arrivals, and post-practice cooldowns. Each pair is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. The fleece takes full sublimation, so the joggers carry the same sublimated team colorway as the jersey and hoodies. Pair them with the team full-zip or pullover hoodies for a complete sideline sweatsuit in one coordinated colorway. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Joggers are for the bus and the warmup, and our team hockey jerseys are for the game. On the coldest game nights, throw our hockey parka over the joggers.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -11100,7 +11100,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -11152,7 +11152,7 @@ export const fullCatalog296 = [
       "Fits under shoulder pads, elbow pads, rib pads, breezers, and shin guards",
       "Two decoration methods available: sublimation dyes team colors, logos, names, and numbers into the knit; screen printing handles sponsor or league marks. Tackle twill and embroidery are not used",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges — same per-shirt price across the roster",
-      "No minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11166,7 +11166,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey compression base layers engineered to sit against skin under every pad, shoulder to shin. The four-way stretch knit with a moisture-wicking finish goes under shoulder pads, elbow pads, rib pads, and breezers. Made to order with team colors, crest, and numbers sublimated into the fabric in the per-piece price, with sublimation and screen printing only. Every base layer is designed by our in-house team, then printed and sewn factory-direct in our Sialkot, Pakistan export manufacturing facility, so your team crest is sublimated into the knit. Ordered with the rest of your team order, it is made in the same dye batch, so colors match. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Base layers go under the gear, so plan them together with your custom hockey uniforms.",
+    "description": "Crafted for competitive play, our custom ice hockey compression base layers engineered to sit against skin under every pad, shoulder to shin. The four-way stretch knit with a moisture-wicking finish goes under shoulder pads, elbow pads, rib pads, and breezers. Made to order with team colors, crest, and numbers sublimated into the fabric in the per-piece price, with sublimation and screen printing only. Every base layer is designed by our in-house team, then printed and sewn factory-direct in our Sialkot, Pakistan export manufacturing facility, so your team crest is sublimated into the knit. Ordered with the rest of your team order, it is made in the same dye batch, so colors match. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Base layers go under the gear, so plan them together with your custom hockey uniforms.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-compression-base-layers",
     "tierPrices": {
       "tier1": 38.99,
@@ -11178,7 +11178,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -11230,7 +11230,7 @@ export const fullCatalog296 = [
       "Embroidery or a woven patch for a crisp crest (acrylic knit does not take sublimation, and tackle twill is not used on beanies)",
       "Cuffed, uncuffed, pom-pom, and slouch styles for players, coaches, parents, and fans",
       "One-size-fits-all with youth and adult options, no upcharge on any size",
-      "No minimums, order 1 beanie or 500 with volume pricing as low as $19.99/Each on 101+ Pieces"
+      "15-set team MOQ. 15-set team MOQ (single re-orders supported) with volume pricing as low as $19.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -11244,7 +11244,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey beanies that put your program's crest on every head in the arena, players, coaches, parents, and fans. Soft knit acrylic construction, optional fleece lining, and custom team colorways built from scratch in your program's colors. Made to order with your embroidered crest, team name, and sponsor logos, and your quote shows the price. Your embroidered crest, team name, and sponsor logos are built in your program colors, and your quote shows the embroidery price. No setup fees, no minimums. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Pick your beanies after your players are set in our hockey team uniforms. For cold rink days, pair the beanie with one of our custom hockey jackets.",
+    "description": "Crafted for competitive play, our custom ice hockey beanies that put your program's crest on every head in the arena, players, coaches, parents, and fans. Soft knit acrylic construction, optional fleece lining, and custom team colorways built from scratch in your program's colors. Made to order with your embroidered crest, team name, and sponsor logos, and your quote shows the price. Your embroidered crest, team name, and sponsor logos are built in your program colors, and your quote shows the embroidery price. No setup fees, 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Pick your beanies after your players are set in our hockey team uniforms. For cold rink days, pair the beanie with one of our custom hockey jackets.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-beanies",
     "tierPrices": {
       "tier1": 28.99,
@@ -11256,7 +11256,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 28.99
       },
       {
@@ -11308,7 +11308,7 @@ export const fullCatalog296 = [
       "Large main compartment plus a dedicated skate compartment, ventilated wet-gear sections, and zippered side compartments keep a full set of gear organized",
       "Four professional embellishment options — sublimation for full-coverage team color, embroidery for a dimensional crest, tackle twill for a large team name, and screen printing for individual player names",
       "Junior, senior, goalie, and coach sizes available with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11322,7 +11322,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom ice hockey equipment bags that carry a full set of gear and put your program's brand on display. Spacious main compartment fits skates, pads, helmet, gloves, and jerseys with skate pockets, ventilated sections, and a reinforced bottom. Made to order with sublimated team colors, crest, names, numbers, and sponsors in the per-piece price. Every equipment bag is custom-branded to order: your team color, crest, and player names are built into the bag with no setup fees, and sublimated designs are included in the per-bag price. Junior, senior, goalie, and coach sizes are all available so the whole program carries a matching look from the youngest player to the bench staff. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). When you order bags for the club, look through the rest of our custom hockey jerseys and team apparel too.",
+    "description": "Crafted for competitive play, our custom ice hockey equipment bags that carry a full set of gear and put your program's brand on display. Spacious main compartment fits skates, pads, helmet, gloves, and jerseys with skate pockets, ventilated sections, and a reinforced bottom. Made to order with sublimated team colors, crest, names, numbers, and sponsors in the per-piece price. Every equipment bag is custom-branded to order: your team color, crest, and player names are built into the bag with no setup fees, and sublimated designs are included in the per-bag price. Junior, senior, goalie, and coach sizes are all available so the whole program carries a matching look from the youngest player to the bench staff. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). When you order bags for the club, look through the rest of our custom hockey jerseys and team apparel too.",
     "cloudinaryPublicId": "hamlosports/products/ice-hockey/custom-ice-hockey-equipment-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -11334,7 +11334,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -11387,7 +11387,7 @@ export const fullCatalog296 = [
       "Relaxed athletic cut sized to wear over shoulder pads and arm guards, with sleeves cut to clear arm-pad bulk through the cradle and shot",
       "Front and back numbers in a contrasting color, sized to your league's rules; sublimated numbers are included, and tackle twill is $5 per name and $5 per number",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11401,7 +11401,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse standard jerseys as standalone game-day tops — fully sublimated ~150 GSM polyester pro-mesh, moisture-wicking, with a relaxed athletic cut sized to wear over shoulder pads and arm guards without binding the cradle, shot, or check. Sublimated team colors, side panels, crest, player names, and numbers are included in the standard jersey pricing — no setup fees. HAMLO SPORTS builds each jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package. Front and back numbers are sized to your league's rules. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Building a full kit with shorts, pinnies or girls' kilts? See all our custom lacrosse jerseys and uniforms.",
+    "description": "Crafted for competitive play, our custom lacrosse standard jerseys as standalone game-day tops — fully sublimated ~150 GSM polyester pro-mesh, moisture-wicking, with a relaxed athletic cut sized to wear over shoulder pads and arm guards without binding the cradle, shot, or check. Sublimated team colors, side panels, crest, player names, and numbers are included in the standard jersey pricing — no setup fees. HAMLO SPORTS builds each jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package. Front and back numbers are sized to your league's rules. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Building a full kit with shorts, pinnies or girls' kilts? See all our custom lacrosse jerseys and uniforms.",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-standard-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -11413,7 +11413,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -11465,7 +11465,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester sublimated pro-mesh with moisture-wicking finish; full sleeves cover the arms during outdoor field play",
       "Relaxed athletic cut sized to wear over shoulder pads and arm guards, with sleeves cut to clear arm-pad bulk through the cradle and shot",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jerseys as low as $32.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $32.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11479,7 +11479,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse full sleeve jerseys built for box lacrosse and cold-weather field play: fully sublimated ~150 GSM polyester pro-mesh with full wrist-to-wrist sleeve coverage, in a relaxed cut sized to wear over shoulder pads and arm guards. Your sublimated team colors, side panels, crest, names, and numbers cover every inch from collar to cuff at the per-jersey price, with no setup fees. HAMLO SPORTS builds each long-sleeve jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, so it goes with your short-sleeve tops and uniform sets. Front and back numbers are sized to your league's rules. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse full sleeve jerseys built for box lacrosse and cold-weather field play: fully sublimated ~150 GSM polyester pro-mesh with full wrist-to-wrist sleeve coverage, in a relaxed cut sized to wear over shoulder pads and arm guards. Your sublimated team colors, side panels, crest, names, and numbers cover every inch from collar to cuff at the per-jersey price, with no setup fees. HAMLO SPORTS builds each long-sleeve jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, so it goes with your short-sleeve tops and uniform sets. Front and back numbers are sized to your league's rules. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-full-sleeve-jerseys",
     "tierPrices": {
       "tier1": 38.99,
@@ -11491,7 +11491,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -11543,7 +11543,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester sublimated pro-mesh with moisture-wicking finish and open shoulders for summer tournaments",
       "Sized to wear over shoulder pads with arms free; pairs with players' own compression sleeves when arm coverage is wanted",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jerseys as low as $32.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $32.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11557,7 +11557,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse sleeveless jerseys for hot-weather game days: fully sublimated ~150 GSM polyester pro-mesh, moisture-wicking, in a sleeveless athletic cut sized to wear over shoulder pads with arms free for unrestricted shooting, passing, and cradling. Sublimated team colors, side panels, crest, player names, and numbers are included in the standard jersey pricing — no setup fees. HAMLO SPORTS builds each sleeveless jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, so it goes with your sleeved tops and uniform sets. Front and back numbers are sized to your league's rules. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse sleeveless jerseys for hot-weather game days: fully sublimated ~150 GSM polyester pro-mesh, moisture-wicking, in a sleeveless athletic cut sized to wear over shoulder pads with arms free for unrestricted shooting, passing, and cradling. Sublimated team colors, side panels, crest, player names, and numbers are included in the standard jersey pricing — no setup fees. HAMLO SPORTS builds each sleeveless jersey direct from our specialized Sialkot, Pakistan manufacturing facility to the same game-ready standard as the full uniform package, so it goes with your sleeved tops and uniform sets. Front and back numbers are sized to your league's rules. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-sleeveless-jerseys",
     "tierPrices": {
       "tier1": 39.99,
@@ -11569,7 +11569,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -11618,7 +11618,7 @@ export const fullCatalog296 = [
     "features": [
       "Flip sides instantly to split squads by color for drills, tryouts, and showcases",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pinnies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pinnies as low as $39.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11644,7 +11644,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -11696,7 +11696,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester moisture-wicking knit pulls sweat off skin through doubleheaders and summer showcases",
       "Fitted athletic women's cut, worn directly and not over shoulder pads, from Youth YS through Adult 4XL with zero upcharge on any size",
       "Doubles as a training tank or a numbered game top, with front and back numbers sized to your league's rules",
-      "No minimum order quantity required; volume pricing on tanks as low as $26.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on tanks as low as $26.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11722,7 +11722,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -11774,7 +11774,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester sublimated pro-mesh, moisture-wicking, for four quarters of full-field play",
       "Jersey cut to wear over shoulder pads and arm guards; matching shorts with elastic waist and drawcord",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing as low as $69.99/set on 101+ sets, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing as low as $69.99/set on 101+ sets, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11788,7 +11788,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse standard uniforms as a complete game-day package — a fully sublimated ~150 GSM polyester pro-mesh jersey and matching shorts built to coordinate, moisture-wicking, with the jersey cut to wear over shoulder pads and arm guards. Sublimated team colors, side panels, crest, player names, and numbers are included in the per-set price — no setup fees. HAMLO SPORTS makes each set in its own factory overseas, with the jersey and shorts in the same dye batch, so the colors match. Front and back numbers are sized to your league's rules. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse standard uniforms as a complete game-day package — a fully sublimated ~150 GSM polyester pro-mesh jersey and matching shorts built to coordinate, moisture-wicking, with the jersey cut to wear over shoulder pads and arm guards. Sublimated team colors, side panels, crest, player names, and numbers are included in the per-set price — no setup fees. HAMLO SPORTS makes each set in its own factory overseas, with the jersey and shorts in the same dye batch, so the colors match. Front and back numbers are sized to your league's rules. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-standard-uniforms",
     "tierPrices": {
       "tier1": 79.99,
@@ -11800,7 +11800,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -11852,7 +11852,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester sublimated moisture-wicking knit for fast-paced play and all-day tournaments",
       "Choose your bottom — skort with built-in compression short, traditional kilt, or athletic shorts; top available in racerback or short-sleeve cut",
       "Women's-specific sizing from Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required: $72.99 per set at 1 to 24, down to $57.99 at 101+. zero hidden setup costs."
+      "15-set minimum order quantity required: $72.99 per set at 15 to 24, down to $57.99 at 101+. zero hidden setup costs."
     ],
     "sizes": [
       "YS",
@@ -11878,7 +11878,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 72.99
       },
       {
@@ -11929,7 +11929,7 @@ export const fullCatalog296 = [
       "Three decoration methods available — sublimation for team colors and side stripes, screen printing for logos, and embroidery for a small hip logo",
       "~150 GSM 100% polyester moisture-wicking fabric with elastic waistband and internal drawcord, with a pocketless game cut",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -11943,7 +11943,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse shorts on fully sublimated ~150 GSM polyester with a lightweight moisture-wicking build, an elastic waistband and internal drawcord, and a pocketless game cut for men's and boys' field and box lacrosse at every level from youth to collegiate. Sublimated team colors, side stripes, and logos are included at the per-pair price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility from your team design file, so practice shorts and game bottoms share one design across the roster. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse shorts on fully sublimated ~150 GSM polyester with a lightweight moisture-wicking build, an elastic waistband and internal drawcord, and a pocketless game cut for men's and boys' field and box lacrosse at every level from youth to collegiate. Sublimated team colors, side stripes, and logos are included at the per-pair price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility from your team design file, so practice shorts and game bottoms share one design across the roster. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -11955,7 +11955,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -12006,7 +12006,7 @@ export const fullCatalog296 = [
       "Three decoration methods available — sublimation for unlimited team colors and side graphics, screen printing for crisp logos, and embroidery for a small hip logo",
       "~150 GSM 100% polyester moisture-wicking outer skirt with an elastic waistband, over a stretch poly-spandex compression liner for a secure athletic fit",
       "Youth girls' YS through adult women's 2X with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on skorts as low as $36.99/each on 101+ pieces — zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on skorts as low as $36.99/each on 101+ pieces — zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -12020,7 +12020,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse skorts with a fully sublimated outer skirt over a built-in compression short — one game-day piece on ~150 GSM moisture-wicking polyester with an elastic waistband, built for girls' and women's lacrosse at every level. Your sublimated team colors, crest, and side graphics are included at the per-skort price, no setup fees. HAMLO SPORTS builds each skort direct from our specialized Sialkot, Pakistan manufacturing facility with the compression short included at no extra charge, made to go with any of our women's lacrosse tops. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse skorts with a fully sublimated outer skirt over a built-in compression short — one game-day piece on ~150 GSM moisture-wicking polyester with an elastic waistband, built for girls' and women's lacrosse at every level. Your sublimated team colors, crest, and side graphics are included at the per-skort price, no setup fees. HAMLO SPORTS builds each skort direct from our specialized Sialkot, Pakistan manufacturing facility with the compression short included at no extra charge, made to go with any of our women's lacrosse tops. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-skorts",
     "tierPrices": {
       "tier1": 44.99,
@@ -12032,7 +12032,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -12084,7 +12084,7 @@ export const fullCatalog296 = [
       "~150 GSM 100% polyester moisture-wicking fabric with an elastic waistband and side vents for a secure, comfortable athletic fit",
       "Worn with a separate compression short (sold separately) — the kilt itself is the pleated outer skirt",
       "Youth girls' YS through adult women's 2X with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on skirts as low as $32.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on skirts as low as $32.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -12098,7 +12098,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse kilt skirts with traditional pleated styling and full sublimation — the classic women's lacrosse game-day bottom in your team colors, plaids, and crest, built on ~150 GSM moisture-wicking polyester with an elastic waistband and side vents for unrestricted movement. Worn with a separate compression short. Sublimated team colors and graphics are included at the per-skirt price, no setup fees. HAMLO SPORTS builds each kilt direct from our specialized Sialkot, Pakistan manufacturing facility through the final pleat, made to go with any of our women's lacrosse tops. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse kilt skirts with traditional pleated styling and full sublimation — the classic women's lacrosse game-day bottom in your team colors, plaids, and crest, built on ~150 GSM moisture-wicking polyester with an elastic waistband and side vents for unrestricted movement. Worn with a separate compression short. Sublimated team colors and graphics are included at the per-skirt price, no setup fees. HAMLO SPORTS builds each kilt direct from our specialized Sialkot, Pakistan manufacturing facility through the final pleat, made to go with any of our women's lacrosse tops. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-kilt-skirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -12110,7 +12110,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -12160,7 +12160,7 @@ export const fullCatalog296 = [
       "Poly-spandex four-way-stretch knit moves with every dodge, ground ball, and defensive slide",
       "Sublimation prints your team colors, logo, and branding directly into the fabric, with screen-printed logos available",
       "Moisture-wicking fabric pulls sweat away from the skin under pads and outer layers",
-      "Youth YS through adult 4XL with zero oversize upcharges; No minimum order quantity required, volume pricing as low as $29.99/each on 101+ pieces"
+      "Youth YS through adult 4XL with zero oversize upcharges; 15-set minimum order quantity required, volume pricing as low as $29.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12174,7 +12174,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse compression shorts designed as the base layer under your game shorts, skorts, or kilts. Every pair is built on a poly-spandex four-way-stretch knit with full dye sublimation so your team colors and logo are printed directly into the material in the per-piece price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility, made to go with your game shorts, skort, or kilt. Sublimation and screen printing are the decoration methods on this base layer. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse compression shorts designed as the base layer under your game shorts, skorts, or kilts. Every pair is built on a poly-spandex four-way-stretch knit with full dye sublimation so your team colors and logo are printed directly into the material in the per-piece price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility, made to go with your game shorts, skort, or kilt. Sublimation and screen printing are the decoration methods on this base layer. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-compression-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -12186,7 +12186,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -12237,7 +12237,7 @@ export const fullCatalog296 = [
       "Elastic waistband with internal drawcord",
       "Side pockets for walkthroughs, conditioning, and off-field travel",
       "Three decoration methods available — sublimation prints colors and graphics directly into the fabric, plus screen printing and embroidery for logos",
-      "Youth YS through adult 4XL with zero oversize upcharges; No minimum order quantity required, volume pricing as low as $26.99/each on 101+ pieces"
+      "Youth YS through adult 4XL with zero oversize upcharges; 15-set minimum order quantity required, volume pricing as low as $26.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12251,7 +12251,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse training shorts for daily practice, conditioning sessions, and tournament warm-ups. Every pair features lightweight ~150 GSM moisture-wicking polyester, an elastic waistband with internal drawcord, side pockets, and breathable mesh panels, all made to order with your team colors, logo, and branding included at the per-pair price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility from your team design file, so practice and game-day gear share one design across the roster. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse training shorts for daily practice, conditioning sessions, and tournament warm-ups. Every pair features lightweight ~150 GSM moisture-wicking polyester, an elastic waistband with internal drawcord, side pockets, and breathable mesh panels, all made to order with your team colors, logo, and branding included at the per-pair price, no setup fees. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility from your team design file, so practice and game-day gear share one design across the roster. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -12263,7 +12263,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -12315,7 +12315,7 @@ export const fullCatalog296 = [
       "Crew neck with relaxed or athletic fit options, easy to order across every body type in your program",
       "Perfect for practices, camps, fundraisers, spirit-wear sales, tournament giveaways, and end-of-season gifts",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on shirts as low as $24.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $24.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12329,7 +12329,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse short sleeve t-shirts that your entire program wears: players at practice, coaches at camps, parents in the stands, and teams at fundraiser tables. Each shirt is tailored to order with your team colors, logo, and player names. HAMLO SPORTS builds each shirt to order, and the design is sublimated into the fabric, so there is no print layer to crack or peel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse short sleeve t-shirts that your entire program wears: players at practice, coaches at camps, parents in the stands, and teams at fundraiser tables. Each shirt is tailored to order with your team colors, logo, and player names. HAMLO SPORTS builds each shirt to order, and the design is sublimated into the fabric, so there is no print layer to crack or peel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -12341,7 +12341,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -12394,7 +12394,7 @@ export const fullCatalog296 = [
       "Crew neck with relaxed or athletic fit, works as a standalone training shirt or base layer under equipment",
       "The cold-weather training layer that bridges the gap between a short sleeve tee and a heavy hoodie",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12408,7 +12408,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse long sleeve t-shirts built for cold-weather training and game-day layering, the shirt players pull on for fall practices, wear under pads during cold spring games, and train in when short sleeves aren't enough but a hoodie is too much. Each shirt is tailored to order with your team colors, logo, player names, and numbers, and sublimated designs are included in the base unit rate. HAMLO SPORTS builds each shirt to order, and the design is sublimated into the fabric, so there is no print layer to crack or peel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse long sleeve t-shirts built for cold-weather training and game-day layering, the shirt players pull on for fall practices, wear under pads during cold spring games, and train in when short sleeves aren't enough but a hoodie is too much. Each shirt is tailored to order with your team colors, logo, player names, and numbers, and sublimated designs are included in the base unit rate. HAMLO SPORTS builds each shirt to order, and the design is sublimated into the fabric, so there is no print layer to crack or peel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -12420,7 +12420,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -12471,7 +12471,7 @@ export const fullCatalog296 = [
       "Three decoration methods: sublimation for the full team design, plus screen printing and embroidery for logos",
       "Crew or V-neck neckline options to coordinate with your jersey collar",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces",
+      "15-set minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces",
       "Built in our own factory overseas from the same artwork as your jerseys"
     ],
     "sizes": [
@@ -12486,7 +12486,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse shooting shirts in your team colors, worn for pregame warmups, practice sessions, and post-game when your team still needs to look unified. Every shooter shirt is made to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each shooting shirt direct from our specialized Sialkot, Pakistan manufacturing facility from the same artwork as your game jerseys. The graphics are sublimated directly into the fabric, not pressed on top. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse shooting shirts in your team colors, worn for pregame warmups, practice sessions, and post-game when your team still needs to look unified. Every shooter shirt is made to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each shooting shirt direct from our specialized Sialkot, Pakistan manufacturing facility from the same artwork as your game jerseys. The graphics are sublimated directly into the fabric, not pressed on top. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-shooting-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -12498,7 +12498,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -12552,7 +12552,7 @@ export const fullCatalog296 = [
       "Deep side pockets for phone, keys, and wallet, stays organized during travel and tournament downtime",
       "Warm enough for sideline use during cold spring nights, comfortable enough for preseason conditioning",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12566,7 +12566,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse sweatpants built for everything off the field, cold-weather training, bus rides to away games, post-game recovery, and tournament bonding. Every pair features soft fleece interior, elastic waistband with drawstring, and side pockets, made to order with your sublimated team colors, logo, player names, and numbers in the per-piece price. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse sweatpants built for everything off the field, cold-weather training, bus rides to away games, post-game recovery, and tournament bonding. Every pair features soft fleece interior, elastic waistband with drawstring, and side pockets, made to order with your sublimated team colors, logo, player names, and numbers in the per-piece price. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-sweatpants",
     "tierPrices": {
       "tier1": 49.99,
@@ -12578,7 +12578,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -12632,7 +12632,7 @@ export const fullCatalog296 = [
       "Elastic waistband with adjustable drawstring",
       "The performance pant that goes everywhere — training fields, tournaments, team dinners — without looking like loungewear",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12646,7 +12646,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse jogger pants built for the way athletes actually move, tapered fit, ankle cuffs, lightweight moisture-wicking fabric that performs during training and looks sharp for team dinners, tournament lobbies, and school hallways. Each pair is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each jogger direct from our specialized Sialkot, Pakistan manufacturing facility on a performance poly-blend, so your design is sublimated into the fabric, and there is no print layer to crack or peel. Pairs with any of our lacrosse hoodies, quarter-zips, or track jackets. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse jogger pants built for the way athletes actually move, tapered fit, ankle cuffs, lightweight moisture-wicking fabric that performs during training and looks sharp for team dinners, tournament lobbies, and school hallways. Each pair is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each jogger direct from our specialized Sialkot, Pakistan manufacturing facility on a performance poly-blend, so your design is sublimated into the fabric, and there is no print layer to crack or peel. Pairs with any of our lacrosse hoodies, quarter-zips, or track jackets. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -12658,7 +12658,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -12709,7 +12709,7 @@ export const fullCatalog296 = [
       "Three decoration methods — sublimation, embroidery, and screen printing for logos, names, numbers, and sponsors",
       "Lightweight performance polyester with a moisture-wicking finish, an athletic fit that layers cleanly over jerseys and polos for warmups and moderate-weather practices",
       "Youth YS through adult 4XL with zero oversize upcharges — players, coaches, and staff in one order",
-      "No minimum order quantity required; volume pricing on pullovers as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pullovers as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12723,7 +12723,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "$34.99/each on 101+ pieces.",
+    "description": "$41.99/each on 101+ pieces.",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-quarter-zipper-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -12735,7 +12735,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -12786,7 +12786,7 @@ export const fullCatalog296 = [
       "Four decoration methods — sublimation, tackle twill, embroidery, and screen printing for logos, names, numbers, and sponsors",
       "Performance fleece with a soft brushed interior for warmth on cold sidelines, early-spring practices, and tournament travel days",
       "Youth YS through adult 4XL with zero oversize upcharges — players, coaches, parents, and fans in one order",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12800,7 +12800,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse pullover hoodies with soft fleece lining, kangaroo pocket, and edge-to-edge team graphics, the classic over-the-head hoodie that players wear to school on game day, parents rock in the stands, and the whole program orders together as one. HAMLO SPORTS builds each hoodie direct from our specialized Sialkot, Pakistan manufacturing facility. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse pullover hoodies with soft fleece lining, kangaroo pocket, and edge-to-edge team graphics, the classic over-the-head hoodie that players wear to school on game day, parents rock in the stands, and the whole program orders together as one. HAMLO SPORTS builds each hoodie direct from our specialized Sialkot, Pakistan manufacturing facility. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -12812,7 +12812,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -12863,7 +12863,7 @@ export const fullCatalog296 = [
       "Four decoration methods — sublimation, tackle twill, embroidery, and screen printing for logos, player names, numbers, and sponsor graphics",
       "Side kangaroo pockets plus an interior media pocket",
       "Youth YS through adult 4XL with zero oversize upcharges — players, coaches, and parents in one order",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12877,7 +12877,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Design custom lacrosse full zip hoodies with fleece-lined warmth, full front zipper, and your team's colors, crest, and player details, a sideline layer that zips on over game jerseys and pads without pulling over helmets, goggles, or ponytails. HAMLO SPORTS builds each hoodie direct from our specialized Sialkot, Pakistan manufacturing facility. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Design custom lacrosse full zip hoodies with fleece-lined warmth, full front zipper, and your team's colors, crest, and player details, a sideline layer that zips on over game jerseys and pads without pulling over helmets, goggles, or ponytails. HAMLO SPORTS builds each hoodie direct from our specialized Sialkot, Pakistan manufacturing facility. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -12889,7 +12889,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -12942,7 +12942,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs and waistband lock in warmth",
       "Side pockets for the sideline between games",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -12956,7 +12956,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse track jackets designed for pregame warmups, sideline layering, and team travel, full-zip front, athletic cut, lightweight moisture-wicking polyester with ribbed cuffs and waistband. Each jacket is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each jacket direct from our specialized Sialkot, Pakistan manufacturing facility. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse track jackets designed for pregame warmups, sideline layering, and team travel, full-zip front, athletic cut, lightweight moisture-wicking polyester with ribbed cuffs and waistband. Each jacket is tailored to order with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS builds each jacket direct from our specialized Sialkot, Pakistan manufacturing facility. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -12968,7 +12968,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -13022,7 +13022,7 @@ export const fullCatalog296 = [
       "Full-zip front closure for fast on-off layering over jerseys and pads between quarters and during warmups",
       "Side pockets for the sideline between tournament games",
       "Youth YS through adult 4XL with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on windbreakers as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on windbreakers as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -13036,7 +13036,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse windbreaker jackets built for the weather lacrosse actually happens in — wind-resistant and water-resistant against light rain, mist, and gusty sidelines, and lightweight enough to pack into a gear bag and pull out when spring conditions turn. Full-zip front, adjustable drawstring hood, and side pockets, made to order with your sublimated team colors, logo, player names, and numbers in the per-piece price. HAMLO SPORTS builds each windbreaker direct from our specialized Sialkot, Pakistan manufacturing facility on a polyester shell, so your design is sublimated directly into the fabric, and there is no print layer to crack or peel. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse windbreaker jackets built for the weather lacrosse actually happens in — wind-resistant and water-resistant against light rain, mist, and gusty sidelines, and lightweight enough to pack into a gear bag and pull out when spring conditions turn. Full-zip front, adjustable drawstring hood, and side pockets, made to order with your sublimated team colors, logo, player names, and numbers in the per-piece price. HAMLO SPORTS builds each windbreaker direct from our specialized Sialkot, Pakistan manufacturing facility on a polyester shell, so your design is sublimated directly into the fabric, and there is no print layer to crack or peel. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-windbreaker-jackets",
     "tierPrices": {
       "tier1": 44.99,
@@ -13048,7 +13048,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -13100,7 +13100,7 @@ export const fullCatalog296 = [
       "Isolated shoe compartment keeps dirty cleats and turf shoes away from clean jerseys, pads, and personal items",
       "Full-panel sublimation prints team colors, logos, player names, and numbers directly into every panel, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Padded shoulder straps and back panel for comfortable carry across campus, through airports, and between tournament fields all weekend",
-      "No minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -13114,7 +13114,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom lacrosse backpacks that match your team's uniforms and give your program a unified look from the parking lot to the sideline. Every bag is built on a heavy-duty 600D polyester shell with dedicated stick holders, an isolated shoe compartment, padded laptop sleeve, and ergonomic shoulder straps — full sublimation prints your team colors, logo, and player names directly into the panels at the per-bag price. The 600D polyester shell takes full sublimation across every panel, embroidery for a raised front-panel logo, and screen printing for bold opaque marks, plus tackle twill names and numbers at $5 per name and $5 per number. Bags are one-size, so there is no sizing chart to worry about. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom lacrosse backpacks that match your team's uniforms and give your program a unified look from the parking lot to the sideline. Every bag is built on a heavy-duty 600D polyester shell with dedicated stick holders, an isolated shoe compartment, padded laptop sleeve, and ergonomic shoulder straps — full sublimation prints your team colors, logo, and player names directly into the panels at the per-bag price. The 600D polyester shell takes full sublimation across every panel, embroidery for a raised front-panel logo, and screen printing for bold opaque marks, plus tackle twill names and numbers at $5 per name and $5 per number. Bags are one-size, so there is no sizing chart to worry about. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -13126,7 +13126,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -13178,7 +13178,7 @@ export const fullCatalog296 = [
       "Full sublimation prints team colors, logos, and player names directly into the polyester face, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Reinforced corners anchor the full-length drawstring shoulder straps",
       "Built for team giveaways, summer-camp handouts, tournament swag, fundraiser items, and locker-room day-trip carry",
-      "No minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -13192,7 +13192,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "s Crafted for competitive play, our custom lacrosse cinch bags for practice days, summer camps, tournament giveaways, and team spirit gear. Every bag is a lightweight polyester drawstring sack with reinforced corners and full-length drawstring shoulder straps. Full sublimation prints team colors, logos, and branding directly into the fabric at the per-bag price. The polyester drawstring sack takes full sublimation across both faces, embroidery for a stitched front-panel logo, and screen printing for bold opaque marks, plus tackle twill names and numbers at $5 per name and $5 per number. Cinch bags are one-size, so there is no sizing chart to worry about. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "s Crafted for competitive play, our custom lacrosse cinch bags for practice days, summer camps, tournament giveaways, and team spirit gear. Every bag is a lightweight polyester drawstring sack with reinforced corners and full-length drawstring shoulder straps. Full sublimation prints team colors, logos, and branding directly into the fabric at the per-bag price. The polyester drawstring sack takes full sublimation across both faces, embroidery for a stitched front-panel logo, and screen printing for bold opaque marks, plus tackle twill names and numbers at $5 per name and $5 per number. Cinch bags are one-size, so there is no sizing chart to worry about. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-cinch-bag",
     "tierPrices": {
       "tier1": 34.99,
@@ -13204,7 +13204,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -13258,7 +13258,7 @@ export const fullCatalog296 = [
       "Crushable construction folds flat inside a backpack or cinch bag and pops back into shape on arrival",
       "Decorated two ways: sublimation and embroidery. Tackle twill and screen printing are not used on this soft, curved-crown hat",
       "One size with an adjustable interior sweatband; no size chart needed",
-      "No minimum order quantity required with volume pricing as low as $19.99/each on 101+ pieces — no setup or design fees"
+      "15-set minimum order quantity required with volume pricing as low as $19.99/each on 101+ pieces — no setup or design fees"
     ],
     "sizes": [
       "YS",
@@ -13272,7 +13272,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom lacrosse bucket hats keep your team protected and unified on tournament sidelines, summer practice fields, and travel days. The wide brim shades the face, ears, and neck — the areas a standard cap leaves exposed during full-day outdoor events. Full sublimation prints your team colors, logo, and branding directly into the polyester, so there is no print layer to crack or peel, and an embroidered front logo adds a structured raised mark. HAMLO SPORTS designs every bucket hat with our in-house team and produces it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to final stitch, with a free professional mockup before anything goes into production. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom lacrosse bucket hats keep your team protected and unified on tournament sidelines, summer practice fields, and travel days. The wide brim shades the face, ears, and neck — the areas a standard cap leaves exposed during full-day outdoor events. Full sublimation prints your team colors, logo, and branding directly into the polyester, so there is no print layer to crack or peel, and an embroidered front logo adds a structured raised mark. HAMLO SPORTS designs every bucket hat with our in-house team and produces it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to final stitch, with a free professional mockup before anything goes into production. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/lacrosse/custom-lacrosse-bucket-hats",
     "tierPrices": {
       "tier1": 28.99,
@@ -13284,7 +13284,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 28.99
       },
       {
@@ -13336,7 +13336,7 @@ export const fullCatalog296 = [
       "Four decoration methods — full sublimation for hoops and full-panel designs, embroidery for the club crest, tackle twill for numbers, and screen printing for sponsors",
       "Moisture-wicking polyester keeps players dry through 80 minutes and sheds water weight in wet conditions",
       "Standalone jersey: order tops separately to replace worn kits, outfit new recruits, or pair with shorts your club already owns",
-      "Youth through adult sizing (YS to 4XL); volume pricing on jerseys as low as $34.99/each on 101+ pieces, sublimated names, numbers and logos included"
+      "Youth through adult sizing (YS to 4XL); volume pricing on jerseys as low as $41.99/each on 101+ pieces, sublimated names, numbers and logos included"
     ],
     "sizes": [
       "YS",
@@ -13350,7 +13350,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby round neck classic jerseys built for match-day contact and designed to carry your club's identity on the pitch. The round neck is a clean, lightweight neckline with no fold-down collar and a sharp, no-nonsense look. Pair it with hoops, quartered panels, or any custom design, sublimated into the fabric. Every jersey has reinforced double-stitched seams. Names, numbers and sponsors in sublimation are included in the price, and your quote shows the price of the embroidered club crest. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby round neck classic jerseys built for match-day contact and designed to carry your club's identity on the pitch. The round neck is a clean, lightweight neckline with no fold-down collar and a sharp, no-nonsense look. Pair it with hoops, quartered panels, or any custom design, sublimated into the fabric. Every jersey has reinforced double-stitched seams. Names, numbers and sponsors in sublimation are included in the price, and your quote shows the price of the embroidered club crest. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-round-neck-classic-jerseys",
     "tierPrices": {
       "tier1": 42.99,
@@ -13362,7 +13362,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -13428,7 +13428,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby v-neck jerseys when your club needs tops without the full uniform package. The v-neck gives players a clean, modern neckline with no fold-down collar. Every jersey is built from moisture-wicking polyester with reinforced double-stitched seams at the stress points that take the most punishment in contact. Standalone jerseys are the right call when your club already owns shorts, needs mid-season replacements, or wants a dedicated away design. Every jersey has reinforced double-stitched seams; names, numbers and sponsors in sublimation are included in the price, and your quote shows the price of the embroidered crest. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby v-neck jerseys when your club needs tops without the full uniform package. The v-neck gives players a clean, modern neckline with no fold-down collar. Every jersey is built from moisture-wicking polyester with reinforced double-stitched seams at the stress points that take the most punishment in contact. Standalone jerseys are the right call when your club already owns shorts, needs mid-season replacements, or wants a dedicated away design. Every jersey has reinforced double-stitched seams; names, numbers and sponsors in sublimation are included in the price, and your quote shows the price of the embroidered crest. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-v-neck-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -13440,7 +13440,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -13506,7 +13506,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby traditional button collar jerseys that carry your club's identity. The button placket collar is the traditional rugby union neckline. HAMLO SPORTS builds that classic collar on modern sublimated polyester so you get the authentic look without the weight, slow drying, and fading of cotton. Sublimation prints your crest, hoops, sponsors, numbers, and names directly into the moisture-wicking shell, so there is no print layer to crack or peel, and every seam is reinforced and double-stitched. The heritage collar, the modern fabric. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby traditional button collar jerseys that carry your club's identity. The button placket collar is the traditional rugby union neckline. HAMLO SPORTS builds that classic collar on modern sublimated polyester so you get the authentic look without the weight, slow drying, and fading of cotton. Sublimation prints your crest, hoops, sponsors, numbers, and names directly into the moisture-wicking shell, so there is no print layer to crack or peel, and every seam is reinforced and double-stitched. The heritage collar, the modern fabric. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-traditional-button-collar-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -13518,7 +13518,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -13584,7 +13584,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby traditional 2-button collar jerseys with a fold-down collar and 2-button placket. HAMLO SPORTS builds that authentic placket on sublimated polyester so your club gets the heritage collar without the weight, slow drying, and fading of cotton. Sublimation prints your crest, hoops, sponsors, numbers, and names directly into the shell, and the collar join has reinforced double-stitched seams. The heritage collar, the modern fabric. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby traditional 2-button collar jerseys with a fold-down collar and 2-button placket. HAMLO SPORTS builds that authentic placket on sublimated polyester so your club gets the heritage collar without the weight, slow drying, and fading of cotton. Sublimation prints your crest, hoops, sponsors, numbers, and names directly into the shell, and the collar join has reinforced double-stitched seams. The heritage collar, the modern fabric. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-traditional-2-button-collar-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -13596,7 +13596,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -13647,7 +13647,7 @@ export const fullCatalog296 = [
       "Full sublimation prints club crest, colors, and squad numbers directly into the fabric, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Reversible design option lets you split squads for scrimmages without ordering a second set",
       "Reinforced stitching at shoulders, side seams, and collar",
-      "Built for high-volume preseason and weekly training orders; volume pricing on jerseys as low as $34.99/each on 101+ pieces",
+      "Built for high-volume preseason and weekly training orders; volume pricing on jerseys as low as $41.99/each on 101+ pieces",
       "Youth (YS to YXL) through adult (XS to 4XL) with sublimated customization included in the per-piece price"
     ],
     "sizes": [
@@ -13662,7 +13662,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby practice jerseys built for daily training sessions, not just match day. A lighter fabric of about 150 GSM, reinforced stitching at every stress point, and full sublimation that prints your club crest, colors, and squad numbers directly into the fabric. Each jersey is tailored to order with reversible options available for splitting squads during scrimmages. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby practice jerseys built for daily training sessions, not just match day. A lighter fabric of about 150 GSM, reinforced stitching at every stress point, and full sublimation that prints your club crest, colors, and squad numbers directly into the fabric. Each jersey is tailored to order with reversible options available for splitting squads during scrimmages. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-practice-jerseys",
     "tierPrices": {
       "tier1": 42.99,
@@ -13674,7 +13674,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -13726,7 +13726,7 @@ export const fullCatalog296 = [
       "Full sublimation locks club crest, player names, numbers, and sponsor logos into the fabric, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Moisture-wicking polyester pulls sweat away through a full match and long tournament days",
       "Youth through adult sizing (YS to 4XL) with zero oversize upcharges, and custom sizing at no extra charge",
-      "No minimum order quantity required and zero hidden setup costs; volume pricing as low as $67.99/set on 101+ sets, including design, sublimated customization, production, and delivery"
+      "15-set minimum order quantity required and zero hidden setup costs; volume pricing as low as $67.99/set on 101+ sets, including design, sublimated customization, production, and delivery"
     ],
     "sizes": [
       "YS",
@@ -13740,7 +13740,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby standard uniforms built for the demands of full-contact play. Every set includes a matching jersey and shorts designed as one coordinated kit with reinforced double-stitched seams. Full sublimation prints your club colors, crest, names, and numbers directly into the fabric, so there is no print layer to crack or peel. The jersey and shorts are made in the same dye batch, so the colors match across both pieces. Sublimated names, numbers, crests and sponsor marks are included in the per-uniform price. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby standard uniforms built for the demands of full-contact play. Every set includes a matching jersey and shorts designed as one coordinated kit with reinforced double-stitched seams. Full sublimation prints your club colors, crest, names, and numbers directly into the fabric, so there is no print layer to crack or peel. The jersey and shorts are made in the same dye batch, so the colors match across both pieces. Sublimated names, numbers, crests and sponsor marks are included in the per-uniform price. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-standard-uniforms",
     "tierPrices": {
       "tier1": 83.99,
@@ -13752,7 +13752,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 83.99
       },
       {
@@ -13817,7 +13817,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby v-neck uniforms built for match-day contact. The v-neck collar gives players a clean, modern neckline. Every set includes a fully sublimated jersey and matching shorts in moisture-wicking polyester with reinforced double-stitched seams. The V-neck jersey and matching shorts are made in the same dye batch, so the colors match across both pieces. Sublimated names, numbers, crests and sponsor marks are included in the per-uniform price. No minimum orders. Free design mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby v-neck uniforms built for match-day contact. The v-neck collar gives players a clean, modern neckline. Every set includes a fully sublimated jersey and matching shorts in moisture-wicking polyester with reinforced double-stitched seams. The V-neck jersey and matching shorts are made in the same dye batch, so the colors match across both pieces. Sublimated names, numbers, crests and sponsor marks are included in the per-uniform price. 15-set team minimum orders. Free design mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-v-neck-uniforms",
     "tierPrices": {
       "tier1": 85.99,
@@ -13829,7 +13829,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 85.99
       },
       {
@@ -13880,7 +13880,7 @@ export const fullCatalog296 = [
       "Three decoration methods: full sublimation for club colors and panels, embroidery for the club crest, and screen printing for sponsors (no tackle twill on shorts)",
       "Elastic waistband with internal drawstring",
       "Reinforced double-stitched seams at inseam, outseam, and waistband junction",
-      "Standalone match bottoms to pair with any jersey or replace worn shorts mid-season; volume pricing as low as $34.99/each on 101+ pieces",
+      "Standalone match bottoms to pair with any jersey or replace worn shorts mid-season; volume pricing as low as $41.99/each on 101+ pieces",
       "Youth (YS to YXL) through adult (XS to 4XL) with sublimated customization included in the per-piece price"
     ],
     "sizes": [
@@ -13895,7 +13895,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom rugby classic shorts designed for match-day contact, not weekend training. Every seam is reinforced and double-stitched. Each pair has an elastic waistband with an internal drawstring. Every pair is sublimated with your club colors, crest, and sponsor logos, printed into the fabric, not on top of it. These are match-day shorts, not lightweight training kit. The shell weighs about 210 GSM, and the design is sublimated into the fabric, with no print layer to crack or peel. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom rugby classic shorts designed for match-day contact, not weekend training. Every seam is reinforced and double-stitched. Each pair has an elastic waistband with an internal drawstring. Every pair is sublimated with your club colors, crest, and sponsor logos, printed into the fabric, not on top of it. These are match-day shorts, not lightweight training kit. The shell weighs about 210 GSM, and the design is sublimated into the fabric, with no print layer to crack or peel. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-classic-shorts",
     "tierPrices": {
       "tier1": 42.99,
@@ -13907,7 +13907,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -13960,7 +13960,7 @@ export const fullCatalog296 = [
       "Three decoration methods: full sublimation for the body and stripe bands, embroidery for the club crest, and screen printing for sponsors (no tackle twill on shorts)",
       "Short above-the-knee cut, roughly a 5 to 7 inch inseam by size, with the leg length adjustable at no extra charge during design",
       "Youth (YS to YXL) through adult (XS to 4XL) with every player on the roster sized and priced the same, no upcharge on any size",
-      "No minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces, the per-pair price covering design, sublimated decoration, production, and delivery"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces, the per-pair price covering design, sublimated decoration, production, and delivery"
     ],
     "sizes": [
       "YS",
@@ -13974,7 +13974,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom rugby striped band shorts designed for match-day competition, distinctive striped side bands in your club colors, reinforced double-stitched seams, elastic waistband with drawstring, and full sublimation with your team logo and graphics included in the base unit rate. The striped side bands are sublimated into the woven shell — not stitched on. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom rugby striped band shorts designed for match-day competition, distinctive striped side bands in your club colors, reinforced double-stitched seams, elastic waistband with drawstring, and full sublimation with your team logo and graphics included in the base unit rate. The striped side bands are sublimated into the woven shell — not stitched on. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-striped-band-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -13986,7 +13986,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -14052,7 +14052,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby two-tone shorts with contrasting side panels. The two-tone construction pairs with hooped, quartered, or striped jerseys far better than a plain solid short. Each pair is tailored to order with your club colors, crest, and sponsors sublimated directly into the fabric. The contrasting panels are sublimated into the woven shell — not stitched on as separate fabric. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby two-tone shorts with contrasting side panels. The two-tone construction pairs with hooped, quartered, or striped jerseys far better than a plain solid short. Each pair is tailored to order with your club colors, crest, and sponsors sublimated directly into the fabric. The contrasting panels are sublimated into the woven shell — not stitched on as separate fabric. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-two-tone-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -14064,7 +14064,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -14116,7 +14116,7 @@ export const fullCatalog296 = [
       "Side pockets built in as standard for training days and warmups",
       "Two decoration methods — full sublimation fuses team colors and panels into the fabric, and screen printing lays down a bold logo",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no size upcharge",
-      "No minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, covering design, sublimated customization, production, and delivery"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, covering design, sublimated customization, production, and delivery"
     ],
     "sizes": [
       "YS",
@@ -14130,7 +14130,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby training shorts built for practice days, conditioning blocks, contact drills, and pre-season grind. Lightweight moisture-wicking fabric, elastic waistband with drawstring, and side pockets designed for real training scenarios. Sublimated team colors, logo, and player numbers included in the base unit rate. This is the off-pitch short — lighter than the woven match shorts, with side pockets for the weight room, conditioning, and warmups. For the contact short worn in matches, see the classic or two-tone rugby shorts. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby training shorts built for practice days, conditioning blocks, contact drills, and pre-season grind. Lightweight moisture-wicking fabric, elastic waistband with drawstring, and side pockets designed for real training scenarios. Sublimated team colors, logo, and player numbers included in the base unit rate. This is the off-pitch short — lighter than the woven match shorts, with side pockets for the weight room, conditioning, and warmups. For the contact short worn in matches, see the classic or two-tone rugby shorts. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -14142,7 +14142,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -14194,7 +14194,7 @@ export const fullCatalog296 = [
       "Moisture-wicking fabric pulls sweat away and keeps players dry from kickoff through final whistle",
       "Two decoration methods: full sublimation dye-fuses team colors and panels into the stretch knit, and screen printing adds a logo. Tackle twill and embroidery are not used",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no size upcharge",
-      "No minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -14208,7 +14208,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby compression shorts engineered for contact sport, 4-way stretch fabric that moves with every tackle, reinforced double-stitched seams, and a snug compression fit through scrums, sprints, and breakdowns. Made to order in your team colors and logo so the squad suits up as a unit right down to the base layer — not generic black shorts under a custom jersey. The colorway is sublimated into the stretch knit, so there is no print layer to crack or peel. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby compression shorts engineered for contact sport, 4-way stretch fabric that moves with every tackle, reinforced double-stitched seams, and a snug compression fit through scrums, sprints, and breakdowns. Made to order in your team colors and logo so the squad suits up as a unit right down to the base layer — not generic black shorts under a custom jersey. The colorway is sublimated into the stretch knit, so there is no print layer to crack or peel. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-compression-shorts",
     "tierPrices": {
       "tier1": 39.99,
@@ -14220,7 +14220,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -14286,7 +14286,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby full-zip hoodies that open completely over jerseys and gear without the over-the-head struggle of a pullover. Soft fleece interior, full zipper, drawstring hood, and front pockets keep players, coaches, and staff warm on cold sidelines and travel days, every hoodie made to order with your club colors and graphics sublimated directly into the fabric. The club crest can be embroidered. Outfit players, coaches, and staff in one consistent sideline look. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby full-zip hoodies that open completely over jerseys and gear without the over-the-head struggle of a pullover. Soft fleece interior, full zipper, drawstring hood, and front pockets keep players, coaches, and staff warm on cold sidelines and travel days, every hoodie made to order with your club colors and graphics sublimated directly into the fabric. The club crest can be embroidered. Outfit players, coaches, and staff in one consistent sideline look. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -14298,7 +14298,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -14364,7 +14364,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby pullover hoodies with a clean zipperless front that gives your crest, sponsors, and designs the largest uninterrupted surface of any hoodie style. Soft fleece interior, kangaroo pocket, and drawstring hood keep players warm on cold sidelines, travel days, and post-match, every hoodie made to order with your club colors sublimated directly into the fabric. The zipperless front is the cleanest canvas in the sideline range. No zipper splits the chest, so a full sublimated club design or large crest runs uninterrupted. Made from the same fleece as the full-zip; pick the pullover for the cleaner front. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby pullover hoodies with a clean zipperless front that gives your crest, sponsors, and designs the largest uninterrupted surface of any hoodie style. Soft fleece interior, kangaroo pocket, and drawstring hood keep players warm on cold sidelines, travel days, and post-match, every hoodie made to order with your club colors sublimated directly into the fabric. The zipperless front is the cleanest canvas in the sideline range. No zipper splits the chest, so a full sublimated club design or large crest runs uninterrupted. Made from the same fleece as the full-zip; pick the pullover for the cleaner front. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -14376,7 +14376,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -14428,7 +14428,7 @@ export const fullCatalog296 = [
       "Moisture-wicking performance fabric",
       "Quarter-zip collar with a clean club silhouette worn by competitive rugby clubs from college to national competition",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimums with volume pricing as low as $34.99/each on 101+ pullovers",
+      "15-set team MOQ. with volume pricing as low as $41.99/each on 101+ pullovers",
       "The per-piece price covers sublimated team colors, sponsor logos, player names, numbers, and design assistance"
     ],
     "sizes": [
@@ -14443,7 +14443,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "$34.99/each on 101+ pullovers The per-piece price covers sublimated team colors, sponsor logos, player names, numbers, and design assistance.",
+    "description": "$41.99/each on 101+ pullovers The per-piece price covers sublimated team colors, sponsor logos, player names, numbers, and design assistance.",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-quarter-zipper-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -14455,7 +14455,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -14506,7 +14506,7 @@ export const fullCatalog296 = [
       "Sublimation, embroidery, and screen printing — sublimated team colors edge to edge, an embroidered chest crest, and screen-printed sponsor marks",
       "Full zip front with adjustable hood designed for fast layering over jerseys before and after the match",
       "Youth (YS to YXL) through adult (XS to 4XL), whole squad sizing in one order, no upcharge on any size",
-      "No minimums with volume pricing as low as $34.99/each on 101+ jackets",
+      "15-set team MOQ. with volume pricing as low as $41.99/each on 101+ jackets",
       "The per-piece price covers sublimated team colors, sponsor logos, player names, and design assistance"
     ],
     "sizes": [
@@ -14521,7 +14521,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby rain jackets built for wet match days, cold sidelines, and long tour travel. Water-resistant shell, packable build, full-zip closure, adjustable hood, and complete custom branding in your team colors from hood to hem. The per-jacket price covers design, sublimated player names and logos, and production. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby rain jackets built for wet match days, cold sidelines, and long tour travel. Water-resistant shell, packable build, full-zip closure, adjustable hood, and complete custom branding in your team colors from hood to hem. The per-jacket price covers design, sublimated player names and logos, and production. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-rain-jackets",
     "tierPrices": {
       "tier1": 44.99,
@@ -14533,7 +14533,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -14585,7 +14585,7 @@ export const fullCatalog296 = [
       "Lightweight shell for outdoor warmups and travel days",
       "Side pockets built in as standard, practical for sideline use",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad",
-      "No minimums with volume pricing as low as $36.99/each on 101+ jackets",
+      "15-set team MOQ. with volume pricing as low as $36.99/each on 101+ jackets",
       "All four decoration methods available — sublimation, tackle twill, embroidery, and screen printing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote to the per-jacket price"
     ],
     "sizes": [
@@ -14600,7 +14600,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby track jackets that represent your club from the moment your team steps off the bus. Full-zip athletic cut, lightweight shell, elastic cuffs and waistband, and side pockets built for matchday use. This is the jacket your players are seen in, so it should look exactly like your club. Sublimated team colors, logo, player names, and numbers included in the per-jacket price. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby track jackets that represent your club from the moment your team steps off the bus. Full-zip athletic cut, lightweight shell, elastic cuffs and waistband, and side pockets built for matchday use. This is the jacket your players are seen in, so it should look exactly like your club. Sublimated team colors, logo, player names, and numbers included in the per-jacket price. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -14612,7 +14612,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -14665,7 +14665,7 @@ export const fullCatalog296 = [
       "Dual side pockets provide functional storage for gear day essentials without adding unwanted bulk to the silhouette",
       "Side stripe customization lets you add team stripes, color blocks, or sponsor panels in any combination",
       "Youth (YS to YXL) through adult (XS to 4XL) at no size upcharge, one order covers your full roster regardless of age group or size",
-      "No minimums with volume pricing as low as $36.99/each on 101+ pants",
+      "15-set team MOQ. with volume pricing as low as $36.99/each on 101+ pants",
       "Designed alongside your jersey and track jacket in one free mockup"
     ],
     "sizes": [
@@ -14680,7 +14680,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby track pants built for warmups, travel days, and sideline walk-ins where your team shows up as one. Fully sublimated from waistband to cuff with your colors, logo, and side stripes locked into the fabric. The per-piece price covers the sublimated design. Ordered with your jerseys and track jackets, the pants are made in the same dye batch, so the colors match. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby track pants built for warmups, travel days, and sideline walk-ins where your team shows up as one. Fully sublimated from waistband to cuff with your colors, logo, and side stripes locked into the fabric. The per-piece price covers the sublimated design. Ordered with your jerseys and track jackets, the pants are made in the same dye batch, so the colors match. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-track-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -14692,7 +14692,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -14744,8 +14744,8 @@ export const fullCatalog296 = [
       "Full sublimation locks team colors, logos, player names, and sponsor graphics into the fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Secure zippered pockets keep phone, keys, and valuables in place through every away trip",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same price at every size with no upcharge",
-      "No minimums with volume pricing as low as $36.99/each on 101+ joggers",
-      "The per-piece price covers design, sublimated names, numbers and logos, production, and free shipping anywhere in the USA"
+      "15-set team MOQ. with volume pricing as low as $36.99/each on 101+ joggers",
+      "The per-piece price covers design, sublimated names, numbers and logos, production, and Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -14759,7 +14759,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby jogger pants built for travel days, warmup laps, and post-match walks, tapered athletic fit, soft fleece interior, secure zippered pockets, and your team's full identity printed directly into the fabric. Built for club teams, college programs, and youth squads who take the whole kit seriously, not just the jersey. Same per-pair price from Youth YS through Adult 4XL, so the whole squad — players, coaches, supporters — wears one consistent jogger. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby jogger pants built for travel days, warmup laps, and post-match walks, tapered athletic fit, soft fleece interior, secure zippered pockets, and your team's full identity printed directly into the fabric. Built for club teams, college programs, and youth squads who take the whole kit seriously, not just the jersey. Same per-pair price from Youth YS through Adult 4XL, so the whole squad — players, coaches, supporters — wears one consistent jogger. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -14771,7 +14771,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -14823,7 +14823,7 @@ export const fullCatalog296 = [
       "Sublimated team colors, logo, player names, and numbers included in the per-piece price",
       "Relaxed crew neck fit ideal for warmups, travel days, tours, and post match wear without restricting movement",
       "Youth (YS to YXL) through adult (XS to 4XL), size the whole club with zero oversize upcharges",
-      "No minimums with volume pricing as low as $24.99/each on 101+ shirts",
+      "15-set team MOQ. with volume pricing as low as $24.99/each on 101+ shirts",
       "Free 12 hour professional mockup lets you see your full design before a single shirt goes into production",
       "The per-shirt price covers sublimated team colors, sponsor logos, player names, and design assistance"
     ],
@@ -14839,7 +14839,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby short sleeve t-shirts built for club life on and off the pitch. Soft knit fabric, relaxed crew neck fit, and full customization with your sublimated team colors, logo, player names, and numbers in the per-piece price. Perfect for training days, team tours, post-match socials, and fan gear that actually looks like it belongs together. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby short sleeve t-shirts built for club life on and off the pitch. Soft knit fabric, relaxed crew neck fit, and full customization with your sublimated team colors, logo, player names, and numbers in the per-piece price. Perfect for training days, team tours, post-match socials, and fan gear that actually looks like it belongs together. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -14851,7 +14851,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -14903,7 +14903,7 @@ export const fullCatalog296 = [
       "Embroidery delivers raised, stitched logos, chest crests, and sleeve patches",
       "Comfortable knit fabric, breathable and warm, the right weight for cold weather training, travel days, and pre match warmups",
       "Youth (YS to YXL) through adult (XS to 4XL), every size in the same order, same price, no upcharge for any size",
-      "No minimums with volume pricing as low as $26.99/each on 101+ shirts",
+      "15-set team MOQ. with volume pricing as low as $26.99/each on 101+ shirts",
       "Sublimated player names, numbers, and logos included in your per-shirt price"
     ],
     "sizes": [
@@ -14918,7 +14918,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom rugby long sleeve t-shirts built for cold-morning practice, long bus rides to away matches, and casual team wear between seasons. Crew neck construction, a comfortable soft knit, and full customization with your sublimated colors, logo, player names, and numbers all at the same per-piece price. Production only starts after you approve the final design — no surprises at delivery. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom rugby long sleeve t-shirts built for cold-morning practice, long bus rides to away matches, and casual team wear between seasons. Crew neck construction, a comfortable soft knit, and full customization with your sublimated colors, logo, player names, and numbers all at the same per-piece price. Production only starts after you approve the final design — no surprises at delivery. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -14930,7 +14930,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -14982,8 +14982,8 @@ export const fullCatalog296 = [
       "Embroidery for the chest crest, sleeve sponsor patches, and program badges, the standard club-polo dimensional finish (no tackle twill)",
       "Side-vent hem and athletic-fit cut sits clean tucked into trousers for post-match functions or worn loose for sideline and travel days",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges — the per-piece price covers the full club roster from youth league to varsity",
-      "No minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs",
-      "Free professional design mockup within 12 hours with unlimited revisions before production — free shipping anywhere in the USA"
+      "15-set minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces, zero hidden setup costs, no per-color charge on sublimated designs",
+      "Free professional design mockup within 12 hours with unlimited revisions before production — Express Air Shipping (Charges Apply) anywhere in the USA"
     ],
     "sizes": [
       "YS",
@@ -14997,7 +14997,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom Rugby Polo Shirts Crafted for competitive play, our custom rugby polo shirts built for sideline sessions, team travel days, post-match functions, and club events. Structured pique fabric, a polo collar, and a three-button placket carry your team colors, logo, and identity in one clean, polished garment. Made to order for clubs and programs at every level. Decorated 3-method on the pique: full sublimation for team colors and color-blocking across the body, embroidery for the chest crest and sleeve sponsors (the standard club-polo finish), and screen printing for bold opaque marks. We don't use tackle twill on the polo. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom Rugby Polo Shirts Crafted for competitive play, our custom rugby polo shirts built for sideline sessions, team travel days, post-match functions, and club events. Structured pique fabric, a polo collar, and a three-button placket carry your team colors, logo, and identity in one clean, polished garment. Made to order for clubs and programs at every level. Decorated 3-method on the pique: full sublimation for team colors and color-blocking across the body, embroidery for the chest crest and sleeve sponsors (the standard club-polo finish), and screen printing for bold opaque marks. We don't use tackle twill on the polo. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-polo-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -15009,7 +15009,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -15063,7 +15063,7 @@ export const fullCatalog296 = [
       "Adjustable padded shoulder strap and dual carry handles for one-shoulder or hand carry, depending on distance and load",
       "Sublimated player names included at no extra charge so every bag is personalized — no mix-up in the locker room or on the road",
       "Decorated 4-method (sublimation + embroidery + screen printing + tackle twill names and numbers at $5 per name and $5 per number)",
-      "No minimum order quantity required with volume pricing as low as $74.99/each on 101+ pieces — no setup or design fees"
+      "15-set minimum order quantity required with volume pricing as low as $74.99/each on 101+ pieces — no setup or design fees"
     ],
     "sizes": [
       "YS",
@@ -15077,7 +15077,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom rugby duffle bags are built to carry the full match kit from the parking lot to the pitch — spacious enough for jersey, shorts, boots, and recovery gear, on a 600D polyester shell that holds your team colors, logo, player name, and sponsor marks across every panel. Whether a weekend home fixture or a multi-week club tour, this is the bag that travels with your identity intact. HAMLO SPORTS designs every bag with our in-house team and makes it at our own overseas facility, from first design to finished product. The 600D shell takes full sublimation, embroidery, and screen printing, plus tackle twill names and numbers at $5 per name and $5 per number. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom rugby duffle bags are built to carry the full match kit from the parking lot to the pitch — spacious enough for jersey, shorts, boots, and recovery gear, on a 600D polyester shell that holds your team colors, logo, player name, and sponsor marks across every panel. Whether a weekend home fixture or a multi-week club tour, this is the bag that travels with your identity intact. HAMLO SPORTS designs every bag with our in-house team and makes it at our own overseas facility, from first design to finished product. The 600D shell takes full sublimation, embroidery, and screen printing, plus tackle twill names and numbers at $5 per name and $5 per number. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -15089,7 +15089,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -15156,7 +15156,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom rugby cinch bags are the grab-and-go training-day bag — a lightweight polyester drawstring sack with your team's full color design sublimated across every panel. The right bag for training mornings, school-to-pitch carry, and every youth player who needs kit-ready gear without a heavy carry. HAMLO SPORTS produces every bag at our own overseas facility, with sublimated player names included as standard and no setup or design fees. The poly shell takes full sublimation, embroidery, and screen printing, plus tackle twill names and numbers at $5 per name and $5 per number. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom rugby cinch bags are the grab-and-go training-day bag — a lightweight polyester drawstring sack with your team's full color design sublimated across every panel. The right bag for training mornings, school-to-pitch carry, and every youth player who needs kit-ready gear without a heavy carry. HAMLO SPORTS produces every bag at our own overseas facility, with sublimated player names included as standard and no setup or design fees. The poly shell takes full sublimation, embroidery, and screen printing, plus tackle twill names and numbers at $5 per name and $5 per number. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/rugby/custom-rugby-cinch-bags",
     "tierPrices": {
       "tier1": 34.99,
@@ -15168,7 +15168,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -15220,7 +15220,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking polyester pulls sweat away during 90-minute matches, back-to-back tournament days, and summer training sessions",
       "Athletic performance fit from youth YS through adult 4XL with no size upcharge across the full roster",
       "Sublimated player names, numbers, and sponsor logos included in the per-set price; your quote shows the price for tackle twill, embroidery and screen printing",
-      "No minimum order quantity required; volume pricing on sets as low as $69.99/each on 101+ sets, complete jersey + shorts pricing per set",
+      "15-set minimum order quantity required; volume pricing on sets as low as $69.99/each on 101+ sets, complete jersey + shorts pricing per set",
       "Free professional mockup within 12 hours with unlimited revisions until every detail is right"
     ],
     "sizes": [
@@ -15235,7 +15235,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer standard uniforms built as a complete kit, matching jersey and shorts designed, sublimated, and priced together at the per-set cost. Sublimated team colors, club crest, sponsor logos, player names, and numbers included. Every uniform is designed by our in-house team and produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, with no surprise line items. Built on ~160 GSM polyester knit jersey + polyester shorts with a moisture-wicking finish. For the flippable home/away alternative compare against our reversible soccer uniforms, and pair with matching soccer socks and compression shorts for the complete match-day kit. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Before you choose this standard set, see the other cuts in our custom soccer jerseys. After the final whistle, players can change into our custom soccer joggers.",
+    "description": "Crafted for competitive play, our custom soccer standard uniforms built as a complete kit, matching jersey and shorts designed, sublimated, and priced together at the per-set cost. Sublimated team colors, club crest, sponsor logos, player names, and numbers included. Every uniform is designed by our in-house team and produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, with no surprise line items. Built on ~160 GSM polyester knit jersey + polyester shorts with a moisture-wicking finish. For the flippable home/away alternative compare against our reversible soccer uniforms, and pair with matching soccer socks and compression shorts for the complete match-day kit. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Before you choose this standard set, see the other cuts in our custom soccer jerseys. After the final whistle, players can change into our custom soccer joggers.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-standard-uniforms",
     "tierPrices": {
       "tier1": 79.99,
@@ -15247,7 +15247,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -15299,7 +15299,7 @@ export const fullCatalog296 = [
       "100% polyester knit, ~160 GSM, with mesh-back ventilation for 90-minute match performance.",
       "Men's athletic, women's tapered, and youth fits all at the per-set price.",
       "Goalkeeper jerseys ship in a contrasting color.",
-      "No minimum order quantity required; volume pricing on sets as low as $67.99/each on 101+ sets."
+      "15-set minimum order quantity required; volume pricing on sets as low as $67.99/each on 101+ sets."
     ],
     "sizes": [
       "YS",
@@ -15313,7 +15313,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer collared uniforms for teams that want the structured, traditional silhouette of the world's game — a full-button or placket collar jersey with matching shorts, built around your sublimated team colors, crest, player names, and numbers at the per-set price. Each set is tailored to order with sublimated team colors, crests, and player details included in the per-set price. Home and away kits ordered together are made in the same dye batch; goalkeeper jerseys ship in a contrasting color. Men's athletic, women's tapered, and youth fits are all covered at the same price. Matching bench jackets and training shirts coordinate from the same color palette. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). For other cuts and colors, look at the rest of our custom soccer kits.",
+    "description": "Crafted for competitive play, our custom soccer collared uniforms for teams that want the structured, traditional silhouette of the world's game — a full-button or placket collar jersey with matching shorts, built around your sublimated team colors, crest, player names, and numbers at the per-set price. Each set is tailored to order with sublimated team colors, crests, and player details included in the per-set price. Home and away kits ordered together are made in the same dye batch; goalkeeper jerseys ship in a contrasting color. Men's athletic, women's tapered, and youth fits are all covered at the same price. Matching bench jackets and training shirts coordinate from the same color palette. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). For other cuts and colors, look at the rest of our custom soccer kits.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-standard-collared-uniforms",
     "tierPrices": {
       "tier1": 79.99,
@@ -15325,7 +15325,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -15377,7 +15377,7 @@ export const fullCatalog296 = [
       "Lightweight moisture wicking polyester keeps players dry through 90 minute matches and back to back tournament days",
       "Youth (YS to YXL) through adult (XS to 4XL) at zero size upcharge; the per-piece price covers the full roster across all fits and age groups",
       "Sublimated names, numbers, and sponsor logos included with no per-placement fees",
-      "No minimum order quantity required; volume pricing on sets as low as $69.99/each on 101+ sets, complete v-neck jersey + shorts pricing per set"
+      "15-set minimum order quantity required; volume pricing on sets as low as $69.99/each on 101+ sets, complete v-neck jersey + shorts pricing per set"
     ],
     "sizes": [
       "YS",
@@ -15391,7 +15391,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom soccer V-neck uniforms for teams that have already decided how they want to look, the clean open neckline, the professional silhouette, and a fully sublimated jersey-and-shorts set built around your team colors, crest, player names, and numbers in the per-set price. Every set is made direct from our specialized Sialkot, Pakistan manufacturing facility, with no hidden charges on your quote. Built on ~160 GSM polyester knit jersey with the deeper v-neck collar opening up the chest panel for maximum crest and sponsor logo visibility, paired with polyester shorts. For the crew-collar standard uniform set compare against our soccer standard uniforms, for the flippable home/away version see our soccer reversible uniforms, and pair with matching soccer socks and compression shorts for the complete match-day kit. Free mockup in 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Line up the V-neck set against the other cuts in our custom soccer kits. For a more formal look, compare it with our collared soccer uniform set.",
+    "description": "Custom soccer V-neck uniforms for teams that have already decided how they want to look, the clean open neckline, the professional silhouette, and a fully sublimated jersey-and-shorts set built around your team colors, crest, player names, and numbers in the per-set price. Every set is made direct from our specialized Sialkot, Pakistan manufacturing facility, with no hidden charges on your quote. Built on ~160 GSM polyester knit jersey with the deeper v-neck collar opening up the chest panel for maximum crest and sponsor logo visibility, paired with polyester shorts. For the crew-collar standard uniform set compare against our soccer standard uniforms, for the flippable home/away version see our soccer reversible uniforms, and pair with matching soccer socks and compression shorts for the complete match-day kit. Free mockup in 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Line up the V-neck set against the other cuts in our custom soccer kits. For a more formal look, compare it with our collared soccer uniform set.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-v-neck-uniforms",
     "tierPrices": {
       "tier1": 79.99,
@@ -15403,7 +15403,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -15455,7 +15455,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking polyester with a full design on each side",
       "Youth (YS to YXL) through adult (XS to 4XL) at zero size upcharge; the per-piece price covers every fit across the full roster",
       "Sublimated names, numbers, and sponsor logos included on both sides with no per placement fees",
-      "No minimum order quantity required; volume pricing on sets as low as $96.99/each on 101+ sets, one order, two complete kits, zero hidden setup costs or design charges"
+      "15-set minimum order quantity required; volume pricing on sets as low as $96.99/each on 101+ sets, one order, two complete kits, zero hidden setup costs or design charges"
     ],
     "sizes": [
       "YS",
@@ -15469,7 +15469,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom soccer reversible uniforms for teams that need home and away covered in one order, a fully sublimated jersey with two complete designs, one on each side, matched with coordinating shorts and built around your team colors, crest, player names, and numbers at the per-set price. Every set is made direct from our specialized Sialkot, Pakistan manufacturing facility, with no hidden charges on your quote. The jersey and the shorts each carry a complete sublimated design on both sides, so one set gives you a home kit and an away kit. Full sublimation is the only decoration method on reversibles. Tackle twill and embroidery aren't offered. For the top alone see our soccer reversible jerseys, or for a single-side game-day kit with tackle twill and embroidery support see the standard soccer uniforms; for a lightweight scrimmage-only marker we also offer soccer warmup bibs. Free mockup shows both sides in 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). If you want a one-sided game jersey instead, see our custom soccer jerseys.",
+    "description": "Custom soccer reversible uniforms for teams that need home and away covered in one order, a fully sublimated jersey with two complete designs, one on each side, matched with coordinating shorts and built around your team colors, crest, player names, and numbers at the per-set price. Every set is made direct from our specialized Sialkot, Pakistan manufacturing facility, with no hidden charges on your quote. The jersey and the shorts each carry a complete sublimated design on both sides, so one set gives you a home kit and an away kit. Full sublimation is the only decoration method on reversibles. Tackle twill and embroidery aren't offered. For the top alone see our soccer reversible jerseys, or for a single-side game-day kit with tackle twill and embroidery support see the standard soccer uniforms; for a lightweight scrimmage-only marker we also offer soccer warmup bibs. Free mockup shows both sides in 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). If you want a one-sided game jersey instead, see our custom soccer jerseys.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-reversible-uniforms",
     "tierPrices": {
       "tier1": 109.99,
@@ -15481,7 +15481,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 109.99
       },
       {
@@ -15533,8 +15533,8 @@ export const fullCatalog296 = [
       "Lightweight moisture wicking polyester with ventilated mesh panels for full length matches and back to back tournament days",
       "Sublimated team colors, logos, player names, numbers, and sponsor logos included in the per-piece price",
       "Youth (YS to YXL) through adult (XS to 4XL), every size, zero upcharge, same jersey, same quality across the entire roster",
-      "No minimum orders. Outfit 1 player or a full club program with the same pricing structure and the same free-remake promise",
-      "No minimum order quantity required; volume pricing on jerseys as low as $34.99/each on 101+ pieces, affordable team pricing with zero hidden setup costs, no hidden costs, no design charges"
+      "15-set team minimum orders. Outfit 1 player or a full club program with the same pricing structure and the same free-remake promise",
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $41.99/each on 101+ pieces, affordable team pricing with zero hidden setup costs, no hidden costs, no design charges"
     ],
     "sizes": [
       "YS",
@@ -15548,7 +15548,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer round neck jerseys built for club identity, clean crew neckline, athletic cut, and premium moisture-wicking polyester that holds up from first whistle to final minute. Sublimated team colors, logos, player names, and numbers included in the base unit rate, with no setup fees. Every kit is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. Built on ~160 GSM polyester knit with a structured crew collar, athletic taper, and ventilated mesh-back panels for full-length match performance. For the deeper-cut warm-weather alternative see our soccer v-neck jerseys, or for the coach/staff button-placket identity layer see our soccer polo style jerseys. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Browse all our custom soccer jerseys before you lock in the round neck style.",
+    "description": "Crafted for competitive play, our custom soccer round neck jerseys built for club identity, clean crew neckline, athletic cut, and premium moisture-wicking polyester that holds up from first whistle to final minute. Sublimated team colors, logos, player names, and numbers included in the base unit rate, with no setup fees. Every kit is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. Built on ~160 GSM polyester knit with a structured crew collar, athletic taper, and ventilated mesh-back panels for full-length match performance. For the deeper-cut warm-weather alternative see our soccer v-neck jerseys, or for the coach/staff button-placket identity layer see our soccer polo style jerseys. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Browse all our custom soccer jerseys before you lock in the round neck style.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-round-neck-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -15560,7 +15560,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -15613,7 +15613,7 @@ export const fullCatalog296 = [
       "Clean chest canvas for crests, sponsor logos, and custom graphics, the V neckline keeps your branding front and center without visual clutter",
       "Sublimated team colors, player names, numbers, and logos included in the per-piece price, and your quote shows the price for sponsor patches",
       "Youth (YS to YXL) through adult (XS to 4XL), every size in one order, no upcharge, same quality across the full roster",
-      "No minimum order quantity required; volume pricing on jerseys as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -15627,7 +15627,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer V-neck jerseys for teams that want sharper performance and a cleaner look on the pitch. The open V-collar delivers a modern athletic silhouette, and gives your crest, logo, or sponsor placement maximum chest real estate. Sublimated colors, names, and numbers included in the base unit rate. Each jersey runs 100% polyester knit at ~160 GSM with mesh-back ventilation. The open V-collar frames the crest with a sharper athletic silhouette than a closed neckline. Pair with matching soccer shorts for a complete kit, or compare against round-neck jerseys for a more traditional collar profile. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). If you are still choosing a neckline, look through our custom soccer jerseys.",
+    "description": "Crafted for competitive play, our custom soccer V-neck jerseys for teams that want sharper performance and a cleaner look on the pitch. The open V-collar delivers a modern athletic silhouette, and gives your crest, logo, or sponsor placement maximum chest real estate. Sublimated colors, names, and numbers included in the base unit rate. Each jersey runs 100% polyester knit at ~160 GSM with mesh-back ventilation. The open V-collar frames the crest with a sharper athletic silhouette than a closed neckline. Pair with matching soccer shorts for a complete kit, or compare against round-neck jerseys for a more traditional collar profile. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). If you are still choosing a neckline, look through our custom soccer jerseys.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-v-neck-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -15639,7 +15639,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -15692,7 +15692,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking polyester built for match performance so the polo silhouette never sacrifices on-field comfort",
       "Sublimated team colors, logos, player names, and numbers included in the per-piece price, and your quote shows the price for sponsor patches",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad",
-      "No minimum order quantity required; volume pricing on jerseys as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -15706,7 +15706,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer polo style jerseys for clubs that take their image as seriously as their game. The structured polo collar, button placket, and tailored athletic cut set this jersey apart from standard matchday kits on the pitch, in warmups, and every time your team walks into a venue together. Sublimated colors, logos, collar stripe details, player names, and numbers included in the base unit rate. Each jersey runs 100% polyester knit at ~160 GSM with a mesh-back ventilation panel and a structured polo collar with button placket. For the v-neck and round-neck alternatives compare against our v-neck soccer jerseys or round-neck soccer jerseys on the same fabric base. Coach and staff can wear the polo cut off the pitch with team chinos for tournament check-ins. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). If a polo collar isn't the look you want, compare the styles in our custom soccer jerseys. If you like the polo look for the whole kit, see our collared soccer uniforms.",
+    "description": "Crafted for competitive play, our custom soccer polo style jerseys for clubs that take their image as seriously as their game. The structured polo collar, button placket, and tailored athletic cut set this jersey apart from standard matchday kits on the pitch, in warmups, and every time your team walks into a venue together. Sublimated colors, logos, collar stripe details, player names, and numbers included in the base unit rate. Each jersey runs 100% polyester knit at ~160 GSM with a mesh-back ventilation panel and a structured polo collar with button placket. For the v-neck and round-neck alternatives compare against our v-neck soccer jerseys or round-neck soccer jerseys on the same fabric base. Coach and staff can wear the polo cut off the pitch with team chinos for tournament check-ins. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). If a polo collar isn't the look you want, compare the styles in our custom soccer jerseys. If you like the polo look for the whole kit, see our collared soccer uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-polo-style-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -15718,7 +15718,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -15770,7 +15770,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking polyester with a full design on each side",
       "Built for game day and training, flip for scrimmages to avoid color conflicts without ordering a second set of practice pinnies",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full roster",
-      "No minimum order quantity required; volume pricing on jerseys as low as $69.99/each on 101+ pieces, one order, two complete kits, zero hidden setup costs or design charges"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $69.99/each on 101+ pieces, one order, two complete kits, zero hidden setup costs or design charges"
     ],
     "sizes": [
       "YS",
@@ -15784,7 +15784,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer reversible jerseys that solve two uniform problems in one order, a fully designed home side and a fully designed away side, both sublimated with your team colors, logos, and player numbers. Flip it for scrimmages, away matches, or color conflicts. One jersey, every situation covered, one price for both sides. Every reversible jersey is built and printed direct from our specialized Sialkot, Pakistan manufacturing facility. Each side carries its own complete sublimated design, so one jersey gives you a home kit and an away kit. Full sublimation is the only decoration method used on reversibles. Both sides are dye-fused, so tackle twill and embroidery aren't offered on this product. For the matching set with two-side shorts compare our soccer reversible uniforms, or for a single-side game-day kit see the standard soccer uniforms; for a lightweight scrimmage-over-kit alternative we also offer soccer warmup bibs. No minimum order. Free professional mockup for both sides within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Use the reversibles for scrimmages and pick game day kits from our custom soccer jerseys.",
+    "description": "Crafted for competitive play, our custom soccer reversible jerseys that solve two uniform problems in one order, a fully designed home side and a fully designed away side, both sublimated with your team colors, logos, and player numbers. Flip it for scrimmages, away matches, or color conflicts. One jersey, every situation covered, one price for both sides. Every reversible jersey is built and printed direct from our specialized Sialkot, Pakistan manufacturing facility. Each side carries its own complete sublimated design, so one jersey gives you a home kit and an away kit. Full sublimation is the only decoration method used on reversibles. Both sides are dye-fused, so tackle twill and embroidery aren't offered on this product. For the matching set with two-side shorts compare our soccer reversible uniforms, or for a single-side game-day kit see the standard soccer uniforms; for a lightweight scrimmage-over-kit alternative we also offer soccer warmup bibs. 15-set team minimum order. Free professional mockup for both sides within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Use the reversibles for scrimmages and pick game day kits from our custom soccer jerseys.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-reversible-jerseys",
     "tierPrices": {
       "tier1": 79.99,
@@ -15796,7 +15796,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -15848,7 +15848,7 @@ export const fullCatalog296 = [
       "Kit coordination included so goalkeeper colors contrast with your outfield kit without clashing, keeping the full team looking unified",
       "Team colors, player name, number, crest and sponsor marks sublimated and included in the price, with zero hidden setup costs. Tackle twill names or numbers are $5 each per jersey.",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -15862,7 +15862,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer goalkeeper jerseys that set your keeper apart from both teams and the referee. Each goalie jersey is sublimated in a high-contrast color you choose, with your crest, player name and number included in the price. Law 4 of the Laws of the Game says goalkeepers must wear colors that set them apart from the other players and the match officials, so pick a colorway that contrasts with your outfield uniform set, and add matching padded shorts. Prefer sewn tackle twill? It's $5 per name and $5 per number, per jersey. Every jersey is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. No minimum order: $49.99 each for 1 to 24, down to $39.99 for 101 or more. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Order the keeper's jersey with the field players' kits from our custom team soccer jerseys.",
+    "description": "Crafted for competitive play, our custom soccer goalkeeper jerseys that set your keeper apart from both teams and the referee. Each goalie jersey is sublimated in a high-contrast color you choose, with your crest, player name and number included in the price. Law 4 of the Laws of the Game says goalkeepers must wear colors that set them apart from the other players and the match officials, so pick a colorway that contrasts with your outfield uniform set, and add matching padded shorts. Prefer sewn tackle twill? It's $5 per name and $5 per number, per jersey. Every jersey is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. 15-set team minimum order: $49.99 each for 15 to 24, down to $39.99 for 101 or more. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Order the keeper's jersey with the field players' kits from our custom team soccer jerseys.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-goalkeeper-jerseys",
     "tierPrices": {
       "tier1": 49.99,
@@ -15874,7 +15874,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -15927,7 +15927,7 @@ export const fullCatalog296 = [
       "Elastic waistband with internal drawstring",
       "Custom inseam length at no extra charge, standard soccer cut or adjusted to your team's preference for both youth and adult players",
       "Youth (YS to YXL) through adult (XS to 4XL) in one order with zero oversize upcharges across the full roster",
-      "No minimum order quantity required; volume pricing on pairs as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -15941,7 +15941,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer shorts that finish the job the jersey starts. Team colors, side panel designs, logos, and optional player numbers printed directly into the fabric in the per-piece price. Order them on their own or with your jerseys. Each pair runs 100% polyester shell at ~150 GSM with a moisture-wicking finish and pinpoint mesh ventilation that breathes through 90 minutes plus stoppage. The lightweight build moves with sprints and slide tackles without bunching at the seam, and the elastic waistband with internal drawstring keeps the silhouette locked through every set piece. Pair with matching round-neck jerseys for a complete kit, or wear over compression shorts. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Pick the jerseys to go with these shorts from our soccer uniforms.",
+    "description": "Crafted for competitive play, our custom soccer shorts that finish the job the jersey starts. Team colors, side panel designs, logos, and optional player numbers printed directly into the fabric in the per-piece price. Order them on their own or with your jerseys. Each pair runs 100% polyester shell at ~150 GSM with a moisture-wicking finish and pinpoint mesh ventilation that breathes through 90 minutes plus stoppage. The lightweight build moves with sprints and slide tackles without bunching at the seam, and the elastic waistband with internal drawstring keeps the silhouette locked through every set piece. Pair with matching round-neck jerseys for a complete kit, or wear over compression shorts. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Pick the jerseys to go with these shorts from our soccer uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-shorts",
     "tierPrices": {
       "tier1": 42.99,
@@ -15953,7 +15953,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -16006,7 +16006,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking polyester with double layer build breathes through full match intensity without adding bulk or restricting lateral range",
       "Elastic waistband with internal drawstring",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $38.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $38.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16032,7 +16032,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -16084,7 +16084,7 @@ export const fullCatalog296 = [
       "Full sublimation with custom stripe patterns offers unlimited color combinations and team logo placement to coordinate with your full kit",
       "Moisture-wicking fabric pulls sweat away from the foot from warmup through final whistle",
       "Ankle, crew, and knee-high height options available in the same team order",
-      "No minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces, team colors, sublimated logo, and custom stripe design all included at no extra cost"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces, team colors, sublimated logo, and custom stripe design all included at no extra cost"
     ],
     "sizes": [
       "YS",
@@ -16098,7 +16098,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer socks in your exact team colors and stripe pattern, knee-high to cover shin guards, with a cushioned sole and arch support. Socks are sublimated in the same process as your jerseys and shorts. Order them together and your whole order is made in the same dye batch, so the colors match. Your team colors, stripes and logo are included in the price, with no setup fees. Every pair is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. Pair them with a soccer uniform set and compression shorts for match day, or training shorts for practice. No minimum order: $22.99 a pair for 1 to 24, down to $14.99 for 101 or more. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Add socks to the quote when you pick your soccer uniforms.",
+    "description": "Crafted for competitive play, our custom soccer socks in your exact team colors and stripe pattern, knee-high to cover shin guards, with a cushioned sole and arch support. Socks are sublimated in the same process as your jerseys and shorts. Order them together and your whole order is made in the same dye batch, so the colors match. Your team colors, stripes and logo are included in the price, with no setup fees. Every pair is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. Pair them with a soccer uniform set and compression shorts for match day, or training shorts for practice. 15-set team minimum order: $22.99 a pair for 15 to 24, down to $14.99 for 101 or more. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Add socks to the quote when you pick your soccer uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-socks",
     "tierPrices": {
       "tier1": 22.99,
@@ -16110,7 +16110,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -16161,8 +16161,8 @@ export const fullCatalog296 = [
       "Sublimation puts logos, numbers and patterns into the fabric, so they don't crack or peel.",
       "Lightweight, breathable mesh that stays comfortable through back-to-back training sessions.",
       "Full size range included from Youth S through XL and Adult XS through 4XL, no upcharge on any size",
-      "No minimum order quantity required. Per pinnie: $39.99 (1 to 24), $36.99 (25 to 50), $32.99 (51 to 100), $29.99 (101+). Sublimated crest, numbers and colors included, zero hidden setup costs.",
-      "No minimum order quantity required. Order 1 pinnie for a tryout or a full set for your club; the price per pinnie drops as the quantity grows.",
+      "15-set minimum order quantity required. Per pinnie: $39.99 (15 to 24), $36.99 (25 to 50), $32.99 (51 to 100), $29.99 (101+). Sublimated crest, numbers and colors included, zero hidden setup costs.",
+      "15-set minimum order quantity required. Order 1 pinnie for a tryout or a full set for your club; the price per pinnie drops as the quantity grows.",
       "Free design mockup within 12 hours, with unlimited changes. Nothing is made until you approve it."
     ],
     "sizes": [
@@ -16189,7 +16189,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -16242,7 +16242,7 @@ export const fullCatalog296 = [
       "Adjustable drawstring hood with custom color cording coordinates hood trim, zipper pull, and pocket detailing to your team's design system",
       "Front pockets keep hands warm during sideline stretches",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16256,7 +16256,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "s Crafted for competitive play, our custom soccer full zip hoodies built for every hour around the match, not just the 90 minutes inside it. Players wear the jersey once the whistle blows. They wear the hoodie through warmups, halftime, bench time, the walk back to the bus, and every travel day in between. It carries your team's colors, logos, and identity when the jersey is still in the bag. Each hoodie runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and a full-length zipper with chin garage that strips off in seconds when the whistle blows. Compare against our pullover hoodies for a closed-front silhouette, or pair with matching crewneck sweatshirts for the no-hood off-pitch identity piece. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Quote the full zip hoodie together with your custom soccer uniforms in one request.",
+    "description": "s Crafted for competitive play, our custom soccer full zip hoodies built for every hour around the match, not just the 90 minutes inside it. Players wear the jersey once the whistle blows. They wear the hoodie through warmups, halftime, bench time, the walk back to the bus, and every travel day in between. It carries your team's colors, logos, and identity when the jersey is still in the bag. Each hoodie runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and a full-length zipper with chin garage that strips off in seconds when the whistle blows. Compare against our pullover hoodies for a closed-front silhouette, or pair with matching crewneck sweatshirts for the no-hood off-pitch identity piece. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Quote the full zip hoodie together with your custom soccer uniforms in one request.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-full-zip-hoodie",
     "tierPrices": {
       "tier1": 49.99,
@@ -16268,7 +16268,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -16321,7 +16321,7 @@ export const fullCatalog296 = [
       "Kangaroo front pocket keeps hands warm during stretches, with pocket trim in your team colors",
       "Adjustable drawstring hood with cording and trim customized in team colors so the full garment reads as one cohesive design top to bottom",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16335,7 +16335,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer pullover hoodies built for teams who want their design to land as one complete piece. No zipper running down the center means the full front is yours, crest placement, graphic wraps, wordmarks, and color blocks all print uninterrupted from shoulder to hem. Each hoodie runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and an unbroken front panel that gives the team design the full chest surface to land as one complete piece. Compare against our full-zip hoodies for an open-front silhouette with adjustable ventilation, or pair with matching crewneck sweatshirts for the no-hood off-pitch identity piece. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Hoodies are for the cold sideline, and for the players' kit you can see our soccer uniforms for teams.",
+    "description": "Crafted for competitive play, our custom soccer pullover hoodies built for teams who want their design to land as one complete piece. No zipper running down the center means the full front is yours, crest placement, graphic wraps, wordmarks, and color blocks all print uninterrupted from shoulder to hem. Each hoodie runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and an unbroken front panel that gives the team design the full chest surface to land as one complete piece. Compare against our full-zip hoodies for an open-front silhouette with adjustable ventilation, or pair with matching crewneck sweatshirts for the no-hood off-pitch identity piece. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Hoodies are for the cold sideline, and for the players' kit you can see our soccer uniforms for teams.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -16347,7 +16347,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -16398,7 +16398,7 @@ export const fullCatalog296 = [
       "Full-Body Sublimation on the Outer Shell Embeds Team Colors, Crests, Sponsor Logos, and Numbers",
       "Full-Zip Front with Stand-Up Collar for Easy On and Off the Moment a Number Is Called — Collar Seals Against Sideline Wind Chill",
       "Youth (YS to YXL) Through Adult (XS to 4XL) — Full Squad and Coaching Staff in One Order, No Upcharge on Any Size",
-      "No minimum order quantity required, Volume Pricing on Jackets as Low as $46.99/Each on 101+ Pieces"
+      "15-set minimum order quantity required, Volume Pricing on Jackets as Low as $46.99/Each on 101+ Pieces"
     ],
     "sizes": [
       "YS",
@@ -16412,7 +16412,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom Soccer Bench Jackets Made for the Player Who Isn't Moving Yet. Substitutes Sit in Cold Weather for 60 Minutes and Get 90 Seconds to Be Ready. Decorated with Sublimation, Embroidery, or Screen Printing in Your Team's Colors, Crests, and Numbers. Each Jacket is tailored to order with Sublimated Team Colors, Crests, and Player Details Included in the Per-Jacket Price. Designed by Our In-House Team, Built and Printed factory-direct in our Sialkot, Pakistan export manufacturing facility, from First Sketch to Final Stitch. No Minimum Order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Bench jackets are for the sideline, and our club soccer uniforms are for the field.",
+    "description": "Crafted for competitive play, our custom Soccer Bench Jackets Made for the Player Who Isn't Moving Yet. Substitutes Sit in Cold Weather for 60 Minutes and Get 90 Seconds to Be Ready. Decorated with Sublimation, Embroidery, or Screen Printing in Your Team's Colors, Crests, and Numbers. Each Jacket is tailored to order with Sublimated Team Colors, Crests, and Player Details Included in the Per-Jacket Price. Designed by Our In-House Team, Built and Printed factory-direct in our Sialkot, Pakistan export manufacturing facility, from First Sketch to Final Stitch. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Bench jackets are for the sideline, and our club soccer uniforms are for the field.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-bench-jackets",
     "tierPrices": {
       "tier1": 54.99,
@@ -16424,7 +16424,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 54.99
       },
       {
@@ -16477,7 +16477,7 @@ export const fullCatalog296 = [
       "Full zip front closure offers easy on and off for players rotating off the pitch and coaches moving the length of the sideline",
       "Side pockets with pocket panels in the jacket's team colors",
       "Youth (YS to YXL) through adult (XS to 4XL), players, coaching staff, and managers in one order, no upcharge on any size",
-      "No minimum order quantity required; volume pricing on jackets as low as $34.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $41.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16491,7 +16491,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer lightweight rain jackets built for programs that don't let weather change the plan. Water-resistant shell, adjustable hood, and full sublimation with your team colors, crests, and player details in the per-piece price. The same layer that sheds rain also cuts wind on cold February mornings. Each jacket is a 100% polyester, water-resistant shell. The whole jacket folds down and fits inside a kit bag for travel days. On the coldest sidelines, layer a bench jacket over the rain shell; for warmer conditions where only wind needs cutting, compare against our track jackets. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Bring rain jackets for wet training nights and see our club soccer uniforms for game day.",
+    "description": "Crafted for competitive play, our custom soccer lightweight rain jackets built for programs that don't let weather change the plan. Water-resistant shell, adjustable hood, and full sublimation with your team colors, crests, and player details in the per-piece price. The same layer that sheds rain also cuts wind on cold February mornings. Each jacket is a 100% polyester, water-resistant shell. The whole jacket folds down and fits inside a kit bag for travel days. On the coldest sidelines, layer a bench jacket over the rain shell; for warmer conditions where only wind needs cutting, compare against our track jackets. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Bring rain jackets for wet training nights and see our club soccer uniforms for game day.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-lightweight-rain-jackets",
     "tierPrices": {
       "tier1": 44.99,
@@ -16503,7 +16503,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -16556,7 +16556,7 @@ export const fullCatalog296 = [
       "Side pockets with pocket panels in your team colors",
       "Lightweight moisture-wicking polyester structured without bulk, breathable through extended warmup",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16570,7 +16570,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer jackets for warm-ups, travel days and the walk to the pitch before kickoff: full-zip team warm-up jackets with a stand-up collar and side pockets, sublimated in your club colors. Your colors, crest and player details are sublimated into the polyester shell and included in the price, with no setup fees. Embroidered crests and screen-printed sponsor marks are available too; your quote shows the price. Every jacket is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. For wet-weather sidelines compare our lightweight rain jackets, or see our soccer full-zip hoodies for a warmer layer. No minimum order: $49.99 each for 1 to 24, down to $36.99 for 101 or more. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). The track jacket goes on before kickoff and comes off for our custom soccer uniforms.",
+    "description": "Crafted for competitive play, our custom soccer jackets for warm-ups, travel days and the walk to the pitch before kickoff: full-zip team warm-up jackets with a stand-up collar and side pockets, sublimated in your club colors. Your colors, crest and player details are sublimated into the polyester shell and included in the price, with no setup fees. Embroidered crests and screen-printed sponsor marks are available too; your quote shows the price. Every jacket is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. For wet-weather sidelines compare our lightweight rain jackets, or see our soccer full-zip hoodies for a warmer layer. 15-set team minimum order: $49.99 each for 15 to 24, down to $36.99 for 101 or more. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). The track jacket goes on before kickoff and comes off for our custom soccer uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -16582,7 +16582,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -16649,7 +16649,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "HAMLO SPORTS makes custom soccer track pants for team warm-ups and training, with a slim leg and ankle zips. They start at $44.99 a pair at 1 to 24, with no minimum order and free US shipping. Your colors, crest, names and numbers are sublimated and included in the price, with no setup fees. Your quote shows the price for embroidery or screen printing. For elastic cuffs at the ankle, see our soccer jogger pants. Add a matching soccer track jacket to the same quote and both count toward your price tier. Every pair is designed by our in-house team, made factory-direct in our Sialkot, Pakistan export manufacturing facility.",
+    "description": "HAMLO SPORTS makes custom soccer track pants for team warm-ups and training, with a slim leg and ankle zips. They start at $44.99 a pair at 15 to 24, with 15-set team minimum order and free US shipping. Your colors, crest, names and numbers are sublimated and included in the price, with no setup fees. Your quote shows the price for embroidery or screen printing. For elastic cuffs at the ankle, see our soccer jogger pants. Add a matching soccer track jacket to the same quote and both count toward your price tier. Every pair is designed by our in-house team, made factory-direct in our Sialkot, Pakistan export manufacturing facility.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-track-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -16661,7 +16661,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -16714,7 +16714,7 @@ export const fullCatalog296 = [
       "Zippered side pockets provide secure storage for phone, keys, and essentials during travel days and pre-match routines",
       "Lightweight moisture-wicking polyester breathable enough for active warmup and comfortable enough for long travel days between matches",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad",
-      "No minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16728,7 +16728,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer jogger pants that carry the team's design system all the way down. A custom track jacket over generic black joggers tells everyone the program invested in the top and stopped there. Full sublimation, tapered athletic fit, elastic waistband with drawstring, and zippered pockets all at the same per-piece price. Each pair runs 100% polyester with a tapered athletic fit, elastic ankle cuffs that sit clean over cleats and training shoes, an elastic waistband with internal drawstring, and zippered side pockets for phone and keys on travel days. Pair with matching track jackets for a warmup suit, or with crewneck sweatshirts for the no-hood off-pitch identity piece. For a slim leg with ankle zips, see our soccer track pants. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Joggers cover warmups and travel, and the game kit is in our soccer team uniforms.",
+    "description": "Crafted for competitive play, our custom soccer jogger pants that carry the team's design system all the way down. A custom track jacket over generic black joggers tells everyone the program invested in the top and stopped there. Full sublimation, tapered athletic fit, elastic waistband with drawstring, and zippered pockets all at the same per-piece price. Each pair runs 100% polyester with a tapered athletic fit, elastic ankle cuffs that sit clean over cleats and training shoes, an elastic waistband with internal drawstring, and zippered side pockets for phone and keys on travel days. Pair with matching track jackets for a warmup suit, or with crewneck sweatshirts for the no-hood off-pitch identity piece. For a slim leg with ankle zips, see our soccer track pants. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Joggers cover warmups and travel, and the game kit is in our soccer team uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -16740,7 +16740,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -16793,7 +16793,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs and hem give the crewneck the clean silhouette that works beyond athletic contexts",
       "Relaxed athletic fit for on-pitch and off-pitch wear",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad including coaching staff",
-      "No minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16807,7 +16807,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer crewneck sweatshirts built for the places your team shows up when the jersey stays in the bag. No hood, no zipper, just a clean silhouette carrying your club colors, crest, and identity into every room the full kit never reaches. School hallways, post-game meals, travel days, sponsor events, team photos. Each sweatshirt runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and a relaxed athletic fit. Wear it under a bench jacket on the coldest sidelines, or on its own for cool-weather training. The no-hood silhouette puts the club crest and player name on display without an athletic hardware look. It suits the off-pitch moments where pullover hoodies read too casual. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Crewnecks suit the bench and the stands, and players take the field in our soccer team uniforms.",
+    "description": "Crafted for competitive play, our custom soccer crewneck sweatshirts built for the places your team shows up when the jersey stays in the bag. No hood, no zipper, just a clean silhouette carrying your club colors, crest, and identity into every room the full kit never reaches. School hallways, post-game meals, travel days, sponsor events, team photos. Each sweatshirt runs performance fleece with a soft brushed interior, ribbed cuffs and hem, and a relaxed athletic fit. Wear it under a bench jacket on the coldest sidelines, or on its own for cool-weather training. The no-hood silhouette puts the club crest and player name on display without an athletic hardware look. It suits the off-pitch moments where pullover hoodies read too casual. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Crewnecks suit the bench and the stands, and players take the field in our soccer team uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-crewneck-sweatshirts",
     "tierPrices": {
       "tier1": 42.99,
@@ -16819,7 +16819,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -16872,7 +16872,7 @@ export const fullCatalog296 = [
       "Sublimation, embroidery, and screen printing available depending on your design (tackle twill not offered on this shirt)",
       "Full size range from YS to 4XL outfits every player from youth travel teams to adult rec leagues in one order with no size upcharges",
       "Free professional mockup within 12 hours so you see exactly how your training shirt looks before a single piece is cut or printed",
-      "No minimum order quantity required; volume pricing on shirts as low as $32.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $32.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -16886,7 +16886,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer long sleeve training shirts built for cold-field mornings, preseason camps, and late-fall sessions where a short sleeve won't cut it. Lightweight moisture-wicking polyester, full sublimation with your team colors, logo, player names, and numbers, sized from youth (YS) through adult (4XL). Each shirt runs 100% polyester at ~150 GSM with a moisture-wicking finish and a long-sleeve cut that covers the forearms during preseason drills, late-fall scrimmages, and cold-field morning sessions. Pair with matching short-sleeve training shirts for warmer-weather sessions, or layer under a crewneck sweatshirt when the temperature drops further. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Long sleeve training shirts are for cold practices, and for games you can choose from our custom team soccer jerseys.",
+    "description": "Crafted for competitive play, our custom soccer long sleeve training shirts built for cold-field mornings, preseason camps, and late-fall sessions where a short sleeve won't cut it. Lightweight moisture-wicking polyester, full sublimation with your team colors, logo, player names, and numbers, sized from youth (YS) through adult (4XL). Each shirt runs 100% polyester at ~150 GSM with a moisture-wicking finish and a long-sleeve cut that covers the forearms during preseason drills, late-fall scrimmages, and cold-field morning sessions. Pair with matching short-sleeve training shirts for warmer-weather sessions, or layer under a crewneck sweatshirt when the temperature drops further. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Long sleeve training shirts are for cold practices, and for games you can choose from our custom team soccer jerseys.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-long-sleeve-training-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -16898,7 +16898,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -16951,7 +16951,7 @@ export const fullCatalog296 = [
       "Crew neck collar clean and low profile with no hardware to irritate during headers or contact",
       "Can carry the same design as your match jerseys",
       "Youth (YS to YXL) through adult (XS to 4XL), no upcharge on any size",
-      "No minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces, one replacement or a full program kit at the same affordable team rates"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces, one replacement or a full program kit at the same affordable team rates"
     ],
     "sizes": [
       "YS",
@@ -16965,7 +16965,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer short sleeve training shirts built for the part of the week that demands the most, daily sessions. Every shirt made to order with your sublimated team colors, logos, and player numbers in the per-piece price. Every order is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to final stitch. Built on ~150 GSM moisture-wicking polyester with athletic-fit crew collar, the same fabric weight as our long-sleeve training sibling. For cold-weather sessions players layer the long-sleeve training shirt underneath or pull the quarter-zip training top over for the warmup window. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Training shirts handle the weekday sessions, and our custom team soccer jerseys handle game day.",
+    "description": "Crafted for competitive play, our custom soccer short sleeve training shirts built for the part of the week that demands the most, daily sessions. Every shirt made to order with your sublimated team colors, logos, and player numbers in the per-piece price. Every order is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to final stitch. Built on ~150 GSM moisture-wicking polyester with athletic-fit crew collar, the same fabric weight as our long-sleeve training sibling. For cold-weather sessions players layer the long-sleeve training shirt underneath or pull the quarter-zip training top over for the warmup window. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Training shirts handle the weekday sessions, and our custom team soccer jerseys handle game day.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-short-sleeve-training-shirts",
     "tierPrices": {
       "tier1": 36.99,
@@ -16977,7 +16977,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 36.99
       },
       {
@@ -17030,7 +17030,7 @@ export const fullCatalog296 = [
       "Stand-up collar closes fully against wind and cold at the start of session and protects the neck during outdoor training without the bulk of a hood",
       "Athletic tapered fit layers cleanly over a training jersey without restricting movement through dynamic warmup drills, sprints, and stretching sequences",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges across the full squad and coaching staff",
-      "No minimum order quantity required; volume pricing on tops as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on tops as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -17056,7 +17056,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -17108,8 +17108,8 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking fabric pulls sweat away and engineered to maintain optimal player thermoregulation from first whistle to last rep",
       "Custom inseam length at no extra cost, standard 9 to 11 inch soccer cut or request longer or shorter for your squad's preference",
       "Youth S through adult 4XL with every size priced the same and no upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, sublimated team logo, player numbers, and custom colors included",
-      "No minimums, kit out a single new player or a full 100-player club at the same affordable team rates"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces, sublimated team logo, player numbers, and custom colors included",
+      "15-set team MOQ. kit out a single new player or a full 100-player club at the same affordable team rates"
     ],
     "sizes": [
       "YS",
@@ -17123,7 +17123,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer training shorts built for the daily grind of practice, lightweight performance fabric, full sublimation in your team's exact colors, elastic waistband with internal drawstring, and a fit engineered for quick cuts, sprints, and set piece repetition. Made for youth clubs, high school programs, academies, and travel teams that train hard. Made factory-direct in our Sialkot, Pakistan export manufacturing facility: every pair is produced in-house with sublimated team colors, logos, and player numbers included in the standard unit rate. No setup fees, no hidden charges, no sizing surprises. Built on ~150 GSM moisture-wicking polyester with elastic waistband, internal drawstring, and 9 to 11 inch soccer inseam (custom inseam available at no extra cost). For match-day use see our custom soccer shorts, layer over our soccer compression shorts for cold-day sessions, or pair with the matching soccer short sleeve training shirts for training days. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Wear training shorts for drills and save game day for our soccer team uniforms. For the walk to the field, players pull on our soccer jogger pants.",
+    "description": "Crafted for competitive play, our custom soccer training shorts built for the daily grind of practice, lightweight performance fabric, full sublimation in your team's exact colors, elastic waistband with internal drawstring, and a fit engineered for quick cuts, sprints, and set piece repetition. Made for youth clubs, high school programs, academies, and travel teams that train hard. Made factory-direct in our Sialkot, Pakistan export manufacturing facility: every pair is produced in-house with sublimated team colors, logos, and player numbers included in the standard unit rate. No setup fees, no hidden charges, no sizing surprises. Built on ~150 GSM moisture-wicking polyester with elastic waistband, internal drawstring, and 9 to 11 inch soccer inseam (custom inseam available at no extra cost). For match-day use see our custom soccer shorts, layer over our soccer compression shorts for cold-day sessions, or pair with the matching soccer short sleeve training shirts for training days. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Wear training shorts for drills and save game day for our soccer team uniforms. For the walk to the field, players pull on our soccer jogger pants.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -17135,7 +17135,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -17186,7 +17186,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation heat-fuses team colors, logo, and player numbers into the material, with molecularly infused graphics that will never crack, peel, or fade",
       "Moisture-wicking fabric pulls sweat away deep into the second half",
       "Youth S through adult 4XL with every size at the same team price and no upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -17200,7 +17200,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer compression shorts for the full 90 minutes, with four-way stretch fabric that moves with every sprint and direction change, and moisture-wicking construction from kickoff through stoppage time. Each pair runs poly-spandex 4-way stretch knit. The 7 to 9 inch mid-cut wears as a base layer under match shorts or standalone as a training tight for conditioning and warm-ups. You can order them in your home and away colors. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Compression shorts go under the kit, so add them when you order your soccer uniforms.",
+    "description": "Crafted for competitive play, our custom soccer compression shorts for the full 90 minutes, with four-way stretch fabric that moves with every sprint and direction change, and moisture-wicking construction from kickoff through stoppage time. Each pair runs poly-spandex 4-way stretch knit. The 7 to 9 inch mid-cut wears as a base layer under match shorts or standalone as a training tight for conditioning and warm-ups. You can order them in your home and away colors. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Compression shorts go under the kit, so add them when you order your soccer uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-compression-shorts",
     "tierPrices": {
       "tier1": 38.99,
@@ -17212,7 +17212,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -17264,7 +17264,7 @@ export const fullCatalog296 = [
       "Full panel sublimation prints team colors, logo, and player name directly into the fabric",
       "Reinforced stitching built for sideline loading",
       "Adjustable padded shoulder strap distributes weight comfortably for players carrying a full load from the bus to the field and back",
-      "No minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -17278,7 +17278,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer duffle bags built for travel teams, large main compartment for a full kit, isolated shoe pocket that keeps cleats and wet boots completely separate, reinforced stitching, and full sublimation in your team's colors and logo. Each large-capacity polyester bag has a reinforced bottom, padded adjustable shoulder strap, and a dedicated ventilated cleat compartment that isolates dirty boots from the clean kit inside. Full-panel sublimation carries your team design. Order it with your uniform set. For smaller school and practice carries, pair it with our soccer backpacks. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared). Pack the duffle for away games and outfit the squad from our soccer uniforms for teams.",
+    "description": "Crafted for competitive play, our custom soccer duffle bags built for travel teams, large main compartment for a full kit, isolated shoe pocket that keeps cleats and wet boots completely separate, reinforced stitching, and full sublimation in your team's colors and logo. Each large-capacity polyester bag has a reinforced bottom, padded adjustable shoulder strap, and a dedicated ventilated cleat compartment that isolates dirty boots from the clean kit inside. Full-panel sublimation carries your team design. Order it with your uniform set. For smaller school and practice carries, pair it with our soccer backpacks. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply). Pack the duffle for away games and outfit the squad from our soccer uniforms for teams.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -17290,7 +17290,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -17343,7 +17343,7 @@ export const fullCatalog296 = [
       "Water-Resistant Construction with Reinforced Zippers Protects Gear from Rain, Wet Sidelines, and Early-Morning Dew",
       "Padded Laptop Sleeve and Ergonomic Shoulder Straps Built for Student Athletes Going Straight from School to Training",
       "30-Liter Organized Capacity — Main Gear Section, Water Bottle Pockets, and a Quick-Access Top Pocket",
-      "No minimum order quantity required. $79.99 each for 1 to 24, down to $64.99 for 101 or more. Sublimated logo and player names included, zero hidden setup costs."
+      "15-set minimum order quantity required. $79.99 each for 15 to 24, down to $64.99 for 101 or more. Sublimated logo and player names included, zero hidden setup costs."
     ],
     "sizes": [
       "YS",
@@ -17357,7 +17357,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom soccer backpacks in your team colors with your logo, built to carry everything for match day: a size-5 ball compartment, a separate ventilated cleat pocket and a padded laptop sleeve for players heading straight from school to training. Your logo, colors and player names are sublimated and included in the price, with no setup fees. Tackle twill, embroidery and screen printing are available too; your quote shows the price. Ordered with your jerseys and shorts, the backpacks are made in the same dye batch, so the colors match. Every backpack is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. No minimum order: $79.99 each for 1 to 24, down to $64.99 for 101 or more. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). Backpacks carry the gear, and the game look comes from our soccer team uniforms.",
+    "description": "Crafted for competitive play, our custom soccer backpacks in your team colors with your logo, built to carry everything for match day: a size-5 ball compartment, a separate ventilated cleat pocket and a padded laptop sleeve for players heading straight from school to training. Your logo, colors and player names are sublimated and included in the price, with no setup fees. Tackle twill, embroidery and screen printing are available too; your quote shows the price. Ordered with your jerseys and shorts, the backpacks are made in the same dye batch, so the colors match. Every backpack is designed by our in-house team and made factory-direct in our Sialkot, Pakistan export manufacturing facility. 15-set team minimum order: $79.99 each for 15 to 24, down to $64.99 for 101 or more. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). Backpacks carry the gear, and the game look comes from our soccer team uniforms.",
     "cloudinaryPublicId": "hamlosports/products/soccer/custom-soccer-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -17369,7 +17369,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -17423,7 +17423,7 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish; screen printing carried for opaque sponsor marks",
       "Moisture-wicking fabric on both pieces (140 to 160 GSM jersey knit, 220 GSM performance polyester pants)",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-uniform rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on uniforms as low as $67.99/each on 101+ uniforms, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on uniforms as low as $67.99/each on 101+ uniforms, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17437,7 +17437,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The racerback softball uniform is a complete kit: a racerback jersey AND matching pants shipped together in one order, both pieces made in the same dye batch so the colors match across jersey and pants. The racerback cut is an open-back pullover that keeps the upper back panel fabric-free across the shoulder blades, a fastpitch silhouette favored when programs want a coordinated kit with the open-shoulder aesthetic. Sublimated team colors, logos, player names, and numbers are included in the per-uniform price covering both pieces. HAMLO SPORTS builds each uniform set from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit jerseys (160 to 180 GSM on tackle twill jerseys) with 220 GSM performance polyester pants, with full panel-to-panel sublimation on both jersey and pants, tackle twill names and numbers on the jersey back panel, and embroidered crests where you want them, with sublimated lettering included in the per-uniform price; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Both pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The racerback softball uniform is a complete kit: a racerback jersey AND matching pants shipped together in one order, both pieces made in the same dye batch so the colors match across jersey and pants. The racerback cut is an open-back pullover that keeps the upper back panel fabric-free across the shoulder blades, a fastpitch silhouette favored when programs want a coordinated kit with the open-shoulder aesthetic. Sublimated team colors, logos, player names, and numbers are included in the per-uniform price covering both pieces. HAMLO SPORTS builds each uniform set from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit jerseys (160 to 180 GSM on tackle twill jerseys) with 220 GSM performance polyester pants, with full panel-to-panel sublimation on both jersey and pants, tackle twill names and numbers on the jersey back panel, and embroidered crests where you want them, with sublimated lettering included in the per-uniform price; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Both pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-racerback-uniforms",
     "tierPrices": {
       "tier1": 89.99,
@@ -17449,7 +17449,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -17503,7 +17503,7 @@ export const fullCatalog296 = [
       "Full panel-to-panel sublimation on both jersey and pants with unlimited colors and patterns dye-fused into the fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos; screen printing carried for opaque sponsor marks",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-uniform rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on uniforms as low as $67.99/each on 101+ uniforms, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on uniforms as low as $67.99/each on 101+ uniforms, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17517,7 +17517,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The v-neck softball uniform is a complete kit: a v-neck jersey AND matching pants shipped together in one order, both pieces made in the same dye batch so the colors match across jersey and pants. The v-neck cut is a notched-collar pullover, a slightly more feminine silhouette than the smooth crew round-neck, for a coordinated kit with a closed-back jersey rather than the open-back racerback. Sublimated team colors, logos, player names, and numbers are included in the per-uniform price covering both pieces. HAMLO SPORTS builds each uniform set from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit jerseys (160 to 180 GSM on tackle twill jerseys) with 220 GSM performance polyester pants, with full panel-to-panel sublimation on both jersey and pants, tackle twill names and numbers on the jersey back panel, and embroidered crests where you want them, with sublimated lettering included in the per-uniform price; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Both pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The v-neck softball uniform is a complete kit: a v-neck jersey AND matching pants shipped together in one order, both pieces made in the same dye batch so the colors match across jersey and pants. The v-neck cut is a notched-collar pullover, a slightly more feminine silhouette than the smooth crew round-neck, for a coordinated kit with a closed-back jersey rather than the open-back racerback. Sublimated team colors, logos, player names, and numbers are included in the per-uniform price covering both pieces. HAMLO SPORTS builds each uniform set from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit jerseys (160 to 180 GSM on tackle twill jerseys) with 220 GSM performance polyester pants, with full panel-to-panel sublimation on both jersey and pants, tackle twill names and numbers on the jersey back panel, and embroidered crests where you want them, with sublimated lettering included in the per-uniform price; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Both pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-v-neck-uniforms",
     "tierPrices": {
       "tier1": 89.99,
@@ -17529,7 +17529,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -17583,7 +17583,7 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17597,7 +17597,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The round-neck jersey is the simplest pullover cut in our softball line: a smooth crew neckline with no front-button placket, which gives sublimated front-panel graphics the cleanest possible canvas to wrap across the chest without a structural seam-break. It is also the entry-level price tier across our softball jerseys: the simpler construction (no placket tape, no buttons to set, no reinforced placket back) lets us price the round-neck below the placketed full-button and 2-button cuts, while running on the exact same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) with the exact same decoration capability. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The round-neck jersey is the simplest pullover cut in our softball line: a smooth crew neckline with no front-button placket, which gives sublimated front-panel graphics the cleanest possible canvas to wrap across the chest without a structural seam-break. It is also the entry-level price tier across our softball jerseys: the simpler construction (no placket tape, no buttons to set, no reinforced placket back) lets us price the round-neck below the placketed full-button and 2-button cuts, while running on the exact same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) with the exact same decoration capability. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-round-neck-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -17609,7 +17609,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -17663,7 +17663,7 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17677,7 +17677,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The v-neck jersey is the aesthetic counterpart to the round-neck: same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys), same no-placket pullover construction, the same men's and women's cuts, same per-jersey price tiers. The only difference is the neckline: a notched v-collar instead of a smooth crew. Sublimated team colors, logos, player names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The v-neck jersey is the aesthetic counterpart to the round-neck: same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys), same no-placket pullover construction, the same men's and women's cuts, same per-jersey price tiers. The only difference is the neckline: a notched v-collar instead of a smooth crew. Sublimated team colors, logos, player names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-v-neck-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -17689,7 +17689,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -17743,7 +17743,7 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17757,7 +17757,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The sleeveless jersey is the slowpitch and warm-weather cut in our softball line: an open armhole pullover with a smooth crew neckline, the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) as the rest of the jersey family, and the same entry-level price tier shared with the round-neck and v-neck. Pick it for the relaxed warm-weather look, or for a pitcher who wants no sleeve on the pitching arm. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The sleeveless jersey is the slowpitch and warm-weather cut in our softball line: an open armhole pullover with a smooth crew neckline, the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) as the rest of the jersey family, and the same entry-level price tier shared with the round-neck and v-neck. Pick it for the relaxed warm-weather look, or for a pitcher who wants no sleeve on the pitching arm. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation, tackle twill names and numbers, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-sleeveless-jerseys",
     "tierPrices": {
       "tier1": 41.99,
@@ -17769,7 +17769,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -17822,8 +17822,8 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $34.99/each on 101+ pieces, zero hidden setup costs",
-      "Free design mockup within 12 hours and approval before production on every order. Free rush on request, when production allows."
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $41.99/each on 101+ pieces, zero hidden setup costs",
+      "Free design mockup within 12 hours and approval before production on every order. expedited production (rush fees apply) on request, when production allows."
     ],
     "sizes": [
       "YS",
@@ -17837,7 +17837,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The full-button placket gives your team the classic buttoned jersey look. Men's and women's cuts with full range of motion, premium moisture-wicking polyester, and sublimated team colors, logos, names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) with a reinforced front-button placket tape, full panel-to-panel sublimation, and sublimated player names and numbers included at no extra cost. Order a single sample or scale to a full 25-player fastpitch roster. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The full-button placket gives your team the classic buttoned jersey look. Men's and women's cuts with full range of motion, premium moisture-wicking polyester, and sublimated team colors, logos, names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) with a reinforced front-button placket tape, full panel-to-panel sublimation, and sublimated player names and numbers included at no extra cost. Order a single sample or scale to a full 25-player fastpitch roster. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-full-button-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -17849,7 +17849,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -17902,8 +17902,8 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $34.99/each on 101+ pieces, zero hidden setup costs",
-      "Free design mockup within 12 hours and approval before production on every order. Free rush on request, when production allows."
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $41.99/each on 101+ pieces, zero hidden setup costs",
+      "Free design mockup within 12 hours and approval before production on every order. expedited production (rush fees apply) on request, when production allows."
     ],
     "sizes": [
       "YS",
@@ -17917,7 +17917,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The 2-button henley jersey is a pullover cut with a 2-button collar opening that slips on and off easily between innings. It sits slightly looser through the chest than a tailored full-button, with a casual, league-friendly silhouette that still reads as a real team uniform on the field. Made to order with your sublimated team colors, logos, player names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation that wraps cleanly around the 2-button placket and sublimated player names and numbers included at no extra cost. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The 2-button henley jersey is a pullover cut with a 2-button collar opening that slips on and off easily between innings. It sits slightly looser through the chest than a tailored full-button, with a casual, league-friendly silhouette that still reads as a real team uniform on the field. Made to order with your sublimated team colors, logos, player names, and numbers included in the standard jersey pricing. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation that wraps cleanly around the 2-button placket and sublimated player names and numbers included at no extra cost. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-2-button-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -17929,7 +17929,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -17983,7 +17983,7 @@ export const fullCatalog296 = [
       "Tackle twill and embroidery available for sewn-on player names, numbers, and team logos with a raised, dimensional finish",
       "Screen printing carried for opaque sponsor marks and secondary placements on top of the sublimated base",
       "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-jersey rate, no upcharge on any cut",
-      "No minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $29.99/each on 101+ pieces, zero hidden setup costs, free 12-hour design mockup, approval before production"
     ],
     "sizes": [
       "YS",
@@ -17997,7 +17997,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Full sleeves for the cold early-season mornings, late-fall weekends and night games that cool off after first pitch, and for long days in the sun. Same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) as the rest of our softball jerseys, in men's and women's cuts. Sublimated team colors, logos, names and numbers are in the per-jersey price. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation that extends across both sleeves, tackle twill names and numbers on the back panel, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Full sleeves for the cold early-season mornings, late-fall weekends and night games that cool off after first pitch, and for long days in the sun. Same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) as the rest of our softball jerseys, in men's and women's cuts. Sublimated team colors, logos, names and numbers are in the per-jersey price. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on the same 140 to 160 GSM moisture-wicking polyester knit (160 to 180 GSM on tackle twill jerseys) used across our full softball jersey line, with full panel-to-panel sublimation that extends across both sleeves, tackle twill names and numbers on the back panel, embroidered crests, and screen-printed sponsor marks, with sublimated lettering included in the standard jersey pricing; tackle twill is $5 per name and $5 per number, and other methods are priced on your quote. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-long-sleeve-jerseys",
     "tierPrices": {
       "tier1": 39.99,
@@ -18009,7 +18009,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -18062,7 +18062,7 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking performance polyester pulls sweat away on hot game days",
       "Youth (YS to YXL) through adult (XS to 4XL), every size at the same price",
       "The warm-weather training and warm-up top — pairs with the team for practice, conditioning, and casual team wear",
-      "No minimum order quantity required with volume pricing as low as $29.99/each on 101+ pieces — no setup or design fees"
+      "15-set minimum order quantity required with volume pricing as low as $29.99/each on 101+ pieces — no setup or design fees"
     ],
     "sizes": [
       "YS",
@@ -18076,7 +18076,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball performance tank tops are the warm-weather training and warm-up top: sleeveless and athletic-cut for summer tournaments, back-to-back games, and every practice in between. Lightweight moisture-wicking performance polyester, with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS designs every tank with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility. It comes in men's, women's and youth cuts; the women's cut is shaped for female athletes, not resized from a unisex template. Because it is a high-polyester performance fabric, it takes full dye-sublimation across every panel, plus embroidery and screen printing. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball performance tank tops are the warm-weather training and warm-up top: sleeveless and athletic-cut for summer tournaments, back-to-back games, and every practice in between. Lightweight moisture-wicking performance polyester, with your sublimated team colors, logo, player names, and numbers included in the base unit rate. HAMLO SPORTS designs every tank with our in-house team and makes it factory-direct in our Sialkot, Pakistan export manufacturing facility. It comes in men's, women's and youth cuts; the women's cut is shaped for female athletes, not resized from a unisex template. Because it is a high-polyester performance fabric, it takes full dye-sublimation across every panel, plus embroidery and screen printing. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-performance-tank-tops",
     "tierPrices": {
       "tier1": 41.99,
@@ -18088,7 +18088,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 41.99
       },
       {
@@ -18167,7 +18167,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -18219,7 +18219,7 @@ export const fullCatalog296 = [
       "Elastic or button cuff at no extra cost, both available in the same team order to accommodate every player's preference",
       "Custom side piping in your team colors, sublimated into the knicker",
       "Sublimation locks colorway, pinstripes, panels, and piping into the 220 GSM performance polyester shell, so there is molecularly infused graphics that will never crack, peel, or fade",
-      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; No minimum order quantity required, volume pricing as low as $34.99/each on 101+ pairs"
+      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; 15-set minimum order quantity required, volume pricing as low as $41.99/each on 101+ pairs"
     ],
     "sizes": [
       "YS",
@@ -18233,7 +18233,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The standard softball knicker is the knee-length game-day bottom cut to be worn with high socks or stirrups, for the traditional baseball-heritage look. Built on the same 220 GSM performance polyester shell as our full-length standard pant, with double-knee reinforcement, elastic or button cuff options, custom side piping, and sublimation in your team colors all included in the standard unit rate. HAMLO SPORTS builds each knicker from scratch at our own overseas production facility, with custom piping, team colors, and sublimated panels included in the standard unit rate. Design proof ready within 12 hours and production begins only after you sign off on every detail. No minimums, no setup fees, no size upcharges. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The standard softball knicker is the knee-length game-day bottom cut to be worn with high socks or stirrups, for the traditional baseball-heritage look. Built on the same 220 GSM performance polyester shell as our full-length standard pant, with double-knee reinforcement, elastic or button cuff options, custom side piping, and sublimation in your team colors all included in the standard unit rate. HAMLO SPORTS builds each knicker from scratch at our own overseas production facility, with custom piping, team colors, and sublimated panels included in the standard unit rate. Design proof ready within 12 hours and production begins only after you sign off on every detail. 15-set team MOQ. no setup fees, no size upcharges. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-standard-knickers",
     "tierPrices": {
       "tier1": 44.99,
@@ -18245,7 +18245,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -18297,7 +18297,7 @@ export const fullCatalog296 = [
       "Custom side piping in your team colors, sublimated into the pant",
       "Direct-to-fabric sublimation: colorway, pinstripes, panels, and piping locked in, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Open or closed bottom selectable per player at no extra cost so each player matches their sock or stirrup preference",
-      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; No minimum order quantity required, volume pricing as low as $39.99/each on 101+ pairs"
+      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; 15-set minimum order quantity required, volume pricing as low as $39.99/each on 101+ pairs"
     ],
     "sizes": [
       "YS",
@@ -18323,7 +18323,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -18375,7 +18375,7 @@ export const fullCatalog296 = [
       "Elastic waistband with an adjustable drawstring",
       "Athletic cut in men's, women's and youth sizes, with enough coverage at all positions without restricting stride or lateral range",
       "Optional player number sublimated or screen-printed on the hip or leg",
-      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; No minimum order quantity required, volume pricing as low as $26.99/each on 101+ pairs"
+      "Youth (YS to YXL) through adult (XS to 4XL) — every size in one order at the per-pair rate; 15-set minimum order quantity required, volume pricing as low as $26.99/each on 101+ pairs"
     ],
     "sizes": [
       "YS",
@@ -18389,7 +18389,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball shorts are the warm-weather and slowpitch bottom: a moisture-wicking polyester athletic knit with an elastic waistband and adjustable drawstring. Sublimated in your team colors and pattern. HAMLO SPORTS builds each pair from scratch at our own overseas production facility, with sublimated team colors, logos, and optional player numbers included in the standard unit rate. Design proof arrives within 12 hours and production begins only after you approve it. No minimums, no setup fees. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball shorts are the warm-weather and slowpitch bottom: a moisture-wicking polyester athletic knit with an elastic waistband and adjustable drawstring. Sublimated in your team colors and pattern. HAMLO SPORTS builds each pair from scratch at our own overseas production facility, with sublimated team colors, logos, and optional player numbers included in the standard unit rate. Design proof arrives within 12 hours and production begins only after you approve it. 15-set team MOQ. no setup fees. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -18401,7 +18401,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -18454,7 +18454,7 @@ export const fullCatalog296 = [
       "Moisture-wicking knit keeps feet dry and comfortable through doubleheaders, back-to-back tournament games, and long practice days",
       "Cushioned sole with arch support for extended play, from warm-ups to the final out",
       "Youth and adult sizes at the same price per pair",
-      "No minimum order quantity required with volume pricing as low as $14.99/each on 101+ pieces — no setup or design fees"
+      "15-set minimum order quantity required with volume pricing as low as $14.99/each on 101+ pieces — no setup or design fees"
     ],
     "sizes": [
       "YS",
@@ -18468,7 +18468,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball socks are the finishing detail that locks the whole uniform together — crew or knee-high lengths with your team colors, stripe patterns, logo, and player numbers sublimated into a moisture-wicking knit that holds its color from the first pitch to the final out. HAMLO SPORTS produces every pair at our own overseas facility with no setup fees and no hidden costs. The knit takes full dye-sublimation for the team colorway and stripes, plus screen-printed logos; sewn-on tackle twill and embroidery are skipped on a stretchy knit sock. No minimum orders, free design mockup within 12 hours, and Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball socks are the finishing detail that locks the whole uniform together — crew or knee-high lengths with your team colors, stripe patterns, logo, and player numbers sublimated into a moisture-wicking knit that holds its color from the first pitch to the final out. HAMLO SPORTS produces every pair at our own overseas facility with no setup fees and no hidden costs. The knit takes full dye-sublimation for the team colorway and stripes, plus screen-printed logos; sewn-on tackle twill and embroidery are skipped on a stretchy knit sock. 15-set team minimum orders, free design mockup within 12 hours, and Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-socks",
     "tierPrices": {
       "tier1": 22.99,
@@ -18480,7 +18480,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -18532,7 +18532,7 @@ export const fullCatalog296 = [
       "Wears open or closed, vented when warm and zipped when cold",
       "Decorated with screen printing, embroidery, and classic tackle twill lettering — the durable methods built for cotton-poly fleece (sublimation is reserved for our high-polyester jerseys and bags); designs are placed to work around the front zip",
       "Split hand pockets at the front and an adjustable drawstring hood",
-      "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges; No minimum order quantity required, volume pricing as low as $39.99/each on 101+ pieces"
+      "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges; 15-set minimum order quantity required, volume pricing as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -18546,7 +18546,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball full-zip hoodies are built for the one moment a pullover can't handle — the between-innings layer swap when a player has a cap on or her hair in a bun and needs to zip on and off without pulling anything over her head. A cotton-poly fleece hoodie with a full-length front zipper, chin garage, and hand pockets, made to order with your team colors, logos, and player names, and your quote shows the decoration price. HAMLO SPORTS designs each hoodie with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece and works around the front zip. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball full-zip hoodies are built for the one moment a pullover can't handle — the between-innings layer swap when a player has a cap on or her hair in a bun and needs to zip on and off without pulling anything over her head. A cotton-poly fleece hoodie with a full-length front zipper, chin garage, and hand pockets, made to order with your team colors, logos, and player names, and your quote shows the decoration price. HAMLO SPORTS designs each hoodie with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece and works around the front zip. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -18558,7 +18558,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -18610,7 +18610,7 @@ export const fullCatalog296 = [
       "Adjustable drawstring hood and kangaroo front pocket for hand warmth and a relaxed, layerable fit",
       "Decorated with screen printing, embroidery, and classic tackle twill lettering — the durable methods built for cotton-poly fleece (sublimation is reserved for our high-polyester jerseys and bags)",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -18624,7 +18624,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball pullover hoodies are the clean, zipper-free team layer — nothing to snag, nothing to fail, just a classic cotton-poly fleece silhouette with your team colors, logos, and player names. Fleece-lined interior, adjustable drawstring hood, and kangaroo front pocket included in the base unit rate. Decorated with screen printing, embroidery, and tackle twill. HAMLO SPORTS designs each hoodie with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball pullover hoodies are the clean, zipper-free team layer — nothing to snag, nothing to fail, just a classic cotton-poly fleece silhouette with your team colors, logos, and player names. Fleece-lined interior, adjustable drawstring hood, and kangaroo front pocket included in the base unit rate. Decorated with screen printing, embroidery, and tackle twill. HAMLO SPORTS designs each hoodie with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first sketch to the final stitch. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -18636,7 +18636,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -18688,7 +18688,7 @@ export const fullCatalog296 = [
       "Ribbed collar, cuffs, and waistband hold the structured silhouette in place",
       "Decorated with screen printing, embroidery, and classic tackle twill lettering — the durable decoration methods built for cotton-poly fleece (sublimation is reserved for our high-polyester jerseys and bags)",
       "Sized for the whole roster, youth through adult 4XL, every size at the same price with no upcharge",
-      "No minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -18702,7 +18702,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball crewneck sweatshirts have no hood bulk behind the neck and no zipper breaking the chest line, just a structured cotton-poly fleece silhouette with your team colors, logos, and player names. Ribbed collar, cuffs, and waistband lock the fit in place from the first warm-up to the post-game bus ride. Decorated with screen printing, embroidery, and classic tackle twill lettering. HAMLO SPORTS designs each sweatshirt with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first design draft to the finished garment. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball crewneck sweatshirts have no hood bulk behind the neck and no zipper breaking the chest line, just a structured cotton-poly fleece silhouette with your team colors, logos, and player names. Ribbed collar, cuffs, and waistband lock the fit in place from the first warm-up to the post-game bus ride. Decorated with screen printing, embroidery, and classic tackle twill lettering. HAMLO SPORTS designs each sweatshirt with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first design draft to the finished garment. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-crewneck-sweatshirts",
     "tierPrices": {
       "tier1": 42.99,
@@ -18714,7 +18714,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -18766,7 +18766,7 @@ export const fullCatalog296 = [
       "Full-zip closure with snap placket for easy on and off between at-bats without disrupting the warm layers underneath",
       "Poly shell carries the full decoration toolkit — sublimated colorway and panels, tackle twill names and numbers, embroidered crests, and screen-printed logos",
       "Hand pockets, plus a choice of stand-up or fold-down collar",
-      "Youth (YS to YXL) through adult (XS to 4XL) at the same per-jacket rate; No minimum order quantity required, volume pricing as low as $84.99/each on 101+ jackets"
+      "Youth (YS to YXL) through adult (XS to 4XL) at the same per-jacket rate; 15-set minimum order quantity required, volume pricing as low as $84.99/each on 101+ jackets"
     ],
     "sizes": [
       "YS",
@@ -18780,7 +18780,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball dugout jackets are for the coldest tournament days: coaches on the bench and players between at-bats when a fleece stops being enough. Quilted insulation for sustained warmth, a poly shell that takes your team colors and logos, and hand pockets. HAMLO SPORTS designs each jacket with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design draft to finished garment. The poly shell carries the full decoration toolkit: sublimated team colorway and panels, tackle twill team names and player numbers, embroidered crests, and screen-printed logos. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball dugout jackets are for the coldest tournament days: coaches on the bench and players between at-bats when a fleece stops being enough. Quilted insulation for sustained warmth, a poly shell that takes your team colors and logos, and hand pockets. HAMLO SPORTS designs each jacket with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design draft to finished garment. The poly shell carries the full decoration toolkit: sublimated team colorway and panels, tackle twill team names and player numbers, embroidered crests, and screen-printed logos. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-dugout-jackets",
     "tierPrices": {
       "tier1": 99.99,
@@ -18792,7 +18792,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 99.99
       },
       {
@@ -18844,7 +18844,7 @@ export const fullCatalog296 = [
       "Player name and number placement on the back and sleeve for individual personalization across the full roster",
       "Quilted interior lining for genuine warmth on cold-weather travel days, award nights, and post-season events",
       "Ribbed knit collar, cuffs, and waistband hold the classic letterman silhouette",
-      "Youth (YS to YXL) through adult (XS to 4XL) at the same per-jacket rate; No minimum order quantity required, volume pricing as low as $94.99/each on 101+ jackets"
+      "Youth (YS to YXL) through adult (XS to 4XL) at the same per-jacket rate; 15-set minimum order quantity required, volume pricing as low as $94.99/each on 101+ jackets"
     ],
     "sizes": [
       "YS",
@@ -18870,7 +18870,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 109.99
       },
       {
@@ -18922,7 +18922,7 @@ export const fullCatalog296 = [
       "Full-zip front closure for easy on and off between warm-ups and game time without disrupting the layers underneath",
       "Polyester shell takes full-panel sublimation dyed directly into the fabric, so there is molecularly infused graphics that will never crack, peel, or fade; embroidery and screen printing also available for logos",
       "Available with or without a hood; sized youth through adult 4XL at the same price with no upcharge",
-      "No minimum order quantity required; volume pricing on windbreakers as low as $34.99/each on 101+ pieces, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing on windbreakers as low as $41.99/each on 101+ pieces, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -18936,7 +18936,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball windbreakers are the light wind-and-rain shell, not a warmth layer: a water-resistant polyester shell that blocks wind and light rain, a breathable mesh lining, and a full-zip front. Light enough to move in and pack down small. Because the shell is polyester, it takes full-panel sublimation in your team colors, logos, and player names. HAMLO SPORTS designs each windbreaker with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design draft to finished jacket. The polyester shell accepts full dye-sublimation across every panel, plus embroidery and screen printing for logos; tackle twill is not used on the windbreaker. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball windbreakers are the light wind-and-rain shell, not a warmth layer: a water-resistant polyester shell that blocks wind and light rain, a breathable mesh lining, and a full-zip front. Light enough to move in and pack down small. Because the shell is polyester, it takes full-panel sublimation in your team colors, logos, and player names. HAMLO SPORTS designs each windbreaker with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design draft to finished jacket. The polyester shell accepts full dye-sublimation across every panel, plus embroidery and screen printing for logos; tackle twill is not used on the windbreaker. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-windbreakers",
     "tierPrices": {
       "tier1": 44.99,
@@ -18948,7 +18948,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -19000,7 +19000,7 @@ export const fullCatalog296 = [
       "Moisture-wicking performance-polyester fabric pulls sweat away during warm-ups and between-inning movement",
       "High-polyester performance fabric takes full-panel sublimation dyed directly into the cloth — colors and logos locked in, plus tackle twill, embroidery, and screen printing all available",
       "Color-block paneling and custom piping options available to match or contrast the rest of the uniform kit",
-      "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges; No minimum order quantity required, volume pricing as low as $34.99/each on 101+ pullovers"
+      "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges; 15-set minimum order quantity required, volume pricing as low as $41.99/each on 101+ pullovers"
     ],
     "sizes": [
       "YS",
@@ -19014,7 +19014,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball quarter-zip pullovers suit the stop-start rhythm of the game: crack the zip open between at-bats, seal it up in the dugout, never stop moving. A wind-resistant stand-up collar blocks the breeze on open outdoor fields, the moisture-wicking performance-polyester fabric pulls sweat away during warm-ups, and because it is a high-polyester performance fabric (not cotton fleece), it takes full sublimation across every panel: colors, logos, and player names included in the base unit rate. HAMLO SPORTS designs each pullover with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to finished garment. The performance-polyester fabric is the bridge between our sublimated jerseys and our cotton-fleece sideline layers: it accepts full dye-sublimation like the jerseys, plus tackle twill, embroidery, and screen printing. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball quarter-zip pullovers suit the stop-start rhythm of the game: crack the zip open between at-bats, seal it up in the dugout, never stop moving. A wind-resistant stand-up collar blocks the breeze on open outdoor fields, the moisture-wicking performance-polyester fabric pulls sweat away during warm-ups, and because it is a high-polyester performance fabric (not cotton fleece), it takes full sublimation across every panel: colors, logos, and player names included in the base unit rate. HAMLO SPORTS designs each pullover with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from first design to finished garment. The performance-polyester fabric is the bridge between our sublimated jerseys and our cotton-fleece sideline layers: it accepts full dye-sublimation like the jerseys, plus tackle twill, embroidery, and screen printing. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-quarter-zip-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -19026,7 +19026,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -19080,7 +19080,7 @@ export const fullCatalog296 = [
       "Decorated with screen printing, embroidery, and classic tackle twill lettering — the durable methods built for cotton-poly fleece (sublimation is reserved for our high-polyester jerseys and bags)",
       "The matching sweatsuit bottom for the team fleece line. Pairs with the crewneck sweatshirt and pullover or full-zip hoodie",
       "Men's, women's and youth cuts, sized youth (YS-YXL) through adult (XS-4XL)",
-      "No minimum order quantity required with volume pricing as low as $36.99/each on 101+ pieces — zero hidden setup costs"
+      "15-set minimum order quantity required with volume pricing as low as $36.99/each on 101+ pieces — zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -19094,7 +19094,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball jogger pants are the matching sweatsuit bottom for the whole program — a tapered cotton-poly fleece silhouette with ribbed ankle cuffs that stays off the ground and moves with the athlete from the parking lot to the dugout. Elastic drawstring waist, zippered side and back pockets, and your team colors, logos, and player names built in. The warm-up, cool-down, and travel pant that pairs with the team crewneck and hoodie. HAMLO SPORTS designs each pair with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first design draft to the finished garment. Offered in men's, women's and youth cuts, with the women's pair patterned for female athletes instead of a resized unisex template. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball jogger pants are the matching sweatsuit bottom for the whole program — a tapered cotton-poly fleece silhouette with ribbed ankle cuffs that stays off the ground and moves with the athlete from the parking lot to the dugout. Elastic drawstring waist, zippered side and back pockets, and your team colors, logos, and player names built in. The warm-up, cool-down, and travel pant that pairs with the team crewneck and hoodie. HAMLO SPORTS designs each pair with our in-house team and builds it factory-direct in our Sialkot, Pakistan export manufacturing facility, from the first design draft to the finished garment. Offered in men's, women's and youth cuts, with the women's pair patterned for female athletes instead of a resized unisex template. Note that cotton-poly fleece is decorated with screen printing, embroidery, and tackle twill rather than dye-sublimation (which needs a high-polyester fabric); we will steer your design to the method that reads best on fleece. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -19106,7 +19106,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -19159,7 +19159,7 @@ export const fullCatalog296 = [
       "Embroidery and screen printing also available for a stitched logo or bold opaque mark (no tackle twill on the tee)",
       "Sized from youth (YS-YXL) through adult (XS-4XL) — every size at the same price with no upcharge on any roster spot",
       "The sleeved training top — the everyday companion to the sleeveless performance tank and the team sideline layers",
-      "No minimum order quantity required with volume pricing as low as $24.99/each on 101+ pieces, with zero hidden setup costs"
+      "15-set minimum order quantity required with volume pricing as low as $24.99/each on 101+ pieces, with zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -19173,7 +19173,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom softball short sleeve t-shirts for every practice, conditioning session and recovery day, on moisture-wicking performance polyester in men's, women's and youth cuts, sublimated in your team colors, logos, and player names from collar to hem. Our sleeved training top, and the lowest-priced top in our softball line. HAMLO SPORTS makes every shirt from scratch for your team direct from our specialized Sialkot, Pakistan manufacturing facility. It comes in men's, women's and youth cuts, with a women's cut that's fitted for female athletes rather than resized from a unisex template. Because it is a high-polyester performance fabric, it takes full dye-sublimation across every panel, plus embroidery and screen printing. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom softball short sleeve t-shirts for every practice, conditioning session and recovery day, on moisture-wicking performance polyester in men's, women's and youth cuts, sublimated in your team colors, logos, and player names from collar to hem. Our sleeved training top, and the lowest-priced top in our softball line. HAMLO SPORTS makes every shirt from scratch for your team direct from our specialized Sialkot, Pakistan manufacturing facility. It comes in men's, women's and youth cuts, with a women's cut that's fitted for female athletes rather than resized from a unisex template. Because it is a high-polyester performance fabric, it takes full dye-sublimation across every panel, plus embroidery and screen printing. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -19185,7 +19185,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -19238,7 +19238,7 @@ export const fullCatalog296 = [
       "Elastic waistband with adjustable drawstring, cut in men's, women's and youth proportions",
       "Multiple inseam length options selected during production at no extra cost so every player gets the right cut for their preference",
       "Youth (YS to YXL) through adult (XS to 4XL) with no size upcharge; the per-piece price covers your full roster from youngest player to coaching staff",
-      "No minimum order quantity required; volume pricing as low as $26.99/each on 101+ pairs, zero hidden setup costs"
+      "15-set minimum order quantity required; volume pricing as low as $26.99/each on 101+ pairs, zero hidden setup costs"
     ],
     "sizes": [
       "YS",
@@ -19252,7 +19252,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball training shorts are the practice and conditioning short — built for the daily work, not game-day coordination. A moisture-wicking polyester athletic knit with an elastic waistband and drawstring, in your team colors and logo, made for practices, conditioning drills, and off-season training. Multiple inseam options so every player gets the cut they prefer. HAMLO SPORTS builds each pair from scratch at our own overseas production facility, with no hidden costs. Free professional design mockup within 12 hours, no minimum order, and approval before production on every order. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball training shorts are the practice and conditioning short — built for the daily work, not game-day coordination. A moisture-wicking polyester athletic knit with an elastic waistband and drawstring, in your team colors and logo, made for practices, conditioning drills, and off-season training. Multiple inseam options so every player gets the cut they prefer. HAMLO SPORTS builds each pair from scratch at our own overseas production facility, with no hidden costs. Free professional design mockup within 12 hours, 15-set team minimum order, and approval before production on every order. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -19264,7 +19264,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -19317,7 +19317,7 @@ export const fullCatalog296 = [
       "Embroidery and screen printing also available for raised stitched logos and bold opaque marks, plus tackle twill names and numbers at $5 per name and $5 per number",
       "Reinforced stitching at every stress point, padded ergonomic shoulder straps, and a padded back panel built for daily use",
       "Multiple compartments — main gear pocket, accessory pockets, and side water bottle holders — keep everything organized",
-      "No minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs",
+      "15-set minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces, zero hidden setup costs",
       "One simple per-bag price covers design, sublimated decoration, production, and delivery — zero hidden setup costs, no design charges, no hidden costs"
     ],
     "sizes": [
@@ -19332,7 +19332,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball backpacks carry every piece of a player's gear — a dedicated bat sleeve, an isolated shoe compartment, and water bottle pockets — with your team's colors, logo, and player names sublimated across a heavy-duty 600D polyester shell. HAMLO SPORTS produces each bag entirely in-house at our own overseas facility, with affordable team pricing. Your mockup is in your inbox within 12 hours, and there is no minimum order. The 600D polyester shell takes full sublimation, embroidery, and screen printing; bags are one-size, so there is no sizing chart to worry about. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball backpacks carry every piece of a player's gear — a dedicated bat sleeve, an isolated shoe compartment, and water bottle pockets — with your team's colors, logo, and player names sublimated across a heavy-duty 600D polyester shell. HAMLO SPORTS produces each bag entirely in-house at our own overseas facility, with affordable team pricing. Your mockup is in your inbox within 12 hours, and there is 15-set team minimum order. The 600D polyester shell takes full sublimation, embroidery, and screen printing; bags are one-size, so there is no sizing chart to worry about. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -19344,7 +19344,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -19397,7 +19397,7 @@ export const fullCatalog296 = [
       "Reinforced corners and durable polyester construction for daily tossing and dragging",
       "Spacious main compartment fits cleats, a water bottle, practice gear, and personal items with room to spare",
       "Custom player names available on every bag make identification easy in the dugout and double as an end-of-season keepsake",
-      "No minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces, zero hidden setup costs",
+      "15-set minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces, zero hidden setup costs",
       "The per-bag price covers design, sublimated printing, and delivery — zero hidden setup costs, no design charges, no unexpected costs"
     ],
     "sizes": [
@@ -19412,7 +19412,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball cinch bags are the grab-and-go day-trip essential — a lightweight polyester drawstring sack with reinforced corners and your team's colors, logo, and player names sublimated across the whole bag. Lighter and simpler than the structured backpack, it is the bag a player slings over one shoulder from the last class period to the practice field, or carries as a second bag for cleats and a water bottle. HAMLO SPORTS makes each bag start to finish on our own production floor overseas, with the per-bag price covering design, sublimated printing, and delivery. No setup fee, no hidden charges, and your mockup in your inbox within 12 hours. The polyester fabric takes sublimation, embroidery, and screen printing; cinch bags are one-size, so there is no sizing chart. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball cinch bags are the grab-and-go day-trip essential — a lightweight polyester drawstring sack with reinforced corners and your team's colors, logo, and player names sublimated across the whole bag. Lighter and simpler than the structured backpack, it is the bag a player slings over one shoulder from the last class period to the practice field, or carries as a second bag for cleats and a water bottle. HAMLO SPORTS makes each bag start to finish on our own production floor overseas, with the per-bag price covering design, sublimated printing, and delivery. No setup fee, no hidden charges, and your mockup in your inbox within 12 hours. The polyester fabric takes sublimation, embroidery, and screen printing; cinch bags are one-size, so there is no sizing chart. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-cinch-bags",
     "tierPrices": {
       "tier1": 34.99,
@@ -19424,7 +19424,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -19476,7 +19476,7 @@ export const fullCatalog296 = [
       "Dedicated bat compartments keep bats secure and separated from helmets, uniforms, and personal gear during transport",
       "Multiple organized compartments: main gear bay, shoe pocket, accessory pockets, and side water bottle storage",
       "Reinforced stitching at every high-stress point",
-      "No minimum order quantity required; volume pricing on bags as low as $94.99/each on 101+ pieces, zero hidden setup costs",
+      "15-set minimum order quantity required; volume pricing on bags as low as $94.99/each on 101+ pieces, zero hidden setup costs",
       "The per-bag price covers design, sublimated decoration, production, and US delivery, with zero hidden setup costs"
     ],
     "sizes": [
@@ -19491,7 +19491,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball wheeled bags are the heavy-hauler for everything a travel team rolls from the hotel lobby to the tournament diamond. A telescoping handle, wheels, dedicated bat compartments, and helmet space on a heavy-duty 600D polyester shell, with your team's colors, logo, and player names sublimated across the bag. When a player or coach has more gear than a backpack can hold, this is the bag that rolls it instead of carrying it. HAMLO SPORTS designs each bag in-house, and our dedicated factory facility overseas makes it to your approved mockup. The 600D polyester shell takes full sublimation, embroidery, and screen printing; wheeled bags are one-size, so there is no sizing chart. No minimums, Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball wheeled bags are the heavy-hauler for everything a travel team rolls from the hotel lobby to the tournament diamond. A telescoping handle, wheels, dedicated bat compartments, and helmet space on a heavy-duty 600D polyester shell, with your team's colors, logo, and player names sublimated across the bag. When a player or coach has more gear than a backpack can hold, this is the bag that rolls it instead of carrying it. HAMLO SPORTS designs each bag in-house, and our dedicated factory facility overseas makes it to your approved mockup. The 600D polyester shell takes full sublimation, embroidery, and screen printing; wheeled bags are one-size, so there is no sizing chart. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-wheeled-bags",
     "tierPrices": {
       "tier1": 109.99,
@@ -19503,7 +19503,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 109.99
       },
       {
@@ -19557,7 +19557,7 @@ export const fullCatalog296 = [
       "Curved sun brim shields eyes during day games, late-afternoon sun angles, and weekend tournament doubleheaders",
       "Team logo, team name, and optional player-number placement means every head in the dugout carries your brand",
       "Youth and adult sizing in one order covers your full roster from the youngest player to the coaching staff",
-      "No minimum order quantity required with volume pricing as low as $19.99/each on 101+ pieces — the per-visor price covers design, sublimated decoration, production, and delivery"
+      "15-set minimum order quantity required with volume pricing as low as $19.99/each on 101+ pieces — the per-visor price covers design, sublimated decoration, production, and delivery"
     ],
     "sizes": [
       "YS",
@@ -19571,7 +19571,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom softball visors with your team's colors, logo, and player numbers, sublimated and embroidered for every player and coach. HAMLO SPORTS builds every visor at our own overseas facility with no setup or design fees. The performance-poly panel takes full dye-sublimation for the team colorway, and the structured front takes an embroidered logo; sewn-on tackle twill and a screen-printed curved brim are skipped on headwear. No minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom softball visors with your team's colors, logo, and player numbers, sublimated and embroidered for every player and coach. HAMLO SPORTS builds every visor at our own overseas facility with no setup or design fees. The performance-poly panel takes full dye-sublimation for the team colorway, and the structured front takes an embroidered logo; sewn-on tackle twill and a screen-printed curved brim are skipped on headwear. 15-set team minimum orders, Complimentary 12-Hour 3D Digital Design Mockups, and Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/softball/custom-softball-visors",
     "tierPrices": {
       "tier1": 29.99,
@@ -19583,7 +19583,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 29.99
       },
       {
@@ -19636,8 +19636,8 @@ export const fullCatalog296 = [
       "Moisture wicking performance fabric pulls sweat away from the skin so players stay dry and focused from the opening serve to the final point",
       "Sublimated player names, numbers and team logos are included. Tackle twill is $5 per name and $5 per number.",
       "Youth and adult sizes in one order, at the same per-set tier price.",
-      "No minimum order quantity required: $85.99 per set at 1 to 24, down to $72.99 at 101+.",
-      "Free mockup within 12 hours, free rush on request when production allows, and a free remake if we made the mistake (report it within 30 days of delivery)."
+      "15-set minimum order quantity required: $85.99 per set at 15 to 24, down to $72.99 at 101+.",
+      "Free mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we made the mistake (report it within 30 days of delivery)."
     ],
     "sizes": [
       "YS",
@@ -19663,7 +19663,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 85.99
       },
       {
@@ -19714,9 +19714,9 @@ export const fullCatalog296 = [
       "Full sublimation printed into the fabric delivers team colors, logos, gradients, and player numbers with molecularly infused graphics that will never crack, peel, or fade",
       "Performance moisture wicking fabric pulls sweat away from the body",
       "Sublimated player names and numbers included on every jersey with no add-on fees, personalized in the per-piece price",
-      "Free rush on request when production allows; never guaranteed, and never a fee",
+      "expedited production (rush fees apply) on request when production allows; never guaranteed, and never a fee",
       "Youth and adult sizing in a single order covers every player across every age group on your roster at one consistent price",
-      "No minimum order quantity required; volume pricing on jerseys as low as $37.99/each on 101+ pieces. Every order, from one jersey to a full club program, follows the same process. A player added mid-season is priced at the same tier as your team's original order",
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $37.99/each on 101+ pieces. Every order, from one jersey to a full club program, follows the same process. A player added mid-season is priced at the same tier as your team's original order",
       "Free design mockup within 12 hours, designed in the USA and made overseas in our own factory"
     ],
     "sizes": [
@@ -19731,7 +19731,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom volleyball short sleeve jerseys with your team's colors, logos, and player numbers sublimated into performance fabric, the reliable, versatile cut that works for men's, women's, youth, and co-ed programs without the style debate, ordered in any quantity from a single jersey to a full club run. Every jersey comes from our own production floor overseas, on performance polyester fabric, with a free design mockup within 12 hours of your request and no minimum standing between you and your order. Need it sooner? Ask for a free rush; we do it when production allows, and it is never guaranteed. The libero jersey comes in a contrasting color in the same order as the team. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom volleyball short sleeve jerseys with your team's colors, logos, and player numbers sublimated into performance fabric, the reliable, versatile cut that works for men's, women's, youth, and co-ed programs without the style debate, ordered in any quantity from a single jersey to a full club run. Every jersey comes from our own production floor overseas, on performance polyester fabric, with a free design mockup within 12 hours of your request and 15-set minimum for initial team orders (single re-orders supported). Need it sooner? Ask for a expedited production (rush fees apply); we do it when production allows, and it is never guaranteed. The libero jersey comes in a contrasting color in the same order as the team. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-short-sleeve-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -19743,7 +19743,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -19796,7 +19796,7 @@ export const fullCatalog296 = [
       "Moisture wicking performance fabric keeps players dry through long rally exchanges, tournament warmups, and back to back match days",
       "Sublimated player names, numbers, and team logos on every set with no add on cost, no extra step, included from the start",
       "Youth and adult sizes in one order, all at the same per-set price",
-      "No minimum order quantity required; volume pricing on sets as low as $72.99/each on 101+ sets, affordable team pricing with no hidden markups",
+      "15-set minimum order quantity required; volume pricing on sets as low as $72.99/each on 101+ sets, affordable team pricing with no hidden markups",
       "Free professional mockup within 12 hours lets you see the full jersey and shorts together before a single item goes into production"
     ],
     "sizes": [
@@ -19811,7 +19811,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom volleyball cap sleeved uniforms with matching shorts in a fitted cut, sublimated in your team's colors, logos, and numbers and made as a complete set in our own production facility overseas. Built on ~160 GSM polyester knit jersey with fitted cap-sleeve cut and ~150 GSM matching shorts, both moisture-wicking. No setup fees, no design charges, no minimum order. Free mockup in your inbox within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared). One order covers the whole roster from your libero to your outside hitter.",
+    "description": "Custom volleyball cap sleeved uniforms with matching shorts in a fitted cut, sublimated in your team's colors, logos, and numbers and made as a complete set in our own production facility overseas. Built on ~160 GSM polyester knit jersey with fitted cap-sleeve cut and ~150 GSM matching shorts, both moisture-wicking. No setup fees, no design charges, 15-set team minimum order. Free mockup in your inbox within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply). One order covers the whole roster from your libero to your outside hitter.",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-cap-sleeved-uniforms",
     "tierPrices": {
       "tier1": 85.99,
@@ -19823,7 +19823,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 85.99
       },
       {
@@ -19876,8 +19876,8 @@ export const fullCatalog296 = [
       "Moisture-wicking performance fabric manages heat and perspiration through long match days, back-to-back sets, and cold-gym warmups",
       "Sublimated player names, numbers, and team logos included in the per-piece price with no itemized add-on charges",
       "Youth and adult sizes in one order, one price for every size",
-      "No minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs",
-      "Free design mockup within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $39.99/each on 101+ pieces, zero hidden setup costs",
+      "Free design mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
     ],
     "sizes": [
       "YS",
@@ -19891,7 +19891,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom volleyball long sleeve jerseys built for the players who need full arm coverage, liberos reading the floor on every point, indoor programs playing in cold gyms, and athletes who want unrestricted stretch from shoulder to wrist without a jersey that holds them back. Full sublimation across every inch on performance polyester fabric, and a free design mockup back to you within 12 hours. There is no minimum, so you can add a single libero jersey in a contrasting color to a team order of any size. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom volleyball long sleeve jerseys built for the players who need full arm coverage, liberos reading the floor on every point, indoor programs playing in cold gyms, and athletes who want unrestricted stretch from shoulder to wrist without a jersey that holds them back. Full sublimation across every inch on performance polyester fabric, and a free design mockup back to you within 12 hours. initial team orders start at 15 sets (single re-orders supported). Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-long-sleeve-jerseys",
     "tierPrices": {
       "tier1": 48.99,
@@ -19903,7 +19903,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -19956,8 +19956,8 @@ export const fullCatalog296 = [
       "4-way stretch moisture-wicking fabric keeps players dry through tournament rounds, intense gym sessions, and warmups on crowded courts",
       "Sublimated player names, numbers, and team logos included in the per-jersey price with no add-on fees, no setup charges, and no surprises on the final invoice",
       "Youth and adult sizes made together in one order, from youth club through varsity",
-      "No minimum order quantity required; volume pricing on jerseys as low as $37.99/each on 101+ pieces, zero hidden setup costs",
-      "Design proof in your inbox within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $37.99/each on 101+ pieces, zero hidden setup costs",
+      "Design proof in your inbox within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
     ],
     "sizes": [
       "YS",
@@ -19971,7 +19971,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "A round crewneck collar with no V opening and a cap sleeve with light shoulder coverage, fully sublimated in your team colors. HAMLO SPORTS makes each jersey entirely direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation on every panel, ~160 GSM 4-way stretch polyester performance fabric, and a cap sleeve silhouette that adds polish without restricting arm movement. Design proof turned around within 12 hours and zero setup fees from any order size. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "A round crewneck collar with no V opening and a cap sleeve with light shoulder coverage, fully sublimated in your team colors. HAMLO SPORTS makes each jersey entirely direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation on every panel, ~160 GSM 4-way stretch polyester performance fabric, and a cap sleeve silhouette that adds polish without restricting arm movement. Design proof turned around within 12 hours and zero setup fees from any order size. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-crewneck-cap-sleeve-jerseys",
     "tierPrices": {
       "tier1": 44.99,
@@ -19983,7 +19983,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -20036,8 +20036,8 @@ export const fullCatalog296 = [
       "Moisture-wicking fabric pulls sweat away from the skin through tournament days and outdoor beach sessions",
       "Sublimated player names, numbers, and team logos are included in the per-jersey price, with no itemized add-ons and no setup charges",
       "Youth and adult sizes in a single order, from your youngest club players to varsity starters",
-      "No minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs",
-      "Free professional design mockup within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs",
+      "Free professional design mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
     ],
     "sizes": [
       "YS",
@@ -20051,7 +20051,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The racerback isn't a variation of the standard sleeveless jersey, it's a different cut entirely, built for players who want the shoulder blade completely clear of fabric during every attack, set, and beach dig. HAMLO SPORTS produces each jersey direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation across every panel, performance polyester fabric, and a free design mockup back in your inbox within 12 hours. Need a libero jersey? We make the racerback in a contrasting color in the same order. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The racerback isn't a variation of the standard sleeveless jersey, it's a different cut entirely, built for players who want the shoulder blade completely clear of fabric during every attack, set, and beach dig. HAMLO SPORTS produces each jersey direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation across every panel, performance polyester fabric, and a free design mockup back in your inbox within 12 hours. Need a libero jersey? We make the racerback in a contrasting color in the same order. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-racerback-tanktop-jerseys",
     "tierPrices": {
       "tier1": 42.99,
@@ -20063,7 +20063,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -20116,8 +20116,8 @@ export const fullCatalog296 = [
       "Lightweight moisture-wicking fabric pulls sweat away through long tournament days and back-to-back gym sessions",
       "Sublimated player names, numbers, and team logos included in the per-piece price with no add-on fees, no setup charges, and no surprises on your invoice",
       "Youth and adult sizes come in one order, all produced in our own factory overseas",
-      "No minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs",
-      "Free design mockup within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
+      "15-set minimum order quantity required; volume pricing on jerseys as low as $36.99/each on 101+ pieces, zero hidden setup costs",
+      "Free design mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
     ],
     "sizes": [
       "YS",
@@ -20131,7 +20131,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "The sleeveless jersey is the standard uniform cut in competitive volleyball, the style club directors default to, high school programs reorder every fall, and players expect when the uniform bag opens on the first day of the season. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on ~160 GSM polyester knit with 4-way stretch performance fabric, full panel-to-panel sublimation, and sublimated player names and numbers included at no extra cost. Libero contrast color available alongside the team colorway. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "The sleeveless jersey is the standard uniform cut in competitive volleyball, the style club directors default to, high school programs reorder every fall, and players expect when the uniform bag opens on the first day of the season. HAMLO SPORTS builds each jersey from scratch at our own overseas production facility on ~160 GSM polyester knit with 4-way stretch performance fabric, full panel-to-panel sublimation, and sublimated player names and numbers included at no extra cost. Libero contrast color available alongside the team colorway. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-sleeveless-jerseys",
     "tierPrices": {
       "tier1": 42.99,
@@ -20143,7 +20143,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -20194,10 +20194,10 @@ export const fullCatalog296 = [
       "4-way stretch athletic construction moves in every direction through lunges, lateral cuts, dives, and floor saves without bunching or pulling at the waistband",
       "Moisture-wicking performance fabric pulls sweat away through long tournament days and gym double-headers",
       "Elastic waistband and a mid-length match-day cut",
-      "Sublimated team logos and player numbers included in the per-pair price, with No minimum order quantity required, so a single replacement pair is welcome",
+      "Sublimated team logos and player numbers included in the per-pair price, with 15-set minimum order quantity required, so a single replacement pair is welcome",
       "Youth and adult sizes in one order, with no extra charge for any size",
-      "No minimum order quantity required; volume pricing on pairs as low as $37.99/each on 101+ pieces, zero hidden setup costs",
-      "Free design mockup within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $37.99/each on 101+ pieces, zero hidden setup costs",
+      "Free design mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days of delivery)"
     ],
     "sizes": [
       "YS",
@@ -20211,7 +20211,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball competition shorts for a full roster, for new players, for mid-season replacements, or on their own if you already have jerseys. HAMLO SPORTS makes every pair direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation across every panel. Built on ~150 GSM polyester knit with 4-way stretch performance fabric, elastic competition-fit waistband, and mid-length 9 to 11 inch volleyball inseam. No minimum order, and the price per pair is on the page before you ask for your quote. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball competition shorts for a full roster, for new players, for mid-season replacements, or on their own if you already have jerseys. HAMLO SPORTS makes every pair direct from our specialized Sialkot, Pakistan manufacturing facility with full sublimation across every panel. Built on ~150 GSM polyester knit with 4-way stretch performance fabric, elastic competition-fit waistband, and mid-length 9 to 11 inch volleyball inseam. 15-set team minimum order, and the price per pair is on the page before you ask for your quote. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-competition-shorts",
     "tierPrices": {
       "tier1": 44.99,
@@ -20223,7 +20223,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -20276,8 +20276,8 @@ export const fullCatalog296 = [
       "Wide elastic waistband stays securely at the natural waist without folding or rolling mid-match",
       "Moisture-wicking poly-spandex pulls sweat away and dries quickly through long tournament sessions",
       "Youth through adult sizes, the same price for every size.",
-      "No minimum order quantity required and zero hidden setup costs: $42.99 per pair at 1 to 24, down to $36.99 at 101+.",
-      "Free mockup within 12 hours, free rush on request when production allows, and a free remake if we make a mistake (reported within 30 days)"
+      "15-set minimum order quantity required and zero hidden setup costs: $42.99 per pair at 15 to 24, down to $36.99 at 101+.",
+      "Free mockup within 12 hours, expedited production (rush fees apply) on request when production allows, and a free remake if we make a mistake (reported within 30 days)"
     ],
     "sizes": [
       "YS",
@@ -20291,7 +20291,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom volleyball shorts in poly-spandex: the fitted compression cut volleyball players know. They're sublimated in your team colors from waistband to hem. We make each pair direct from our specialized Sialkot, Pakistan manufacturing facility on poly-spandex with 4-way stretch and a wide elastic waistband. Wearing them under looser shorts? We can make them in one plain, solid color for the whole roster; check your league's rule book for undergarment colors. No minimum order. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom volleyball shorts in poly-spandex: the fitted compression cut volleyball players know. They're sublimated in your team colors from waistband to hem. We make each pair direct from our specialized Sialkot, Pakistan manufacturing facility on poly-spandex with 4-way stretch and a wide elastic waistband. Wearing them under looser shorts? We can make them in one plain, solid color for the whole roster; check your league's rule book for undergarment colors. 15-set team minimum order. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-poly-spandex-shorts",
     "tierPrices": {
       "tier1": 42.99,
@@ -20303,7 +20303,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -20356,7 +20356,7 @@ export const fullCatalog296 = [
       "Full sublimation, panel to panel, dyes colors, logos, and player numbers into the fabric",
       "Lightweight moisture-wicking fabric pulls sweat away through two-hour practices, tournament warmups, and back-to-back training blocks",
       "Youth and adult sizing in one order outfits mixed-age club programs from a single production run at one consistent price per pair",
-      "No minimum order quantity required; volume pricing on pairs as low as $29.99/each on 101+ pieces, no setup charges",
+      "15-set minimum order quantity required; volume pricing on pairs as low as $29.99/each on 101+ pieces, no setup charges",
       "Design approval before production and a free remake if we make a mistake, reported within 30 days"
     ],
     "sizes": [
@@ -20371,7 +20371,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Not every player on your roster reaches for a compression cut, and not every program should order one. The custom volleyball athletic short is the loose-fit, pocket-ready option that covers men's programs, co-ed leagues, youth teams, and any player who wants real coverage and a drawstring fit from warmup through the final buzzer. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility on ~150 GSM moisture-wicking polyester with elastic waistband, internal drawstring, deep side pockets, and the standard 9 to 11 inch volleyball inseam. Fully sublimated in your team's exact colors and logos, with a complimentary design mockup delivered within 12 hours of your request. No setup charges. No minimum order. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Not every player on your roster reaches for a compression cut, and not every program should order one. The custom volleyball athletic short is the loose-fit, pocket-ready option that covers men's programs, co-ed leagues, youth teams, and any player who wants real coverage and a drawstring fit from warmup through the final buzzer. HAMLO SPORTS builds each pair direct from our specialized Sialkot, Pakistan manufacturing facility on ~150 GSM moisture-wicking polyester with elastic waistband, internal drawstring, deep side pockets, and the standard 9 to 11 inch volleyball inseam. Fully sublimated in your team's exact colors and logos, with a complimentary design mockup delivered within 12 hours of your request. No setup charges. 15-set team minimum order. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-athletic-shorts",
     "tierPrices": {
       "tier1": 38.99,
@@ -20383,7 +20383,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -20435,7 +20435,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation locks in your colors, logos, and design, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Tackle twill and embroidery available for player names, numbers, and a dimensional finish",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price, with no size upcharges on any end",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces",
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces",
       "Affordable team pricing with zero setup fees and zero design fees"
     ],
     "sizes": [
@@ -20450,7 +20450,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball full-zip hoodies that keep your team looking unified from the first warmup to the last bus ride home, soft fleece lining, durable full-zip front, and your team colors, logo, and player names built into every hoodie. Designed for club programs, high school teams, and competitive leagues that want a polished look everywhere they compete. Every hoodie is designed by our in-house team and produced factory-direct in our Sialkot, Pakistan export manufacturing facility, from your first design sketch to the finished product shipped to your door. No hidden charges. Made from fleece with a brushed interior, ribbed cuffs and hem, and full-zip front. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball full-zip hoodies that keep your team looking unified from the first warmup to the last bus ride home, soft fleece lining, durable full-zip front, and your team colors, logo, and player names built into every hoodie. Designed for club programs, high school teams, and competitive leagues that want a polished look everywhere they compete. Every hoodie is designed by our in-house team and produced factory-direct in our Sialkot, Pakistan export manufacturing facility, from your first design sketch to the finished product shipped to your door. No hidden charges. Made from fleece with a brushed interior, ribbed cuffs and hem, and full-zip front. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -20462,7 +20462,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -20514,7 +20514,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation fuses your colors and graphics into every thread, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Screen printing and tackle twill embroidery available for player names, numbers, and a raised finish",
       "Youth (YS to YXL) through adult (XS to 4XL) with no size upcharges across the full range",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs",
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces, zero hidden setup costs",
       "Every order includes design and production in one transparent price with no hidden line items, and your quote shows the price for player names and numbers"
     ],
     "sizes": [
@@ -20529,7 +20529,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball pullover hoodies with one clean, uninterrupted front panel built for bold team designs. Your logo, colors, and player names print directly into the fabric from collar to hem — no zipper splitting the artwork. Ideal for club programs, high school squads, and travel teams that want their identity to show up everywhere they compete, not just on the court. Every hoodie is made completely direct from our specialized Sialkot, Pakistan manufacturing facility, from pattern cutting through final stitch, so you get consistent sizing, consistent color, and a finished product that matches the mockup you approved. Made from fleece with a soft brushed interior lining, structured drawstring hood, ribbed cuffs and hem, and the closed pullover front that keeps the team design uninterrupted from collar to hem. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball pullover hoodies with one clean, uninterrupted front panel built for bold team designs. Your logo, colors, and player names print directly into the fabric from collar to hem — no zipper splitting the artwork. Ideal for club programs, high school squads, and travel teams that want their identity to show up everywhere they compete, not just on the court. Every hoodie is made completely direct from our specialized Sialkot, Pakistan manufacturing facility, from pattern cutting through final stitch, so you get consistent sizing, consistent color, and a finished product that matches the mockup you approved. Made from fleece with a soft brushed interior lining, structured drawstring hood, ribbed cuffs and hem, and the closed pullover front that keeps the team design uninterrupted from collar to hem. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -20541,7 +20541,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -20594,7 +20594,7 @@ export const fullCatalog296 = [
       "Side pockets on both panels keep hands warm on the bench",
       "Tackle twill names and numbers ($5 per name, $5 per number) and embroidered crests for a raised finish. Your quote shows the embroidery price.",
       "Youth (YS to YXL) through adult (XS to 4XL), the same price for every size.",
-      "No minimum order quantity required: $49.99 per jacket at 1 to 24, down to $39.99 at 101+."
+      "15-set minimum order quantity required: $49.99 per jacket at 15 to 24, down to $39.99 at 101+."
     ],
     "sizes": [
       "YS",
@@ -20620,7 +20620,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -20671,7 +20671,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation bonds your team colors, logo, and graphics into every fiber with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle twill and embroidery available for player names, numbers, and any elements where a raised finish matters",
       "Youth (YS–YXL) through adult (XS–4XL) sized consistently across every order with zero oversize upcharges on either end",
-      "No minimum order quantity required; volume pricing on pullovers as low as $34.99/each on 101+ pieces, zero hidden setup costs",
+      "15-set minimum order quantity required; volume pricing on pullovers as low as $41.99/each on 101+ pieces, zero hidden setup costs",
       "The per-piece price covers design, sublimated names, numbers and logos, and production with no line items added after you approve"
     ],
     "sizes": [
@@ -20686,7 +20686,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball quarter-zip pullovers for the warmup window, moisture-wicking performance fabric, athletic-cut construction, and a collar zip for temperature control from bench to whistle. Team colors, logo, and player names are built into the fabric, not printed on top, so there is no print layer to crack or peel. Everything is produced factory-direct in our Sialkot, Pakistan export manufacturing facility from first approved mockup to final stitch. Built on ~240 GSM poly-cotton fleece blend (lighter than a full hoodie, warmer than a training tee), athletic cut, structured shoulder line, and the quarter-zip collar that opens for ventilation during dynamic warmups and seals tight for cold-gym bench rotations. No surprise charges. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball quarter-zip pullovers for the warmup window, moisture-wicking performance fabric, athletic-cut construction, and a collar zip for temperature control from bench to whistle. Team colors, logo, and player names are built into the fabric, not printed on top, so there is no print layer to crack or peel. Everything is produced factory-direct in our Sialkot, Pakistan export manufacturing facility from first approved mockup to final stitch. Built on ~240 GSM poly-cotton fleece blend (lighter than a full hoodie, warmer than a training tee), athletic cut, structured shoulder line, and the quarter-zip collar that opens for ventilation during dynamic warmups and seals tight for cold-gym bench rotations. No surprise charges. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-quarter-zipper-pullovers",
     "tierPrices": {
       "tier1": 44.99,
@@ -20698,7 +20698,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -20751,7 +20751,7 @@ export const fullCatalog296 = [
       "Elastic waistband with drawstring secures the fit across the full size run from youth YS through adult 4XL with no upcharge at either end",
       "Zippered side pockets on both legs keep phones, keys, and valuables locked in during travel and sideline sessions without breaking the tapered profile",
       "Direct-to-fabric sublimation fuses your racing stripe, team logo, and colorway into every panel with molecularly infused graphics that will never crack, peel, or fade",
-      "No minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces, no setup charges"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces, no setup charges"
     ],
     "sizes": [
       "YS",
@@ -20765,7 +20765,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball jogger pants with a modern tapered fit, sublimated team colors, logo, and player names built into stretch fleece fabric that moves with athletes without adding bulk. The style-forward alternative to traditional warmup pants built for club programs and high school squads that want every piece of gear to look designed, not just purchased. Every pair is produced direct from our specialized Sialkot, Pakistan manufacturing facility, cut and sewn by our own team, so taper, color match, and sizing stay consistent across every athlete in the order. Built in a stretch polyester fleece with a tapered leg, ankle zip wide enough to clear volleyball shoes, elastic waistband with drawstring, and zippered side pockets on both legs. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball jogger pants with a modern tapered fit, sublimated team colors, logo, and player names built into stretch fleece fabric that moves with athletes without adding bulk. The style-forward alternative to traditional warmup pants built for club programs and high school squads that want every piece of gear to look designed, not just purchased. Every pair is produced direct from our specialized Sialkot, Pakistan manufacturing facility, cut and sewn by our own team, so taper, color match, and sizing stay consistent across every athlete in the order. Built in a stretch polyester fleece with a tapered leg, ankle zip wide enough to clear volleyball shoes, elastic waistband with drawstring, and zippered side pockets on both legs. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-jogger-pants",
     "tierPrices": {
       "tier1": 44.99,
@@ -20777,7 +20777,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -20830,7 +20830,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation bonds your team colors, side stripe, logo, and any design element into the fabric, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Side zip pockets on both legs hold phones and keys secure during transit without adding visual bulk to the clean sublimated panels",
       "Tackle twill and embroidery available for player names, numbers, or any raised-finish branding detail on the waistband or leg",
-      "No minimum order quantity required; volume pricing on pairs as low as $34.99/each on 101+ pieces. Order a single pair or outfit every squad in your program, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $41.99/each on 101+ pieces. Order a single pair or outfit every squad in your program, same process either way"
     ],
     "sizes": [
       "YS",
@@ -20844,7 +20844,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball warm-up pants that complete the set, sublimated team colors, logo, and player names printed from waistband to ankle, built to match your jacket or hoodie as a locked-in program look. Designed for club directors and coaches who outfit full rosters across multiple squads and need every athlete dressed top to bottom in a consistent, coordinated design. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility from cut to final stitch, with consistent sizing across the order and color matched to your approved mockup. Built on a woven performance shell to match the warmup jacket's fabric and color file. No hidden charges. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball warm-up pants that complete the set, sublimated team colors, logo, and player names printed from waistband to ankle, built to match your jacket or hoodie as a locked-in program look. Designed for club directors and coaches who outfit full rosters across multiple squads and need every athlete dressed top to bottom in a consistent, coordinated design. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility from cut to final stitch, with consistent sizing across the order and color matched to your approved mockup. Built on a woven performance shell to match the warmup jacket's fabric and color file. No hidden charges. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-warmup-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -20856,7 +20856,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -20909,7 +20909,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation infuses your team colors, side stripe, and logo into every panel",
       "Screen printing and tackle twill embroidery available for player names, numbers, and any raised-finish detail your program requires",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no size upcharge at either end and consistent fit across every roster",
-      "No minimum order quantity required; volume pricing on pairs as low as $34.99/each on 101+ pieces. Order a single pair or stock your entire club program, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $41.99/each on 101+ pieces. Order a single pair or stock your entire club program, same process either way"
     ],
     "sizes": [
       "YS",
@@ -20923,7 +20923,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball sweat pants built for the long tournament day, soft fleece lining, relaxed athletic fit, and your team's colors, logo, and player names sublimated directly into the fabric. Wear them for sideline recovery, travel days and the hours between matches. Every pair is produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, from fabric cut through final stitch, so your color and sizing stay consistent across every player in the order. Made from fleece with a brushed interior lining, classic straight-leg silhouette, elastic waistband with drawstring, and ribbed ankle cuffs. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball sweat pants built for the long tournament day, soft fleece lining, relaxed athletic fit, and your team's colors, logo, and player names sublimated directly into the fabric. Wear them for sideline recovery, travel days and the hours between matches. Every pair is produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, from fabric cut through final stitch, so your color and sizing stay consistent across every player in the order. Made from fleece with a brushed interior lining, classic straight-leg silhouette, elastic waistband with drawstring, and ribbed ankle cuffs. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-sweat-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -20935,7 +20935,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -20987,7 +20987,7 @@ export const fullCatalog296 = [
       "Screen printing available for printed logos and mascots",
       "Tackle twill and embroidery available for player names, numbers, or a premium raised-logo finish on the chest",
       "Youth (YS to YXL) through adult (XS to 4XL), the same price for every size.",
-      "No minimum order quantity required and zero hidden setup costs: $32.99 per shirt at 1 to 24, down to $24.99 at 101+.",
+      "15-set minimum order quantity required and zero hidden setup costs: $32.99 per shirt at 15 to 24, down to $24.99 at 101+.",
       "Tackle twill is $5 per name and $5 per number, and your quote shows the price for screen printing and embroidery. Your quoted price doesn't change when you approve your mockup."
     ],
     "sizes": [
@@ -21002,7 +21002,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Custom volleyball team shirts for players, parents and fans: short-sleeve tees in your team colors, with your logo, mascot and player names. Wear them at practice, camps, tournament weekends and in the parents' section. No minimum order: one shirt or the whole club, from $32.99 per shirt at 1 to 24, down to $24.99 at 101+. Roster tees and parent and fan shirts on the same order count toward the same price tier. We make every shirt direct from our specialized Sialkot, Pakistan manufacturing facility, and your whole order is made in the same dye batch, so the colors match. Cut with a relaxed crew neck, an athletic shoulder line and a clean hem. No setup fees. Free mockup within 12 hours. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Custom volleyball team shirts for players, parents and fans: short-sleeve tees in your team colors, with your logo, mascot and player names. Wear them at practice, camps, tournament weekends and in the parents' section. 15-set team minimum order: one shirt or the whole club, from $32.99 per shirt at 15 to 24, down to $24.99 at 101+. Roster tees and parent and fan shirts on the same order count toward the same price tier. We make every shirt direct from our specialized Sialkot, Pakistan manufacturing facility, and your whole order is made in the same dye batch, so the colors match. Cut with a relaxed crew neck, an athletic shoulder line and a clean hem. No setup fees. Free mockup within 12 hours. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-short-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 32.99,
@@ -21014,7 +21014,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 32.99
       },
       {
@@ -21067,7 +21067,7 @@ export const fullCatalog296 = [
       "Screen printing available for printed logos",
       "Tackle twill and embroidery available for player names, numbers, or a raised chest logo finish on any order size",
       "Youth (YS–YXL) through adult (XS–4XL) at the same per-piece price with no upcharges at either end and consistent sizing across every age group in the club",
-      "No minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $26.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -21081,7 +21081,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball long sleeve t-shirts that pull double duty, a standalone practice shirt for cold-gym training days and a fitted base layer worn under the jersey on competition day. Lightweight practice tee, full-arm coverage, and your team colors, logo, and player names sublimated directly into every shirt. Every shirt is produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, no dealer network. You approve the mockup, and we make and ship it. Athletic crew neck, full sleeve and body coverage, and a cleanly tailored hem. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball long sleeve t-shirts that pull double duty, a standalone practice shirt for cold-gym training days and a fitted base layer worn under the jersey on competition day. Lightweight practice tee, full-arm coverage, and your team colors, logo, and player names sublimated directly into every shirt. Every shirt is produced entirely direct from our specialized Sialkot, Pakistan manufacturing facility, no dealer network. You approve the mockup, and we make and ship it. Athletic crew neck, full sleeve and body coverage, and a cleanly tailored hem. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-long-sleeve-t-shirts",
     "tierPrices": {
       "tier1": 34.99,
@@ -21093,7 +21093,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -21146,7 +21146,7 @@ export const fullCatalog296 = [
       "Padded shoulder straps with ergonomic back panel distribute weight evenly across long carry days without cutting into shoulders",
       "Side water bottle pockets on both panels keep hydration accessible during warmups without opening the main compartment",
       "Embroidery available for a raised logo finish on the front panel, ideal for programs that want a dimensional team-identity look",
-      "No minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on backpacks as low as $64.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -21160,7 +21160,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball backpacks that carry your team's identity into every venue before the first serve, sublimated team colors, logo, and player names across every panel of heavy-duty polyester construction, built to hold a full kit for twice-weekly practices and weekend tournament runs. The bag every player grabs at the door is the first thing anyone sees walking in. Make it count. Every backpack is made factory-direct in our Sialkot, Pakistan export manufacturing facility, from pattern cut to final stitch. Built on heavy-duty 600D polyester shell with bartack-reinforced stress points, large capacity, dedicated bottom shoe compartment for court shoes, padded ergonomic back panel, and side water bottle pockets on both panels. Transparent pricing. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball backpacks that carry your team's identity into every venue before the first serve, sublimated team colors, logo, and player names across every panel of heavy-duty polyester construction, built to hold a full kit for twice-weekly practices and weekend tournament runs. The bag every player grabs at the door is the first thing anyone sees walking in. Make it count. Every backpack is made factory-direct in our Sialkot, Pakistan export manufacturing facility, from pattern cut to final stitch. Built on heavy-duty 600D polyester shell with bartack-reinforced stress points, large capacity, dedicated bottom shoe compartment for court shoes, padded ergonomic back panel, and side water bottle pockets on both panels. Transparent pricing. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-backpacks",
     "tierPrices": {
       "tier1": 79.99,
@@ -21172,7 +21172,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -21224,7 +21224,7 @@ export const fullCatalog296 = [
       "Dual-cord drawstring cinches tight and stays closed whether slung over one shoulder or dropped courtside",
       "Front pocket outside the main compartment",
       "Screen printing available for logos",
-      "No minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces",
+      "15-set minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces",
       "Pricing includes design, sublimated player names and logo, and production with zero hidden setup costs, no per-color charges, and nothing added after mockup approval"
     ],
     "sizes": [
@@ -21239,7 +21239,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball cinch bags with your team logo, colors, and player names on lightweight polyester with full sublimation across every panel. It's the piece club directors order for every player on every squad without a second thought about cost. Every bag is produced factory-direct in our Sialkot, Pakistan export manufacturing facility from cut to final stitch with no print-area restrictions, and no front-panel-only limitations. Built on lightweight polyester with reinforced corner stitching, a dual-cord drawstring and a front pocket. No minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball cinch bags with your team logo, colors, and player names on lightweight polyester with full sublimation across every panel. It's the piece club directors order for every player on every squad without a second thought about cost. Every bag is produced factory-direct in our Sialkot, Pakistan export manufacturing facility from cut to final stitch with no print-area restrictions, and no front-panel-only limitations. Built on lightweight polyester with reinforced corner stitching, a dual-cord drawstring and a front pocket. 15-set team minimum order. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-cinch-bags",
     "tierPrices": {
       "tier1": 34.99,
@@ -21251,7 +21251,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -21304,7 +21304,7 @@ export const fullCatalog296 = [
       "Direct-to-fabric sublimation prints team colors, logo, and design into the sleeve, with molecularly infused graphics that will never crack, peel, or fade",
       "Screen printing available for logos",
       "Youth through adult sizing at the same per-piece price with no upcharge at either end of the size run",
-      "No minimum order quantity required; volume pricing on pairs as low as $19.99/each on 101+ pieces, no setup charges"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $19.99/each on 101+ pieces, no setup charges"
     ],
     "sizes": [
       "YS",
@@ -21318,7 +21318,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball knee pads that complete the uniform color story all the way to the floor, high-density foam impact protection wrapped in moisture-wicking stretch fabric, sublimated in your exact team colors and logo so every player on the court matches from jersey to knee pad. Everything is made direct from our specialized Sialkot, Pakistan manufacturing facility with zero minimums, no 200-piece order wall to clear before you can get matching knee pads for a single squad. Built with high-density EVA foam padding wrapped in a moisture-wicking polyester-spandex stretch sleeve, non-slip interior grip band, and sublimated decoration across the full sleeve face. Knee pads ship as the floor-level finishing detail of the matching team kit — the piece that completes the team color story all the way down to the court. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball knee pads that complete the uniform color story all the way to the floor, high-density foam impact protection wrapped in moisture-wicking stretch fabric, sublimated in your exact team colors and logo so every player on the court matches from jersey to knee pad. Everything is made direct from our specialized Sialkot, Pakistan manufacturing facility with single-piece re-orders for returning teams, no 200-piece order wall to clear before you can get matching knee pads for a single squad. Built with high-density EVA foam padding wrapped in a moisture-wicking polyester-spandex stretch sleeve, non-slip interior grip band, and sublimated decoration across the full sleeve face. Knee pads ship as the floor-level finishing detail of the matching team kit — the piece that completes the team color story all the way down to the court. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-knee-pads",
     "tierPrices": {
       "tier1": 28.99,
@@ -21330,7 +21330,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 28.99
       },
       {
@@ -21383,7 +21383,7 @@ export const fullCatalog296 = [
       "Full sublimation prints your team colors, logo, and player numbers into the fabric with no surface ink to crack or peel",
       "Screen printing available for printed logos",
       "Youth through adult sizing at the same per-piece price with consistent fit across every age group in the program and no upcharge at either end",
-      "No minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $14.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -21397,7 +21397,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom volleyball socks in your team colors, produced direct from our specialized Sialkot, Pakistan manufacturing facility, by the same team, using the same color files as your jerseys, knee pads, and warmups. Available in crew, knee-high, and ankle lengths with a moisture-wicking knit and a cushioned sole. Sublimated team colors and screen-printed sponsor marks carry on the flat panel above the foot. No minimums. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom volleyball socks in your team colors, produced direct from our specialized Sialkot, Pakistan manufacturing facility, by the same team, using the same color files as your jerseys, knee pads, and warmups. Available in crew, knee-high, and ankle lengths with a moisture-wicking knit and a cushioned sole. Sublimated team colors and screen-printed sponsor marks carry on the flat panel above the foot. 15-set team MOQ. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/volleyball/custom-volleyball-socks",
     "tierPrices": {
       "tier1": 22.99,
@@ -21409,7 +21409,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -21461,7 +21461,7 @@ export const fullCatalog296 = [
       "Flatlock seam construction eliminates raised interior ridges that dig into skin during ground work and extended mat time",
       "Sublimation builds team colors, school logo, and athlete numbers into the fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Lightweight polyester-spandex blend for intense match sequences, without adding bulk",
-      "No minimum order quantity required; volume pricing on singlets as low as $46.99/each on 101+ pieces. Order a single singlet for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on singlets as low as $46.99/each on 101+ pieces. Order a single singlet for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21475,7 +21475,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling singlets for every weight class on your roster, with flatlock seams and sublimated graphics. Each singlet is tailored to order, and the sublimated team colors, school logo and athlete numbers are included in the base unit rate. Every singlet is produced direct from our specialized Sialkot, Pakistan manufacturing facility from pattern cut to flatlock seam to final stitch. When the team orders matching warmup jackets and warmup pants alongside the singlet, all three pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling singlets for every weight class on your roster, with flatlock seams and sublimated graphics. Each singlet is tailored to order, and the sublimated team colors, school logo and athlete numbers are included in the base unit rate. Every singlet is produced direct from our specialized Sialkot, Pakistan manufacturing facility from pattern cut to flatlock seam to final stitch. When the team orders matching warmup jackets and warmup pants alongside the singlet, all three pieces are made direct from our specialized Sialkot, Pakistan manufacturing facility from one design file. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-team-singlets",
     "tierPrices": {
       "tier1": 54.99,
@@ -21487,7 +21487,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 54.99
       },
       {
@@ -21540,7 +21540,7 @@ export const fullCatalog296 = [
       "Full sublimation bonds team colors, logo, and athlete numbers into the fabric",
       "Screen printing available for school logos",
       "Youth through adult at the same per-piece price with no upcharge, every wrestler sized and priced consistently",
-      "No minimum order quantity required; volume pricing on pairs as low as $39.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $39.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21554,7 +21554,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling shorts in a board-short cut that cross every environment in a wrestler's week, mat sessions, strength training, travel days, and warmup walkouts, without changing out of your team's colors. MMA-style board short construction with hook-and-loop closure, stretch panels at the hip and crotch for full shot range, and your program's logo and colors sublimated from waistband to hem. One piece that works everywhere without looking like it was built for only one place. Every pair is cut and sublimated direct from our specialized Sialkot, Pakistan manufacturing facility on the same production line as the team singlet. Order both together and they are made in the same dye batch, so the colors match. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling shorts in a board-short cut that cross every environment in a wrestler's week, mat sessions, strength training, travel days, and warmup walkouts, without changing out of your team's colors. MMA-style board short construction with hook-and-loop closure, stretch panels at the hip and crotch for full shot range, and your program's logo and colors sublimated from waistband to hem. One piece that works everywhere without looking like it was built for only one place. Every pair is cut and sublimated direct from our specialized Sialkot, Pakistan manufacturing facility on the same production line as the team singlet. Order both together and they are made in the same dye batch, so the colors match. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-board-shorts",
     "tierPrices": {
       "tier1": 48.99,
@@ -21566,7 +21566,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -21617,7 +21617,7 @@ export const fullCatalog296 = [
       "Full-color sublimation printed edge to edge, your team design becomes part of the fabric, so there is molecularly infused graphics that will never crack, peel, or fade",
       "Lightweight polyester construction, folds flat inside a gear bag for tournaments and weighs almost nothing on the walk from the bus to the mat",
       "Order the bags with your singlets and the whole order is made in the same dye batch, so the colors match",
-      "No minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way",
+      "15-set minimum order quantity required; volume pricing on bags as low as $19.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way",
       "Sublimated names, numbers and logos are included in the per-bag price, with zero hidden setup costs and no per-color charges"
     ],
     "sizes": [
@@ -21632,7 +21632,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling cinch bags in your team colors. Lightweight drawstring construction with reinforced corners, durable polyester, and full-color sublimation that puts your team logo, colors, and player names on every bag. The per-piece price covers the sublimated design. Every cinch bag is made factory-direct in our Sialkot, Pakistan export manufacturing facility. The folds-flat profile slides inside the wrestler's duffle bag for travel days and unpacks into a same-day shoe + headgear carrier at the venue. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling cinch bags in your team colors. Lightweight drawstring construction with reinforced corners, durable polyester, and full-color sublimation that puts your team logo, colors, and player names on every bag. The per-piece price covers the sublimated design. Every cinch bag is made factory-direct in our Sialkot, Pakistan export manufacturing facility. The folds-flat profile slides inside the wrestler's duffle bag for travel days and unpacks into a same-day shoe + headgear carrier at the venue. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-cinch-bags",
     "tierPrices": {
       "tier1": 34.99,
@@ -21644,7 +21644,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -21696,7 +21696,7 @@ export const fullCatalog296 = [
       "Compression-fit waistband keeps the short in place through scrambles and stance changes",
       "Full sublimation prints team colors, logo, and athlete numbers into the fabric, matched to your singlet design. Order them together and they're made in the same dye batch, so colors match",
       "Youth through adult sizing at the same per-piece price with no upcharge at either end of the size run",
-      "No minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $36.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21710,7 +21710,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling compression shorts made to match your team singlet, worn under it in competition or on their own at weigh-ins and warmups. HAMLO SPORTS produces compression shorts and singlets in the same facility overseas from the same color files, so team colors, stripe placement, and logo position align across both pieces without a second vendor, a second quote, or a color-matching guessing game. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet. The compression short carries the same look into weigh-ins, warmup runs, and post-match recovery so the wrestler stays in team colors from arrival to bracket-out. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling compression shorts made to match your team singlet, worn under it in competition or on their own at weigh-ins and warmups. HAMLO SPORTS produces compression shorts and singlets in the same facility overseas from the same color files, so team colors, stripe placement, and logo position align across both pieces without a second vendor, a second quote, or a color-matching guessing game. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet. The compression short carries the same look into weigh-ins, warmup runs, and post-match recovery so the wrestler stays in team colors from arrival to bracket-out. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-compression-shorts",
     "tierPrices": {
       "tier1": 44.99,
@@ -21722,7 +21722,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 44.99
       },
       {
@@ -21775,7 +21775,7 @@ export const fullCatalog296 = [
       "Ribbed cuffs and hem",
       "Tackle twill, embroidery, and screen printing all run alongside sublimation on this fleece: raised letter numbers across the back, embroidered crest on the chest, screen-printed school name, with sublimated decoration included in the per-sweatshirt price",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no upcharge at either end of the size run",
-      "No minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces. Order a single sweatshirt for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on sweatshirts as low as $36.99/each on 101+ pieces. Order a single sweatshirt for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21789,7 +21789,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling crewneck sweatshirts built for every moment the singlet can't follow, weigh-ins, bus rides, hallway walk-ins on meet day, and the post-match hour when the program's identity still needs to show up. Soft fleece lining, raglan sleeve construction, and full sublimation in your exact team colors with player names and numbers included in the base unit rate. Every crewneck is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup jacket, and warmup pants. No generic off-the-shelf blanks, no generic shells with a logo dropped on the chest. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling crewneck sweatshirts built for every moment the singlet can't follow, weigh-ins, bus rides, hallway walk-ins on meet day, and the post-match hour when the program's identity still needs to show up. Soft fleece lining, raglan sleeve construction, and full sublimation in your exact team colors with player names and numbers included in the base unit rate. Every crewneck is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup jacket, and warmup pants. No generic off-the-shelf blanks, no generic shells with a logo dropped on the chest. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-crewneck-sweatshirts",
     "tierPrices": {
       "tier1": 42.99,
@@ -21801,7 +21801,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 42.99
       },
       {
@@ -21853,7 +21853,7 @@ export const fullCatalog296 = [
       "Reinforced stitching and bartack-stitched strap anchors built for weekly tournament travel",
       "600D polyester exterior",
       "Four decoration methods on the 600D polyester body: sublimation matched to your singlet and warmup color files, plus tackle twill for raised letter numbers, embroidery for chest crest or initials, and screen printing for logos. Sublimated names, numbers and logos are included in the per-bag price",
-      "No minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on bags as low as $74.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21867,7 +21867,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling duffle bags for a wrestler's full kit, with a large main compartment, multiple organized pockets, reinforced bottom and stitching, and full sublimation matched to your singlet and warmup color files included in the base unit rate. Every duffle is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup jacket, warmup pants, and cinch bag. The large main compartment, ventilated shoe compartment, and bartack-stitched strap anchors are built for weekly tournament travel. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling duffle bags for a wrestler's full kit, with a large main compartment, multiple organized pockets, reinforced bottom and stitching, and full sublimation matched to your singlet and warmup color files included in the base unit rate. Every duffle is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup jacket, warmup pants, and cinch bag. The large main compartment, ventilated shoe compartment, and bartack-stitched strap anchors are built for weekly tournament travel. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-duffle-bags",
     "tierPrices": {
       "tier1": 89.99,
@@ -21879,7 +21879,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 89.99
       },
       {
@@ -21932,7 +21932,7 @@ export const fullCatalog296 = [
       "Full sublimation builds team colors, logo, and wrestler numbers into the fabric",
       "Screen printing available for school logos",
       "Youth through adult at the same per-piece price with no upcharge at either end of the size run",
-      "No minimum order quantity required; volume pricing on pairs as low as $39.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $39.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -21946,7 +21946,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom fight shorts for wrestling, BJJ and MMA teams. Split-leg design for full stance width on every shot, with your team colors, logo, and athlete numbers sublimated into the fabric. Produced overseas in the same facility as your singlets. Ordered together, they are made in the same dye batch, so the colors match. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet. The split-leg construction opens for explosive shot setups and full hip-extension; the woven 100% polyester shell holds the sublimated graphics. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom fight shorts for wrestling, BJJ and MMA teams. Split-leg design for full stance width on every shot, with your team colors, logo, and athlete numbers sublimated into the fabric. Produced overseas in the same facility as your singlets. Ordered together, they are made in the same dye batch, so the colors match. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet. The split-leg construction opens for explosive shot setups and full hip-extension; the woven 100% polyester shell holds the sublimated graphics. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-fight-shorts",
     "tierPrices": {
       "tier1": 48.99,
@@ -21958,7 +21958,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 48.99
       },
       {
@@ -22010,7 +22010,7 @@ export const fullCatalog296 = [
       "Elastic waistband with internal drawstring locks the fit from warm-up room to scorer's table without adjusting between rounds",
       "Side pockets on both legs keep essentials secured during travel and pre-match routines without breaking the clean silhouette",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no upcharge at either end",
-      "No minimum order quantity required; volume pricing on pairs as low as $34.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $41.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22024,7 +22024,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling full length warmup pants built for the mat entrance, full sublimation from waistband to ankle with custom side stripes, team logo, and player names produced from the same color files as your singlets. Elastic waistband, moisture-wicking polyester, and side pockets included in the base unit rate. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup jacket and singlet. The same woven shell construction carries from pant to jacket so the top and bottom read as one matched set when the team walks into the venue. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling full length warmup pants built for the mat entrance, full sublimation from waistband to ankle with custom side stripes, team logo, and player names produced from the same color files as your singlets. Elastic waistband, moisture-wicking polyester, and side pockets included in the base unit rate. Every pair is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup jacket and singlet. The same woven shell construction carries from pant to jacket so the top and bottom read as one matched set when the team walks into the venue. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-full-length-warmup-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -22036,7 +22036,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -22090,7 +22090,7 @@ export const fullCatalog296 = [
       "Kangaroo front pocket for warm hands at the bench",
       "Tackle twill, embroidery, and screen printing all run alongside sublimation on this fleece: raised letter numbers across the back, embroidered crest on the chest, screen-printed school name, with sublimated decoration included in the per-hoodie price",
       "Youth YS to YXL through adult XS to 4XL with no size upcharge across the full roster",
-      "No minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces. Order a single hoodie for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $39.99/each on 101+ pieces. Order a single hoodie for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22104,7 +22104,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling full zip hoodies built around the 60 seconds before a match starts, full-length zipper that comes off at mat side without pulling over the head, raglan sleeve construction that keeps shoulder range open through every warmup drill, and sublimation matched to the same color files as your singlets so the full program kit reads as one unified look. Every hoodie is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team crewneck, pullover hoodie, warmup jacket, warmup pants, and singlet. The fleece takes full sublimation and stays soft, so the hoodie feels like a quality varsity piece. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling full zip hoodies built around the 60 seconds before a match starts, full-length zipper that comes off at mat side without pulling over the head, raglan sleeve construction that keeps shoulder range open through every warmup drill, and sublimation matched to the same color files as your singlets so the full program kit reads as one unified look. Every hoodie is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team crewneck, pullover hoodie, warmup jacket, warmup pants, and singlet. The fleece takes full sublimation and stays soft, so the hoodie feels like a quality varsity piece. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-full-zip-hoodies",
     "tierPrices": {
       "tier1": 49.99,
@@ -22116,7 +22116,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -22169,7 +22169,7 @@ export const fullCatalog296 = [
       "Athletic cut that fits over a singlet or compression layer",
       "Four decoration methods: sublimation dyes the full team colorway and graphics into the fabric (matched to your singlet color files), tackle twill anchors raised letter numbers across the back, embroidery delivers a dimensional crest on the chest, and screen printing handles bold single-color sponsor marks. Sublimated names, numbers and logos are included in the per-jacket price",
       "Youth YS to YXL through adult XS to 4XL, no size upcharge",
-      "No minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22183,7 +22183,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling full zip warmup jackets that represent the program from the bus ride to the mat entrance, the most visible piece of team identity that isn't the singlet. Durable polyester, athletic cut over a singlet or compression layer, full-length zipper for quick removal at mat side, and your team colors sublimated across every panel from collar to hem. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup pant and singlet. The same woven shell construction carries from jacket to pant so the two read as one unified set when the team walks into the venue. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling full zip warmup jackets that represent the program from the bus ride to the mat entrance, the most visible piece of team identity that isn't the singlet. Durable polyester, athletic cut over a singlet or compression layer, full-length zipper for quick removal at mat side, and your team colors sublimated across every panel from collar to hem. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup pant and singlet. The same woven shell construction carries from jacket to pant so the two read as one unified set when the team walks into the venue. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-full-zip-warmup-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -22195,7 +22195,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -22246,7 +22246,7 @@ export const fullCatalog296 = [
       "Multiple compartments organized for shoes, headgear, tape, and water bottle",
       "Adjustable padded shoulder strap built for the daily commute from car to mat",
       "Four decoration methods on the solid body panels: sublimation matched to your singlet and warmup color files, plus tackle twill for raised letter numbers, embroidery for a chest crest, and screen printing for logos. Sublimated names, numbers and logos are included in the per-bag price",
-      "No minimum order quantity required; volume pricing on bags as low as $64.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on bags as low as $64.99/each on 101+ pieces. Order a single bag for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22260,7 +22260,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling gear bags built for the daily locker-to-mat carry, ventilated mesh construction, multiple compartments for shoes, headgear, and practice essentials, and full sublimation matched to your singlet and warmup color files included in the base unit rate. Every gear bag is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup kit, and cinch bag. The ventilated mesh side panels dry sweaty wrestling shoes and headgear between daily practice sessions; the mid-size body sits between the day-of-tournament cinch bag and the full-weekend duffle. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling gear bags built for the daily locker-to-mat carry, ventilated mesh construction, multiple compartments for shoes, headgear, and practice essentials, and full sublimation matched to your singlet and warmup color files included in the base unit rate. Every gear bag is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet, warmup kit, and cinch bag. The ventilated mesh side panels dry sweaty wrestling shoes and headgear between daily practice sessions; the mid-size body sits between the day-of-tournament cinch bag and the full-weekend duffle. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-gear-bags",
     "tierPrices": {
       "tier1": 79.99,
@@ -22272,7 +22272,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 79.99
       },
       {
@@ -22324,7 +22324,7 @@ export const fullCatalog296 = [
       "Full-zip front layers cleanly over a compression shirt or singlet, on or off in seconds",
       "Three decoration methods on the lightweight shell: sublimation bonds team colors and logo into every panel, embroidery delivers a dimensional chest crest with the mesh lining hiding the backing, and screen printing handles program logos; no tackle twill on the track jacket",
       "Youth YS to YXL through adult XS to 4XL, no size upcharge",
-      "No minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $36.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22338,7 +22338,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling lightweight track jackets, the packable, wind-resistant layer that travels in a backpack, stays on during outdoor weigh-in walks, and represents the program everywhere a heavier warmup jacket gets left in the locker room. Woven polyester shell, breathable mesh lining, full-zip front, side pockets, team colors sublimated across every panel. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet and warmup kit. The packable wind-shell stuffs into a backpack for travel days and outdoor weigh-in walks where the heavier woven warmup jacket gets left in the locker room — the lightweight program-identity layer that goes everywhere. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling lightweight track jackets, the packable, wind-resistant layer that travels in a backpack, stays on during outdoor weigh-in walks, and represents the program everywhere a heavier warmup jacket gets left in the locker room. Woven polyester shell, breathable mesh lining, full-zip front, side pockets, team colors sublimated across every panel. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team singlet and warmup kit. The packable wind-shell stuffs into a backpack for travel days and outdoor weigh-in walks where the heavier woven warmup jacket gets left in the locker room — the lightweight program-identity layer that goes everywhere. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-lightweight-track-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -22350,7 +22350,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -22424,7 +22424,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -22476,7 +22476,7 @@ export const fullCatalog296 = [
       "Full sublimation from collar to cuff bonds team colors, sleeve graphics, and logo, with molecularly infused graphics that will never crack, peel, or fade",
       "Three decoration methods on the lightweight performance knit: sublimation in your team colors, screen printing for logos, and embroidery for a dimensional chest crest; no tackle twill on this shirt",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no upcharge at either end of the size run",
-      "No minimum order quantity required; volume pricing on shirts as low as $32.99/each on 101+ pieces. Order a single shirt for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $32.99/each on 101+ pieces. Order a single shirt for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22490,7 +22490,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Order long sleeve wrestling team shirts for the practice room, drilling sessions, and wrestling camps, lightweight moisture-wicking fabric, relaxed athletic fit, and full sublimation in your team colors at the same per-piece price. The shirt your team wears more than anything else — now fully branded to match the rest of the program kit. Made factory-direct in our Sialkot, Pakistan export manufacturing facility to match your singlet and warmup kit. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Order long sleeve wrestling team shirts for the practice room, drilling sessions, and wrestling camps, lightweight moisture-wicking fabric, relaxed athletic fit, and full sublimation in your team colors at the same per-piece price. The shirt your team wears more than anything else — now fully branded to match the rest of the program kit. Made factory-direct in our Sialkot, Pakistan export manufacturing facility to match your singlet and warmup kit. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-long-sleeve-performance-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -22502,7 +22502,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -22554,7 +22554,7 @@ export const fullCatalog296 = [
       "Four decoration methods on the pique knit: embroidery for the classic chest crest and staff name/title, sublimation in your team colors, tackle twill for raised lettering, and screen printing for logos; sublimated names, numbers and logos are included in the per-polo price",
       "Anti-wrinkle fabric travels well from dual meets to away tournament weekends",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces. Order a single polo for one coach or outfit the entire staff, same process either way"
+      "15-set minimum order quantity required; volume pricing on polos as low as $29.99/each on 101+ pieces. Order a single polo for one coach or outfit the entire staff, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22568,7 +22568,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling performance polo shirts built for coaches and staff who want the bench to look as unified as the mat, moisture-wicking performance fabric, classic button placket, and full sublimation in your team colors included in the base unit rate. Made factory-direct in our Sialkot, Pakistan export manufacturing facility. Order polos with the team singlets and warmups and the whole order is made in the same dye batch, so the colors match. Embroider each coach's name and title (Head Coach, Assistant, Athletic Trainer) for a clean staff-identification look at duals and tournaments. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling performance polo shirts built for coaches and staff who want the bench to look as unified as the mat, moisture-wicking performance fabric, classic button placket, and full sublimation in your team colors included in the base unit rate. Made factory-direct in our Sialkot, Pakistan export manufacturing facility. Order polos with the team singlets and warmups and the whole order is made in the same dye batch, so the colors match. Embroider each coach's name and title (Head Coach, Assistant, Athletic Trainer) for a clean staff-identification look at duals and tournaments. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-performance-polo-shirts",
     "tierPrices": {
       "tier1": 39.99,
@@ -22580,7 +22580,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -22633,7 +22633,7 @@ export const fullCatalog296 = [
       "Sublimation bonds team colors, logo, and athlete numbers into the fabric with molecularly infused graphics that will never crack, peel, or fade",
       "Screen printing available for school logos",
       "Youth through adult at the same per-piece price, every size in the room from the lightest freshman to the heavyweight senior priced the same with no upcharge",
-      "No minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $32.99/each on 101+ pieces. Order a single pair for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22659,7 +22659,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 39.99
       },
       {
@@ -22713,7 +22713,7 @@ export const fullCatalog296 = [
       "Sublimation bonds team colors, logo, and athlete name into the fabric, with molecularly infused graphics that will never crack, peel, or fade",
       "Tackle twill, embroidery, and screen printing all run alongside sublimation on this fleece: raised letter numbers across the back, embroidered crest on the chest, screen-printed school name, with sublimated decoration included in the per-hoodie price",
       "Youth YS to YXL through adult XS to 4XL with no size upcharge across the full roster",
-      "No minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces. Order a single hoodie for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on hoodies as low as $38.99/each on 101+ pieces. Order a single hoodie for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22727,7 +22727,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling pullover hoodies built for every moment away from the mat, travel days, cold-gym sessions, and team photos where the program's identity shows up as one uninterrupted piece. No zipper splitting the front graphic in half, just your sublimated school name, crest, and team colors running edge to edge in the per-piece price. Every hoodie is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team crewneck, full-zip hoodie, warmup kit, and singlet. The fleece takes full sublimation and stays soft, so the hoodie feels like a quality varsity piece. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling pullover hoodies built for every moment away from the mat, travel days, cold-gym sessions, and team photos where the program's identity shows up as one uninterrupted piece. No zipper splitting the front graphic in half, just your sublimated school name, crest, and team colors running edge to edge in the per-piece price. Every hoodie is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team crewneck, full-zip hoodie, warmup kit, and singlet. The fleece takes full sublimation and stays soft, so the hoodie feels like a quality varsity piece. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-pullover-hoodies",
     "tierPrices": {
       "tier1": 46.99,
@@ -22739,7 +22739,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 46.99
       },
       {
@@ -22793,7 +22793,7 @@ export const fullCatalog296 = [
       "Sublimation bonds team colors and logo, matched to your singlet color files",
       "Four decoration methods on the stable woven shell: sublimation matched to your singlet color files, tackle twill for raised letter numbers across the back, embroidery for a chest crest, and screen printing for printed logos; sublimated names, numbers and logos are included in the per-jacket price",
       "Youth YS–YXL through adult XS–4XL, no size upcharge",
-      "No minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
+      "15-set minimum order quantity required; volume pricing on jackets as low as $39.99/each on 101+ pieces. Order a single jacket for an individual wrestler or outfit every weight class on your roster, same process either way"
     ],
     "sizes": [
       "YS",
@@ -22807,7 +22807,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling quarter zip warmup jackets for the warmup room, the layer that stays on through stretching, shadow drilling, and mat-side prep without flying open or getting in the way. Quarter-zip collar dials ventilation up or down between drills; moisture-wicking polyester shell; team colors and logo sublimated across every panel. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup pant and singlet. The quarter-zip pulls over the head. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling quarter zip warmup jackets for the warmup room, the layer that stays on through stretching, shadow drilling, and mat-side prep without flying open or getting in the way. Quarter-zip collar dials ventilation up or down between drills; moisture-wicking polyester shell; team colors and logo sublimated across every panel. Every jacket is made factory-direct in our Sialkot, Pakistan export manufacturing facility to match the team warmup pant and singlet. The quarter-zip pulls over the head. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-quarter-zipper-warmup-jackets",
     "tierPrices": {
       "tier1": 49.99,
@@ -22819,7 +22819,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {
@@ -22894,7 +22894,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -22945,7 +22945,7 @@ export const fullCatalog296 = [
       "Relaxed athletic fit built for unrestricted movement during drilling and live goes",
       "Three decoration methods: full sublimation matched to your singlet and warmup color files, plus embroidery and screen printing for a simpler chest mark",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on shirts as low as $29.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -22959,7 +22959,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling shirts for daily practice: short sleeve performance shirts built for high-rep drilling sessions, and full camp weeks, lightweight moisture-wicking fabric, relaxed athletic fit, and full sublimation matched to your singlet and warmup color files included in the base unit rate. The loose-fit shirt your wrestlers reach for more than anything else in the bag — daily drilling, conditioning, and camp weeks. Sublimate it to match the singlet and warmups for a coordinated program look, or run embroidery and screen print for a simpler chest mark. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling shirts for daily practice: short sleeve performance shirts built for high-rep drilling sessions, and full camp weeks, lightweight moisture-wicking fabric, relaxed athletic fit, and full sublimation matched to your singlet and warmup color files included in the base unit rate. The loose-fit shirt your wrestlers reach for more than anything else in the bag — daily drilling, conditioning, and camp weeks. Sublimate it to match the singlet and warmups for a coordinated program look, or run embroidery and screen print for a simpler chest mark. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-short-sleeve-performance-shirts",
     "tierPrices": {
       "tier1": 38.99,
@@ -22971,7 +22971,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 38.99
       },
       {
@@ -23022,7 +23022,7 @@ export const fullCatalog296 = [
       "Two decoration methods — sublimation for full-color allover designs and screen printing for bold logos and stripes, both suited to the stretch knit",
       "Low-profile construction fits inside wrestling shoes without bunching, thick enough for cushion but thin enough for ground feel",
       "Youth (YS to YXL) through adult (XS to 4XL) in crew, knee-high, or ankle lengths with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing as low as $14.99/pair on 101+ pairs"
+      "15-set minimum order quantity required; volume pricing as low as $14.99/pair on 101+ pairs"
     ],
     "sizes": [
       "YS",
@@ -23036,7 +23036,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling socks with a cushioned sole, moisture-wicking fabric and a low-profile fit. Each pair is tailored to order with your team colors, logo, player names, and design sublimated directly into the fabric, so there is no print layer to crack or peel. Available in crew, knee-high, and ankle lengths in youth and adult sizes. Sublimate the team colorway and logo edge to edge, or screen print a bold mark and stripes. Either way the socks go with the rest of the program kit. The roster add-on that finishes the look from singlet to shoe. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling socks with a cushioned sole, moisture-wicking fabric and a low-profile fit. Each pair is tailored to order with your team colors, logo, player names, and design sublimated directly into the fabric, so there is no print layer to crack or peel. Available in crew, knee-high, and ankle lengths in youth and adult sizes. Sublimate the team colorway and logo edge to edge, or screen print a bold mark and stripes. Either way the socks go with the rest of the program kit. The roster add-on that finishes the look from singlet to shoe. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-socks",
     "tierPrices": {
       "tier1": 22.99,
@@ -23048,7 +23048,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 22.99
       },
       {
@@ -23101,7 +23101,7 @@ export const fullCatalog296 = [
       "Elastic waistband with internal drawstring locks the fit securely from walkout to removal without adjusting between rounds",
       "Four decoration methods (sublimation, tackle twill, embroidery, and screen printing) all run on the stable woven shell for raised leg lettering, a dimensional crest, or printed logos",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no upcharge at either end",
-      "No minimum order quantity required; volume pricing on pants as low as $42.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pants as low as $42.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -23115,7 +23115,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling tear away warmup pants built for the second before the match starts, snap button breakaway down the full leg seam, sublimated team colors, side stripes, and logo matched to your singlet color files in the per-piece price. No untying, no sitting down, no delay between the walkout and the mat. Built on the same woven shell as the team warmup jacket. The snap-button breakaway is the wrestling-specific detail a jogger or track pant can't match — they come off in one pull at the edge of the mat without sitting down to pull them over shoes. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling tear away warmup pants built for the second before the match starts, snap button breakaway down the full leg seam, sublimated team colors, side stripes, and logo matched to your singlet color files in the per-piece price. No untying, no sitting down, no delay between the walkout and the mat. Built on the same woven shell as the team warmup jacket. The snap-button breakaway is the wrestling-specific detail a jogger or track pant can't match — they come off in one pull at the edge of the mat without sitting down to pull them over shoes. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-tear-away-warmup-pants",
     "tierPrices": {
       "tier1": 54.99,
@@ -23127,7 +23127,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 54.99
       },
       {
@@ -23179,7 +23179,7 @@ export const fullCatalog296 = [
       "Elastic waistband with drawstring",
       "Two decoration methods: full sublimation waistband to hem, plus screen printing for logos",
       "Youth (YS to YXL) through adult (XS to 4XL) with zero oversize upcharges",
-      "No minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pairs as low as $26.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -23193,7 +23193,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling training shorts for the practice room, conditioning blocks, and full camp weeks, lightweight quick-dry fabric, elastic waistband with drawstring, and full sublimation in your team colors included in the base unit rate. Want a board-short cut for travel and warm-ups? See our custom wrestling shorts. The off-mat conditioning short: loose quick-dry knit with mesh panels for running, lifting, and camp-week dryland, worn over the compression shorts. Sublimate the team colorway or screen print a bold logo. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling training shorts for the practice room, conditioning blocks, and full camp weeks, lightweight quick-dry fabric, elastic waistband with drawstring, and full sublimation in your team colors included in the base unit rate. Want a board-short cut for travel and warm-ups? See our custom wrestling shorts. The off-mat conditioning short: loose quick-dry knit with mesh panels for running, lifting, and camp-week dryland, worn over the compression shorts. Sublimate the team colorway or screen print a bold logo. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-training-shorts",
     "tierPrices": {
       "tier1": 34.99,
@@ -23205,7 +23205,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 34.99
       },
       {
@@ -23259,7 +23259,7 @@ export const fullCatalog296 = [
       "Three decoration methods — full sublimation for the team colorway and side panels, plus embroidery and screen printing for a clean hip or thigh mark on the soft knit",
       "Moisture-wicking polyester stays light and breathable through active warmup without the stiff shell feel of traditional warmup pants",
       "Youth (YS to YXL) through adult (XS to 4XL) at the same per-piece price with no upcharge at either end",
-      "No minimum order quantity required; volume pricing on pants as low as $39.99/each on 101+ pieces"
+      "15-set minimum order quantity required; volume pricing on pants as low as $39.99/each on 101+ pieces"
     ],
     "sizes": [
       "YS",
@@ -23273,7 +23273,7 @@ export const fullCatalog296 = [
       "3XL",
       "4XL"
     ],
-    "description": "Crafted for competitive play, our custom wrestling warmup pants built with a modern tapered jogger cut, cuffed ankles, full sublimation, and your team colors, logo, and player names locked into the fabric in the per-piece price. The style-forward alternative to traditional straight-leg warmup pants for programs that want every piece of their kit to look designed, not just functional. The travel-and-lifestyle bottom of the sideline kit — softer and lighter than the structured woven tear-away and full-length warmup pants, with a tapered jogger cut and zippered pockets for the bus, the hotel, and pre-match downtime. Sublimate it to match the singlet and warmups, or run embroidery and screen print for a clean program mark. No minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Fast US Nationwide Delivery (Duties Pre-Cleared).",
+    "description": "Crafted for competitive play, our custom wrestling warmup pants built with a modern tapered jogger cut, cuffed ankles, full sublimation, and your team colors, logo, and player names locked into the fabric in the per-piece price. The style-forward alternative to traditional straight-leg warmup pants for programs that want every piece of their kit to look designed, not just functional. The travel-and-lifestyle bottom of the sideline kit — softer and lighter than the structured woven tear-away and full-length warmup pants, with a tapered jogger cut and zippered pockets for the bus, the hotel, and pre-match downtime. Sublimate it to match the singlet and warmups, or run embroidery and screen print for a clean program mark. 15-set team minimum orders. Complimentary 12-Hour 3D Digital Design Mockups. Express Air Shipping (3–5 Days, Shipping Charges Apply).",
     "cloudinaryPublicId": "hamlosports/products/wrestling/custom-wrestling-warmup-pants",
     "tierPrices": {
       "tier1": 49.99,
@@ -23285,7 +23285,7 @@ export const fullCatalog296 = [
       {
         "minQty": 1,
         "maxQty": 24,
-        "label": "1 to 24",
+        "label": "15 to 24",
         "price": 49.99
       },
       {

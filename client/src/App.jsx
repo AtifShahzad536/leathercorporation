@@ -13,6 +13,7 @@ import TextSlider from './components/home/TextSlider';
 import SustainabilitySection from './components/home/SustainabilitySection';
 import FootballHistorySlider from './components/home/FootballHistorySlider';
 import BlogSection from './components/home/BlogSection';
+import HomePricingQuoteSection from './components/home/HomePricingQuoteSection';
 import FAQSection from './components/home/FAQSection';
 import ProSpecsSection from './components/home/ProSpecsSection';
 import LiveChatWidget from './components/layout/LiveChatWidget';
@@ -332,7 +333,7 @@ function resolveCurrentRoute(pathname = '', hash = '') {
   }
 
   if (routeString.startsWith('custom-sports-gloves') || routeString.startsWith('gloves') || routeString.startsWith('goalkeeper-gloves')) {
-    result.page = 'sports-gloves';
+    result.page = 'gloves';
     result.sport = 'SPORTS GLOVES';
     result.title = 'Custom Sports Gloves & Goalkeeper Gloves | Hamlo Sports Wear';
     return result;
@@ -540,10 +541,11 @@ function MainApp() {
         {/* ── 1. PRODUCT DETAIL PAGE (HAMCO AUDIT REAL-COST COMPARISON & 3 VIEWS) ── */}
         {currentPage === 'product-detail' && (
           <ProductDetailLandingTemplate
+            key={activeProductDetail?.slug || 'product-detail'}
             product={activeProductDetail}
             productName={activeProductDetail?.name || 'Pro Custom Athletic Game Jersey'}
             sport={activeProductDetail?.sport || activeProductDetail?.category || activeSport || 'Baseball'}
-            basePrice={activeProductDetail?.price ? (String(activeProductDetail.price).startsWith('$') ? activeProductDetail.price : `$${activeProductDetail.price}`) : '$34.99'}
+            basePrice={activeProductDetail?.price ? (String(activeProductDetail.price).startsWith('$') ? activeProductDetail.price : `$${activeProductDetail.price}`) : '$41.99'}
             images={activeProductDetail?.images && activeProductDetail.images.length > 0
               ? activeProductDetail.images.map(img => typeof img === 'string' ? img : img.url)
               : [activeProductDetail?.image].filter(Boolean)
@@ -556,10 +558,10 @@ function MainApp() {
         {/* ── 2. NEW COMPLETE SPORTS CATEGORY HUB (EXACT HAMCO SCREENSHOT BENCHMARK) ── */}
         {currentPage === 'sports-hub' && (
           <SportsCategoryHubPage
+            key={activeSport}
             activeSport={activeSport}
             onSelectSport={(sport) => {
-              setActiveSport(sport);
-              window.location.hash = `sport/${encodeURIComponent(sport)}`;
+              navigateTo('sports-hub', sport);
             }}
             onSelectProduct={(p) => navigateTo('product-detail', p)}
             onNavigateInquiry={(item) => navigateTo('inquiry', item)}
@@ -735,6 +737,7 @@ function MainApp() {
           <TextSlider />
           <SustainabilitySection />
           <FootballHistorySlider />
+          <HomePricingQuoteSection onSelectSport={(sport) => navigateTo('sports-hub', sport)} />
           <BlogSection />
           <FAQSection />
         </main>

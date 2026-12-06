@@ -493,7 +493,7 @@ const MobileMenu = ({ isOpen, onClose, navLinks, drawerData, directSports = [], 
               </span>
             </div>
             <span style={{ fontSize: 10, fontWeight: 700, color: '#9ca3af', letterSpacing: '0.1em' }}>
-              GLOBAL DDP
+              EXPRESS AIR
             </span>
           </div>
         </div>

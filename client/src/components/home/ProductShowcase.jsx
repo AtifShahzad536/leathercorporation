@@ -68,7 +68,7 @@ export default function ProductShowcase({
             onClick={() => handleCategoryClick({ name: 'BASEBALL' })}
             className="group inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[var(--secondary)]/20 hover:border-[var(--accent)] bg-[var(--secondary)] hover:bg-[var(--accent)] text-white font-black text-xs uppercase tracking-widest transition-all duration-300 cursor-pointer self-start sm:self-auto shadow-md hover:shadow-lg"
           >
-            <span>All 12 Disciplines</span>
+            <span>All 15 Disciplines</span>
             <ArrowUpRight size={14} className="group-hover:rotate-45 transition-transform duration-300" />
           </button>
         </div>

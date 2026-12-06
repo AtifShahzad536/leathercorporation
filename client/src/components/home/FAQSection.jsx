@@ -6,22 +6,22 @@ const faqs = [
   {
     id: 1,
     question: "How long does a custom HAMLO SPORTS uniform order actually take from first contact to delivery?",
-    answer: "A standard HAMLO SPORTS team order is finished and ready within 2 to 3 weeks following your final digital mockup sign-off, followed by 3 to 5 business days of expedited air delivery directly to your doorstep. Our digital artwork desk returns high-precision 3D mockups within 12 hours on business days. The typical order roadmap unfolds seamlessly: on Day 1, submit your roster counts, preferred colors, and team crest; on Day 1 or 2, inspect your complimentary 3D mockup; Days 2 through 7 allow unlimited revisions until everything aligns with your vision; followed by 2 to 3 weeks of precision factory tailoring and free insured shipping. Facing a tight opening-day deadline? Inquire about priority rush production—we accommodate urgent schedules whenever floor capacity permits."
+    answer: "Standard factory production is 2 to 3 weeks following your final 3D mockup approval, followed by 3 to 5 business days for express international air delivery via DHL or FedEx (calculated shipping charges apply). Our design desk returns 3D mockups within 12 business hours. Facing a tight opening-day deadline? Ask about priority rush production when submitting your quote."
   },
   {
     id: 2,
-    question: "Is there genuinely no minimum order quantity, even for a single jersey?",
-    answer: "Yes, exactly zero minimums. Whether you need a single reversible basketball jersey for an incoming AAU transfer, an individual replacement wrestling singlet for an athlete returning mid-season, or an entire multi-tiered athletic program outfitted from youth to varsity, we accommodate your exact headcount. Our volume pricing tiers (1–24, 25–50, 51–100, and 100+ pieces) reward larger rosters with substantial per-piece discounts, while complimentary doorstep air shipping and free design mockups remain standard across every order size."
+    question: "What is your minimum order quantity (MOQ)?",
+    answer: "Our standard minimum order quantity is 15 sets per design for initial custom team orders. Once your team artwork is on file, mid-season replacement jerseys or fill-in additions for new roster players are supported at your locked-in team rate. Volume tiers (15–24, 25–50, 51–100, and 101+ sets) reduce per-piece pricing as your order grows."
   },
   {
     id: 3,
-    question: "How does the $500 introductory order incentive work?",
-    answer: "Any school, club, or collegiate athletic program placing their inaugural HAMLO SPORTS order of $5,000 or more receives an immediate $500 credit deducted from their quote total at their regular tier pricing. Orders below the $5,000 threshold still enjoy our industry-leading perks—zero order minimums, free 12-hour 3D mockups, and 100% free door-to-door delivery. Simply specify your sport, roster size, and team colors when requesting your quote, and our sales desk will apply the $500 deduction upfront."
+    question: "How do shipping rates and international customs work?",
+    answer: "Shipping is not free—air courier charges via DHL Express or FedEx Priority are calculated transparently on your invoice based on package weight and destination zip code. Standard air transit is 3 to 5 business days after factory completion, and applicable local import duties are the buyer's responsibility."
   },
   {
     id: 4,
     question: "Which sports does HAMLO SPORTS manufacture for, and what technical fabrics are used?",
-    answer: "We engineer pro-grade apparel across 12 athletic disciplines covering game-day, training, sideline, and travel requirements. Each discipline is engineered with sport-tailored performance substrates:\n• Baseball & Softball: 140–160 GSM full dye-sublimated jerseys (160–180 GSM when reinforced with tackle twill) paired with heavy-duty 220 GSM four-way stretch polyester pants.\n• Basketball: 160–180 GSM micro-perforated air-mesh polyester engineered for optimal airflow, regulation number sizing, and full reversible options.\n• Football & Flag Football: Heavy-gauge dazzle yokes, compression elastane side panels, and moisture-wicking interlock mesh, with integrated or standalone game pants.\n• Soccer & Rugby: 160–200 GSM tear-resistant interlock knits with ergonomic flatlock anti-chafing seams.\n• Wrestling: Pro 92/8 poly-spandex compression singlets with moisture-shedding gripper hems.\n• Ice Hockey, Lacrosse, Volleyball, & Esports: Purpose-matched technical textiles ranging from 330 GSM air-knit hockey sweaters to ultra-light athletic jerseys. Every fabric is paired with the optimal embellishment method—molecular dye-sublimation, collegiate laser tackle twill, 3D embroidery, or high-density screen printing."
+    answer: "We engineer pro-grade apparel across 15 athletic disciplines covering game-day, training, sideline, and travel requirements:\n• Baseball & Softball: 160 GSM dye-sublimated jerseys (180 GSM when reinforced with tackle twill) paired with 220 GSM four-way stretch pants.\n• Basketball & Volleyball: 160–180 GSM micro-mesh and poly-spandex engineered for airflow and full reversible options.\n• Football & Flag Football: Heavy-duty 220–260 GSM stretch dazzle and interlock mesh, with integrated or pocketless shorts.\n• Soccer: 160 GSM breathable interlock knits with flatlock anti-chafing seams.\n• Rugby & Ice Hockey: Heavyweight 240–280 GSM tear-resistant poly twill and air-knit hockey sweaters.\n• Lacrosse: 150–180 GSM breathable mesh jerseys and zero-bleed reversible pinnies.\n• Wrestling, Cricket, Tennis, Field Hockey & Esports: Purpose-matched 160–260 GSM technical fabrics."
   },
   {
     id: 5,
@@ -55,7 +55,7 @@ export default function FAQSection() {
             EVERYTHING YOU NEED TO KNOW
           </h2>
           <p className="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto mt-3 font-normal leading-relaxed">
-            Direct answers on turnaround times, zero minimum orders, technical fabrics, sanctioning rules, and single-dye-batch team branding.
+            Direct answers on turnaround times, 15-set minimum orders, technical fabrics, sanctioning rules, and single-dye-batch team branding.
           </p>
         </div>
 

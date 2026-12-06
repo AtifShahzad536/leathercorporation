@@ -81,7 +81,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Information We Collect</h2>
               <p>
-                At HAMLO SPORTS (hamlosports.com), we collect information provided directly by coaches, athletic directors, team managers, and club administrators. This includes contact details (full name, school/club name, email address, phone number, shipping address) and custom team artwork (vector logos, pantone colors, roster names, and numbers).
+                At HAMLO SPORTS (www.hamlosportswear.site), we collect information provided directly by coaches, athletic directors, team managers, and club administrators. This includes contact details (full name, school/club name, email address, phone number, shipping address) and custom team artwork (vector logos, pantone colors, roster names, and numbers).
               </p>
             </div>
             <div>
@@ -141,7 +141,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. 100% Free Remake Guarantee</h2>
               <p>
-                Because all athletic uniforms are custom-tailored with unique roster names and numbers, standard off-the-shelf returns are not possible. However, we back every shipment with our **100% Free Remake Guarantee**:
+                Because all athletic uniforms are custom-tailored with unique roster names and numbers, standard off-the-shelf returns are not possible. However, we back every shipment with our <strong>100% Free Remake Guarantee</strong>:
               </p>
               <div className="mt-3 space-y-2">
                 <div className="flex items-start gap-2">
@@ -173,25 +173,25 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Turnaround Timelines</h2>
               <p>
-                Standard turnaround is **2 to 3 weeks** for factory production following your final design approval, followed by **3 to 5 business days** for express international air transit directly to your doorstep.
+                Standard factory production is <strong>2 to 3 weeks</strong> following your final 3D proof approval, followed by <strong>3 to 5 business days</strong> for express international air transit via DHL Express or FedEx Priority.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Delivered Duty Paid (DDP) for United States</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Shipping Charges & Customs Duties</h2>
               <p>
-                All team shipments to the United States operate under DDP terms. All import tariffs, customs clearance paperwork, and border duties are fully managed and absorbed by HAMLO SPORTS factory operations. You will never receive an unexpected customs billing notice.
+                Shipping is <strong>not free</strong> — international air freight charges apply and are calculated transparently on your B2B invoice based on total package weight and destination zip code. Any applicable local import duties or customs tariffs are the buyer&apos;s responsibility unless explicitly arranged in writing on a custom wholesale contract.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. Canadian & International Teams</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. US, Canadian & International Teams</h2>
               <p>
-                We proudly supply teams, clubs, and schools throughout Canada, Europe, Australia, and worldwide via express DHL, FedEx, and UPS tracking. Tracking numbers are emailed instantaneously upon dispatch.
+                We supply teams, clubs, and schools across the United States, Canada, Europe, Australia, and worldwide via tracked DHL and FedEx air courier. Tracking numbers are emailed upon factory dispatch.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Complimentary Rush Production</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Minimum Order & Expedited Production</h2>
               <p>
-                If your tournament or opening game day is approaching sooner than our standard 3-week window, notify our scheduling desk on your quote. When factory capacity allows, we provide expedited rush production at zero additional surcharge.
+                Initial custom team orders require a <strong>15-set minimum</strong> per style. If your tournament or opening game day is approaching sooner than our standard 2–3 week production window, notify our scheduling desk on your quote to check rush line availability (rush fees may apply depending on capacity).
               </p>
             </div>
           </div>

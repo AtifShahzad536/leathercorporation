@@ -330,7 +330,7 @@ export default function RegisterClubPage({
               <strong className="text-xs sm:text-sm font-black uppercase text-white tracking-wide">
                 Priority Shipping
               </strong>
-              <span className="text-[10px] text-white/60 font-medium mt-0.5">Direct DDP Air Express</span>
+              <span className="text-[10px] text-white/60 font-medium mt-0.5">Direct Express Air Freight</span>
             </div>
           </div>
         </div>
@@ -814,7 +814,7 @@ export default function RegisterClubPage({
                       </h2>
                     </div>
                     <p className="text-xs sm:text-sm text-neutral-500 font-light mt-1">
-                      For accurate DDP air freight estimates and club regional tax exemption
+                      For accurate air freight estimates and club regional tax exemption
                     </p>
                   </div>
 

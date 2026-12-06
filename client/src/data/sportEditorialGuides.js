@@ -8,7 +8,7 @@ export const sportPricingData = {
   'ICE HOCKEY': {
     title: 'PRICE PER PLAYER (AS OF OCTOBER 2026)',
     subtitle: 'Factory-direct volume tiers for ice hockey jerseys, shells & practice wear.',
-    note: 'Products can be mixed to reach a price tier, so jerseys, shells and warm-ups on the same order all count toward it. Roller and inline teams order the same jerseys, and goalie cuts cost the same as skater cuts, so your men\'s league sweaters stay at one price across the roster. Canadian teams are welcome. The team pays shipping, and we pay the tariffs and duties.',
+    note: 'Products can be mixed to reach a price tier, so jerseys, shells and warm-ups on the same order all count toward it. Roller and inline teams order the same jerseys, and goalie cuts cost the same as skater cuts. Calculated DHL/FedEx air shipping charges apply; any applicable local import duties are the buyer\'s responsibility.',
     packages: [
       {
         name: 'Game day home or away jersey, two-tone jersey, practice jersey',
@@ -30,6 +30,13 @@ export const sportPricingData = {
         t2: '$42.99',
         t3: '$39.99',
         t4: '$36.99'
+      },
+      {
+        name: 'Complete Ice Hockey Kit (Game Sweater + Hockey Shell)',
+        t1: '$89.99',
+        t2: '$84.99',
+        t3: '$79.99',
+        t4: '$72.99'
       }
     ]
   },
@@ -380,15 +387,15 @@ export const getSportDecorationData = (sport, basePrice = '$49.99') => {
       }
     ],
     explanation1: 'The choice between sublimated and stitched tackle twill comes down to weight, breathability, and aesthetic preference. Sublimated graphics are infused directly into the yarn fibers in a single dye lot, keeping the garment lightweight, ultra-breathable, and permanently resistant to peeling or fading.',
-    explanation2: `HAMLO SPORTS manufactures team uniforms from technical athletic poly knit and moisture-wicking stretch mesh. Your custom order is crafted factory-direct in 2 to 3 weeks after digital proof approval, followed by 3 to 5 days express transit with pre-cleared customs and tracking directly to your door.`
+    explanation2: `HAMLO SPORTS manufactures team uniforms from technical athletic poly knit and moisture-wicking stretch mesh. Your custom order is crafted factory-direct in 2 to 3 weeks after digital proof approval, followed by 3 to 5 business days express air transit (shipping charges & applicable local duties apply).`
   };
 };
 
 export const getPlayoffSchedule = () => [
-  { tournamentDate: 'Spring Season Kickoff & Early Tournaments', approveByDate: 'Approve 33 Days Prior' },
-  { tournamentDate: 'Mid-Season Tournaments & Showcases', approveByDate: 'Approve 33 Days Prior' },
-  { tournamentDate: 'State / National Playoffs & Championships', approveByDate: 'Approve 35 Days Prior' },
-  { tournamentDate: 'Fall League Openers & Late-Season Cups', approveByDate: 'Approve 33 Days Prior' }
+  { tournamentDate: 'Spring Season Kickoff & Early Tournaments', approveByDate: 'Approve 26 Days Prior' },
+  { tournamentDate: 'Mid-Season Tournaments & Showcases', approveByDate: 'Approve 26 Days Prior' },
+  { tournamentDate: 'State / National Playoffs & Championships', approveByDate: 'Approve 28 Days Prior' },
+  { tournamentDate: 'Fall League Openers & Late-Season Cups', approveByDate: 'Approve 26 Days Prior' }
 ];
 
 export const getSportProgramEditorial = (sport) => {
@@ -403,7 +410,7 @@ export const getSportProgramEditorial = (sport) => {
       cutsP1: "Oversized goalie and pad cuts are tailored with expanded arm and chest gussets to fit over body armor at zero additional price premium. HAMLO SPORTS manufactures anatomically graded patterns for men, women, and youth athletes on the same order, ideal for co-ed leagues and competitive girls' athletic programs.",
       cutsP2: "Captain 'C' and alternate 'A' markers are precision-positioned on the chest—available in seamless dye-sublimation or multi-layer tackle twill embroidery. Authentic sewn-in reinforced fight straps (tie-downs) can be included upon request.",
       packagesTitle: 'Practice Sweaters, Pant Shells and Full Kits',
-      packagesP1: 'A turnkey HAMLO SPORTS team kit combines home and away match jerseys, custom dye-sublimated socks, and heavy-duty pants or shells into one coordinated design aesthetic. Single-layer practice sweaters begin at $49.99 (1–24 pieces), while dual-layer reversible practice jerseys offer home/away scrimmages in one garment from $89.99.',
+      packagesP1: 'A turnkey HAMLO SPORTS team kit combines home and away match jerseys, custom dye-sublimated socks, and heavy-duty pants or shells into one coordinated design aesthetic. Single-layer practice sweaters begin at $49.99 (15–24 pieces), while dual-layer reversible practice jerseys offer home/away scrimmages in one garment from $89.99.',
       packagesP2: 'Custom pant shells start at $44.99, shielding breezers in team colors and emblems. Complete your club identity with our winter sideline parkas ($69.99) and moisture-wicking team travel hoodies ($46.99).'
     };
   }
@@ -417,7 +424,7 @@ export const getSportProgramEditorial = (sport) => {
       cutsP1: 'Skill-position, quarterback, and lineman cuts are tailored with elasticized sleeve cuffs and ergonomic torso gussets engineered to contour smoothly over shoulder pads and backplates without excess cloth. HAMLO SPORTS manufactures anatomically graded patterns across youth and adult sizes (YS to 4XL) on the same roster order with zero upcharges.',
       cutsP2: 'Reinforced collar stitching, 4-thread flat-lock seam reinforcement, and optional captain emblems or league patches are precision-positioned in full molecular sublimation or heavy-duty tackle twill.',
       packagesTitle: 'Practice Jerseys, Integrated Pants and Sideline Gear',
-      packagesP1: 'A turnkey HAMLO SPORTS football package pairs home and away game jerseys, integrated football pants, and lightweight practice tops into one coordinated team identity. Single-layer breathable practice jerseys start at $44.99 (1–24 pieces), while reversible practice jerseys provide offense-vs-defense scrimmage splits in one garment.',
+      packagesP1: 'A turnkey HAMLO SPORTS football package pairs home and away game jerseys, integrated football pants, and lightweight practice tops into one coordinated team identity. Single-layer breathable practice jerseys start at $44.99 (15–24 pieces), while reversible practice jerseys provide offense-vs-defense scrimmage splits in one garment.',
       packagesP2: 'Custom football pants start at $46.99 with reinforced pad pockets and tunnel waistband. Complete your program with sideline coach polos ($34.99), sideline windbreakers ($64.99), and moisture-wicking team travel hoodies ($44.99).'
     };
   }
@@ -425,8 +432,8 @@ export const getSportProgramEditorial = (sport) => {
   if (norm === 'BASKETBALL') {
     return {
       youthWord: 'game jerseys',
-      recRoster: 'A 12-player tournament roster ordering custom team jerseys totals $479.88 in the 1–24 tier ($39.99/jersey) with all sublimated graphics, numbers, and team names included.',
-      tackleTwillRecNote: 'Ordering complete uniform sets (Jersey + Shorts) at $74.99 per player brings the team total to $899.88. For club programs ordering 50+ sets across divisions, pricing drops to $69.99/set.',
+      recRoster: 'A 15-player tournament roster ordering custom team jerseys totals $599.85 in the 15–24 tier ($39.99/jersey) with all sublimated graphics, numbers, and team names included.',
+      tackleTwillRecNote: 'Ordering complete uniform sets (Jersey + Shorts) at $74.99 per player brings the team total to $1,124.85. For club programs ordering 50+ sets across divisions, pricing drops to $69.99/set.',
       cutsTitle: "Pro-Motion Armholes & Women's/Youth Patterns",
       cutsP1: 'Pro sleeveless cuts feature tailored armhole openings and wide shoulder profiles engineered for unhindered shooting mechanics, defensive reach, and rebounding freedom. Graded sizing spans youth AAU through adult 4XL with zero size upcharges.',
       cutsP2: 'Breathable poly mesh side vents, reinforced rib-knit necklines, and elasticized waistbands ensure durable shape retention throughout intense tournament schedules.',
@@ -445,7 +452,7 @@ export const getSportProgramEditorial = (sport) => {
       cutsP1: 'Full-button and two-button silhouettes feature raglan sleeve engineering for maximum throwing velocity and batting follow-through without jersey bind. Graded sizing spans youth Little League through adult competitive leagues with zero extended-size fees.',
       cutsP2: 'Reinforced plackets, break-resistant buttons, and double-needle stitching ensure jerseys and custom team script stay pristine through slides, dives, and regular laundering.',
       packagesTitle: 'Dugout Jackets, Reinforced Pants and Full Packages',
-      packagesP1: 'A complete baseball package pairs full-button match jerseys, pro-weight reinforced baseball pants, and stirrup socks into one coordinated design. Sublimated jerseys start from $41.99, while complete uniform packages start from $79.99.',
+      packagesP1: 'A complete baseball package pairs full-button match jerseys, pro-weight reinforced baseball pants, and stirrup socks into one coordinated design. Sublimated jerseys start from $41.99, while complete uniform packages start from $92.99.',
       packagesP2: 'Reinforced baseball pants start at $44.99 with double-layer knees, brass zipper fly, and tunnel belt loops. Complete your dugout gear with custom cage batting jackets ($49.99) and team travel fleece hoodies ($44.99).'
     };
   }
@@ -460,7 +467,7 @@ export const getSportProgramEditorial = (sport) => {
       cutsP2: 'Reinforced flatlock stitching and laser-cut underarm ventilation panels minimize friction and keep players cool across 90 minutes of competitive play.',
       packagesTitle: 'Match Kits, Training Bibs and Sideline Tracksuits',
       packagesP1: 'A turnkey HAMLO SPORTS soccer kit combines home and away match jerseys, matching athletic shorts, and sublimated socks into one unified club aesthetic. Training pinnies and warmups start from $24.99.',
-      packagesP2: 'Complete uniform kits start from $59.99. Complete your academy identity with rain jackets ($54.99), coach sideline tracksuits ($69.99), and custom team backpacks ($38.99).'
+      packagesP2: 'Complete uniform kits start from $79.99. Complete your academy identity with rain jackets ($54.99), coach sideline tracksuits ($69.99), and custom team backpacks ($38.99).'
     };
   }
 
@@ -479,16 +486,22 @@ export const getSportProgramEditorial = (sport) => {
 };
 
 export const getCareInstructions = (sport) => {
-  const s = (sport || 'Ice Hockey').toLowerCase();
+  const s = (sport || 'Athletic').toLowerCase();
+  const isIceHockey = s.includes('hockey') && !s.includes('field');
   return [
     {
       title: 'Post-Game Dry-Out',
       desc: 'Hang the game jersey over a chair or in the gear-bag ventilated section before sealing the bag. A damp jersey trapped in a closed bag overnight cultivates bacteria that no wash fully clears.'
     },
-    {
-      title: 'Rink Residue & Ice-Spray',
-      desc: 'Cold water rinse on the jersey within 24 hours of a game. Rinks and arenas use chlorinated cleaning agents that oxidize fabric fibers if left to set.'
-    },
+    isIceHockey
+      ? {
+          title: 'Rink Residue & Ice-Spray',
+          desc: 'Cold water rinse on the jersey within 24 hours of a game. Rinks and arenas use chlorinated cleaning agents that oxidize fabric fibers if left to set.'
+        }
+      : {
+          title: 'Turf, Clay & Grass Stains',
+          desc: 'Pre-rinse field dirt and turf pellets in cold water within 24 hours of play using an enzyme-based sports wash before machine laundering.'
+        },
     {
       title: 'Blood & Contact Stains',
       desc: 'Cold water rinse within 24 hours, never hot water (hot sets the iron in blood permanently into polyester). Hydrogen peroxide on a cotton swab lifts old stains without bleaching the sublimation underneath.'
@@ -498,17 +511,22 @@ export const getCareInstructions = (sport) => {
       desc: 'Pre-treat the inside collar and yoke with cold water and an enzymatic spray before every wash.'
     },
     {
-      title: 'Reversible Practice Jerseys',
+      title: 'Reversible & Practice Jerseys',
       desc: 'Wash inside-out on cold, gentle cycle, with mild detergent. No bleach, no fabric softener (softener coats wicking fibers and destroys moisture transport).'
     },
     {
-      title: 'Compression Base Layers & Shells',
+      title: 'Compression Base Layers & Bottoms',
       desc: 'Cold water only. Air dry preferred to preserve elastic memory and flat-lock seam tension.'
     },
-    {
-      title: 'Winter Parkas & Outerwear',
-      desc: 'Cold water gentle cycle if machine washable, otherwise spot-clean per the embroidered patch tag instructions.'
-    },
+    isIceHockey
+      ? {
+          title: 'Winter Parkas & Outerwear',
+          desc: 'Cold water gentle cycle if machine washable, otherwise spot-clean per the embroidered patch tag instructions.'
+        }
+      : {
+          title: 'Warmups & Sideline Jackets',
+          desc: 'Zip up all front zippers before washing on cold gentle cycle; hang dry away from direct high heat.'
+        },
     {
       title: 'Team Equipment Bags',
       desc: 'Wipe down the interior weekly with a 50/50 cold water and vinegar solution. Leave the bag unzipped and open between training sessions.'

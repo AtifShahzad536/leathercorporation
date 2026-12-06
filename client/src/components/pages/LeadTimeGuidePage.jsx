@@ -48,7 +48,7 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
             Quick Answer for Coaches & Athletic Directors:
           </strong>
           <p>
-            Standard custom sublimated team uniforms take <strong>2 to 3 weeks in total</strong> from signed design proof to your doorstep. At Hamlo Sports Wear, actual factory production takes <strong>8 to 12 business days</strong>, followed by <strong>3 to 5 business days</strong> of express DHL/FedEx air transit with pre-cleared US customs (DDP).
+            Standard custom sublimated team uniforms take <strong>2 to 3 weeks</strong> in Sialkot factory production from signed design proof, followed by <strong>3 to 5 business days</strong> of express DHL/FedEx air transit (calculated shipping charges &amp; applicable local duties apply).
           </p>
         </div>
 
@@ -92,10 +92,10 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
             <div className="p-4 bg-neutral-50 rounded border border-neutral-200">
               <h3 className="font-black text-base text-[var(--secondary)] mb-1 flex items-center gap-2">
                 <span className="w-6 h-6 rounded-full bg-[var(--secondary)] text-white flex items-center justify-center text-xs">4</span>
-                Stage 4: Quality Inspection, Sorting & Express DDP Air Shipping (3 to 5 Days)
+                Stage 4: Quality Inspection, Sorting &amp; Express Air Shipping (3 to 5 Days)
               </h3>
               <p className="text-xs text-neutral-600">
-                Every jersey is inspected against your roster size sheet for correct spelling, number placement, and seam tensile strength. Kits are individually bagged by player name and shipped via express air with Delivered Duty Paid (DDP) clearance to your doorstep.
+                Every jersey is inspected against your roster size sheet for correct spelling, number placement, and seam tensile strength. Kits are individually bagged by player name and shipped via DHL/FedEx express air freight (shipping charges &amp; applicable local import duties apply).
               </p>
             </div>
           </div>
