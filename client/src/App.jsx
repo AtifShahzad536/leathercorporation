@@ -733,7 +733,6 @@ function MainApp() {
           <GoalkeeperGlovesSection onExplore={() => navigateTo('sports-hub', 'SOCCER')} />
           <ClothingSection onExplore={(productTitle) => navigateTo('inquiry', productTitle)} />
           <SizeChartSection onNavigateInquiry={(productTitle) => navigateTo('inquiry', productTitle)} />
-          <EverythingSection />
           <TextSlider />
           <SustainabilitySection />
           <FootballHistorySlider />
