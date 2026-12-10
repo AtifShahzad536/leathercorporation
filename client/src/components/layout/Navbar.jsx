@@ -125,7 +125,6 @@ const Navbar = ({ onNavigate = () => {} }) => {
   // PRODUCTS removed, STYLES kept in header!
   const navLinks = [
     '3D BUILDER',
-    'REGISTER CLUB',
     'STYLES',
     'EXPLORE',
     'PARTNER WITH US',
@@ -156,7 +155,6 @@ const Navbar = ({ onNavigate = () => {} }) => {
   const getNavLinkHref = (link) => {
     switch (link) {
       case '3D BUILDER': return '/builder/';
-      case 'REGISTER CLUB': return '/register-club/';
       case 'STYLES': return '/styles/';
       case 'EXPLORE': return '/explore/';
       case 'PARTNER WITH US': return '/request-a-quote/';
@@ -170,8 +168,6 @@ const Navbar = ({ onNavigate = () => {} }) => {
   const handleNavLinkClick = (link) => {
     if (link === '3D BUILDER') {
       onNavigate('builder');
-    } else if (link === 'REGISTER CLUB') {
-      onNavigate('register-club');
     } else if (link === 'STYLES') {
       onNavigate('styles');
     } else if (link === 'EXPLORE') {

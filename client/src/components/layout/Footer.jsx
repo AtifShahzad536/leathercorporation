@@ -91,7 +91,6 @@ const footerSections = [
   {
     title: 'Partner With Us',
     links: [
-      { label: 'Register Your Club (VIP Discounts)', href: '/register-club/', page: 'register-club' },
       { label: 'How Team Ordering Works', href: '/start-custom-orders/', page: 'how-to-order' },
       { label: 'Request Free 3D Proof & Quote', href: '/request-a-quote/', page: 'inquiry' },
       { label: 'Contact Sialkot Export Desk', href: '/contact/', page: 'inquiry' },

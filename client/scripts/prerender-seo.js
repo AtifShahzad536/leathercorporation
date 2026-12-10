@@ -209,7 +209,6 @@ function buildSitewideNav() {
           <li><a href="/request-a-quote/">Request Free 3D Proof &amp; Wholesale Quote</a></li>
           <li><a href="/start-custom-orders/">How Team Ordering Works</a></li>
           <li><a href="/sizing-chart/">Youth &amp; Adult Size Charts &amp; Measuring Guide</a></li>
-          <li><a href="/register-club/">Register Your Club for Permanent B2B Tier Discounts</a></li>
           <li><a href="/team-name-generator/">Free Team Name &amp; Mascot Generator</a></li>
           <li><a href="/how-long-do-custom-uniforms-take/">Production Timelines &amp; Delivery Deadlines</a></li>
           <li><a href="/styles/">Sportswear Styles &amp; Performance Cuts</a></li>
@@ -1200,11 +1199,6 @@ const staticPages = [
     path: 'hamco-sports-reviews',
     title: 'Verified Client Reviews & Quality Ratings',
     desc: 'Real customer reviews on fabric durability, stitch strength, sublimation color accuracy, and delivery timelines.'
-  },
-  {
-    path: 'register-club',
-    title: 'Register Your Club for Permanent Volume Discounts',
-    desc: 'Lock in permanent tier-4 factory pricing and dedicated design priority for your multi-team athletic organization.'
   },
   {
     path: 'team-name-generator',

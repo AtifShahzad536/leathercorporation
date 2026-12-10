@@ -37,7 +37,6 @@ const ProductDetailLandingTemplate = lazy(() => import('./components/templates/P
 const LegalPolicyPage = lazy(() => import('./components/pages/LegalPolicyPage'));
 const SizingChartPage = lazy(() => import('./components/pages/SizingChartPage'));
 const ReviewsPage = lazy(() => import('./components/pages/ReviewsPage'));
-const RegisterClubPage = lazy(() => import('./components/pages/RegisterClubPage'));
 const HowToOrderPage = lazy(() => import('./components/pages/HowToOrderPage'));
 const TeamNameGeneratorPage = lazy(() => import('./components/pages/TeamNameGeneratorPage'));
 const PortfolioPage = lazy(() => import('./components/pages/PortfolioPage'));
@@ -281,12 +280,6 @@ function resolveCurrentRoute(pathname = '', hash = '') {
     return result;
   }
 
-  if (routeString.startsWith('register-club') || routeString.startsWith('register-team')) {
-    result.page = 'register-club';
-    result.title = 'Register Your Club for Volume Discounts by HAMLO SPORTS';
-    return result;
-  }
-
   if (routeString.startsWith('start-custom-orders') || routeString.startsWith('how-to-order') || routeString.startsWith('custom-orders')) {
     result.page = 'how-to-order';
     result.title = 'Get a Quote & Start Custom Orders by HAMLO SPORTS';
@@ -486,9 +479,6 @@ function MainApp() {
     } else if (page === 'reviews') {
       window.history.pushState({}, '', '/reviews/');
       document.title = 'Customer Reviews & Testimonials by HAMLO SPORTS';
-    } else if (page === 'register-club') {
-      window.history.pushState({}, '', '/register-club/');
-      document.title = 'Register Your Club for Volume Discounts by HAMLO SPORTS';
     } else if (page === 'how-to-order') {
       window.history.pushState({}, '', '/start-custom-orders/');
       document.title = 'How to Start Custom Orders by HAMLO SPORTS';
@@ -643,12 +633,6 @@ function MainApp() {
 
         {currentPage === 'reviews' && (
           <ReviewsPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'register-club' && (
-          <RegisterClubPage
             onNavigateInquiry={(p) => navigateTo('inquiry', p)}
           />
         )}

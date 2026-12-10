@@ -29,7 +29,6 @@ const secondaryCategories = [
 const designAndOrderTools = [
   { name: '3D Interactive Uniform Builder', slug: 'builder' },
   { name: 'Request Free 3D Proof & Quote', slug: 'request-a-quote' },
-  { name: 'Register Club for VIP Discounts', slug: 'register-club' },
   { name: 'How Team Ordering Works', slug: 'start-custom-orders' },
   { name: 'Youth & Adult Sizing Chart Guide', slug: 'sizing-chart' },
   { name: 'Sportswear Styles & Apparel Cuts', slug: 'styles' },
