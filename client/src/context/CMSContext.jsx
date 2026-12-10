@@ -32,8 +32,8 @@ export const CMSProvider = ({ children }) => {
       badge: 'CUSTOM SPORTSWEAR & ATHLETIC UNIFORMS MANUFACTURER',
       title: 'PRO-GRADE DYE-SUBLIMATED UNIFORMS & TEAM APPAREL FACTORY DIRECT',
       buttonText: 'Explore 2026 Sports Uniforms Collection',
-      videoUrl: '/leaderheros.mp4',
-      posterImage: 'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=70&w=960&auto=format&fit=crop',
+      videoUrl: '/herovideo.mp4',
+      posterImage: '/hamlo-athletes-lineup.png',
     },
     ticker: {
       items: [

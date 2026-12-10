@@ -44,25 +44,30 @@ export default function SportsCategoryHubPage({
     const norm = (activeSport || 'BASEBALL').toUpperCase();
     
     if (dbProducts && dbProducts.length > 0) {
-      return dbProducts.map(p => ({
-        id: p._id || p.id,
-        name: p.name,
-        slug: p.slug,
-        sport: p.sport || norm,
-        category: p.category || norm,
-        categorySlug: p.categorySlug || `custom-${norm.toLowerCase().replace(/\s+/g, '-')}-uniforms`,
-        price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$44.99'),
-        rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 44.99,
-        tierPrices: p.tierPrices,
-        volumeTiers: p.volumeTiers,
-        image: p.images?.[0]?.url || p.images?.[0] || p.image,
-        images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image],
-        badge: p.badge || (p.isBestseller ? 'TOP SELLER' : p.isNew ? 'NEW ARRIVAL' : 'PRO FIT'),
-        fabric: p.fabric || '100% Moisture-Wicking Poly Interlock',
-        desc: p.description || `${p.name} factory direct manufactured in Sialkot, Pakistan.`,
-        sizes: p.sizes || ['YXS', 'YS', 'YM', 'YL', 'YXL', 'AS', 'AM', 'AL', 'AXL', '2XL', '3XL'],
-        colors: p.colors || ['Custom Team Colors']
-      }));
+      return dbProducts.map(p => {
+        const catMatch = fullCatalog296.find(c => c.slug === p.slug);
+        const resolvedPrice = catMatch ? catMatch.price : p.price;
+        const isQuote = catMatch ? Boolean(catMatch.quoteOnly) : false;
+        return {
+          id: p._id || p.id,
+          name: p.name,
+          slug: p.slug,
+          sport: p.sport || norm,
+          category: p.category || norm,
+          categorySlug: p.categorySlug || `custom-${norm.toLowerCase().replace(/\s+/g, '-')}-uniforms`,
+          price: isQuote ? 'Quote' : (typeof resolvedPrice === 'number' ? resolvedPrice : parseFloat(String(resolvedPrice).replace(/[^0-9.]/g, '')) || 11.66),
+          quoteOnly: isQuote,
+          tierPrices: catMatch?.tierPrices || p.tierPrices,
+          volumeTiers: catMatch?.volumeTiers || p.volumeTiers,
+          image: p.images?.[0]?.url || p.images?.[0] || p.image,
+          images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image],
+          badge: p.badge || (p.isBestseller ? 'TOP SELLER' : p.isNew ? 'NEW ARRIVAL' : 'PRO FIT'),
+          fabric: p.fabric || '100% Moisture-Wicking Poly Interlock',
+          desc: p.description || `${p.name} factory direct manufactured in Sialkot, Pakistan.`,
+          sizes: p.sizes || ['YXS', 'YS', 'YM', 'YL', 'YXL', 'AS', 'AM', 'AL', 'AXL', '2XL', '3XL'],
+          colors: p.colors || ['Custom Team Colors']
+        };
+      });
     }
 
     return fullCatalog296.filter(p => {
@@ -822,7 +827,9 @@ export default function SportsCategoryHubPage({
                   <p className="text-[10px] text-neutral-500 mb-2 line-clamp-1">{item.desc || item.fabric || 'Reinforced Athletic Fit'}</p>
                 </div>
                 <div className="flex items-center justify-between pt-2 border-t border-neutral-100">
-                  <span className="text-xs font-black text-[var(--secondary)]">{item.price}</span>
+                  <span className="text-xs font-black text-[var(--secondary)]">
+                    {item.quoteOnly || item.price === 'Quote' ? 'Quote on Request' : `From $${Number(String(item.price).replace(/[^0-9.]/g, '')).toFixed(2)}`}
+                  </span>
                   <button 
                     onClick={(e) => { e.stopPropagation(); onSelectProduct(item); }} 
                     className="text-[9px] font-bold text-[var(--accent)] uppercase hover:underline"
@@ -859,7 +866,9 @@ export default function SportsCategoryHubPage({
                   {item.name}
                 </h4>
                 <div className="flex items-center justify-between pt-2 border-t border-neutral-100">
-                  <span className="text-xs font-black text-[var(--secondary)]">{item.price}</span>
+                  <span className="text-xs font-black text-[var(--secondary)]">
+                    {item.quoteOnly || item.price === 'Quote' ? 'Quote on Request' : `From $${Number(String(item.price).replace(/[^0-9.]/g, '')).toFixed(2)}`}
+                  </span>
                   <button 
                     onClick={(e) => { e.stopPropagation(); onSelectProduct(item); }} 
                     className="text-[9px] font-bold text-[var(--accent)] uppercase hover:underline"
@@ -896,7 +905,9 @@ export default function SportsCategoryHubPage({
                   {item.name}
                 </h4>
                 <div className="flex items-center justify-between pt-2 border-t border-neutral-100">
-                  <span className="text-xs font-black text-[var(--secondary)]">{item.price}</span>
+                  <span className="text-xs font-black text-[var(--secondary)]">
+                    {item.quoteOnly || item.price === 'Quote' ? 'Quote on Request' : `From $${Number(String(item.price).replace(/[^0-9.]/g, '')).toFixed(2)}`}
+                  </span>
                   <button 
                     onClick={(e) => { e.stopPropagation(); onSelectProduct(item); }} 
                     className="text-[9px] font-bold text-[var(--accent)] uppercase hover:underline"

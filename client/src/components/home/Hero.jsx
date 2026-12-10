@@ -22,9 +22,11 @@ const Hero = ({ onExplore = () => {} }) => {
       <img
         src={desktopPoster}
         alt="HAMLO SPORTS Pro-Grade Athletic Uniforms & Teamwear"
+        width="1920"
+        height="1080"
         fetchPriority="high"
         loading="eager"
-        decoding="async"
+        decoding="sync"
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
       />
 

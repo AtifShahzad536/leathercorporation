@@ -56,21 +56,19 @@
   <link rel="agent-resource-discovery" href="/.well-known/ard.json" />
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
 
-  <!-- High-Priority Responsive LCP Image Preload (Resolves 5.7s Mobile LCP & Saves 1,090 KiB Payload) -->
-  <link rel="preload" as="image"
-    href="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=70&w=720&auto=format&fit=crop"
-    fetchpriority="high" media="(max-width: 768px)">
-  <link rel="preload" as="image"
-    href="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=70&w=960&auto=format&fit=crop"
-    fetchpriority="high" media="(min-width: 769px)">
+  <!-- High-Priority Self-Hosted LCP Hero Image Preload -->
+  <link rel="preload" as="image" href="/hamlo-athletes-lineup.png" fetchpriority="high">
 
-  <!-- Preconnect & Asynchronous Non-Render-Blocking Google Fonts (Saves 750ms Mobile FCP/LCP Delay) -->
+  <!-- Preconnect & Synchronous Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
   <style>
     :root { --primary: #FAF9F6; --secondary: #1E1B6E; --accent: #F26522; }
+    *, *::before, *::after { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; background-color: #FAF9F6; color: #1E1B6E; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    header, nav { background-color: #ffffff; color: #1E1B6E; }
+    main > section:first-child { background-color: #1E1B6E; min-height: 260px; }
     .prerendered-content { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
   </style>
 

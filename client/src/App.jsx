@@ -488,7 +488,18 @@ function MainApp() {
     <div className={`flex flex-col bg-[var(--primary)] ${currentPage === 'builder' ? 'h-screen overflow-hidden' : 'min-h-screen'}`}>
       <Navbar onNavigate={navigateTo} />
 
-      <Suspense fallback={null}>
+      <Suspense
+        fallback={
+          <div className="flex-1 w-full bg-[var(--primary)]">
+            <div className="w-full h-44 sm:h-56 bg-[var(--secondary)] animate-pulse" />
+            <div className="w-[96%] max-w-[1800px] mx-auto py-10 grid grid-cols-2 md:grid-cols-4 gap-5">
+              {[0, 1, 2, 3].map((i) => (
+                <div key={i} className="h-64 bg-neutral-200/80 rounded-[4px] animate-pulse" />
+              ))}
+            </div>
+          </div>
+        }
+      >
         <Routes>
           <Route
             path="/"

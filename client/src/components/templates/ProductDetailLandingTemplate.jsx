@@ -149,17 +149,25 @@ export default function ProductDetailLandingTemplate({
   // Master product list for current sport
   const sportProducts = useMemo(() => {
     if (dbProducts && dbProducts.length > 0) {
-      return dbProducts.map(p => ({
-        id: p._id || p.id,
-        name: p.name,
-        slug: p.slug,
-        sport: p.sport || normSport,
-        category: p.category || normSport,
-        price: typeof p.price === 'number' ? `$${p.price.toFixed(2)}` : (p.price || '$41.99'),
-        rawPrice: typeof p.price === 'number' ? p.price : parseFloat(String(p.price).replace(/[^0-9.]/g, '')) || 41.99,
-        image: p.images?.[0]?.url || p.images?.[0] || p.image,
-        images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image]
-      })).filter(p => p.image);
+      return dbProducts.map(p => {
+        const catMatch = fullCatalog296.find(c => c.slug === p.slug);
+        const resolvedPrice = catMatch ? catMatch.price : p.price;
+        const isQuote = catMatch ? Boolean(catMatch.quoteOnly) : false;
+        return {
+          id: p._id || p.id,
+          name: p.name,
+          slug: p.slug,
+          sport: p.sport || normSport,
+          category: p.category || normSport,
+          price: isQuote ? 'Quote' : (typeof resolvedPrice === 'number' ? `$${resolvedPrice.toFixed(2)}` : (resolvedPrice || '$11.66')),
+          quoteOnly: isQuote,
+          tierPrices: catMatch?.tierPrices || p.tierPrices,
+          volumeTiers: catMatch?.volumeTiers || p.volumeTiers,
+          rawPrice: isQuote ? 0 : (typeof resolvedPrice === 'number' ? resolvedPrice : parseFloat(String(resolvedPrice).replace(/[^0-9.]/g, '')) || 11.66),
+          image: p.images?.[0]?.url || p.images?.[0] || p.image,
+          images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image]
+        };
+      }).filter(p => p.image);
     }
 
     return fullCatalog296.filter(p => {
