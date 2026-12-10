@@ -158,7 +158,7 @@ export default function CartDrawer({ onNavigateInquiry = () => {}, onContinueSho
               {/* Highlight */}
               <div className="flex items-center gap-2 p-2 bg-emerald-50 text-emerald-800 text-[10.5px] font-semibold rounded-[3px]">
                 <Sparkles size={14} className="text-emerald-600 flex-shrink-0" />
-                <span>Free 12-Hour 3D Digital Mockup with Custom Colors & Logos</span>
+                <span>Free 24-48 hour 3D Digital Mockup with Custom Colors & Logos</span>
               </div>
 
               {/* Action 1: Send on WhatsApp */}

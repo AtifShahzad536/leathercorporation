@@ -1,38 +1,30 @@
 import React from 'react';
-import { Clock, Award, Users, CheckCircle, Shield, Truck, RefreshCw, Factory } from 'lucide-react';
+import { Clock, Award, CheckCircle, Shield, Truck, RefreshCw, Factory } from 'lucide-react';
 
 export default function TrustBar() {
-  const points = [
-    { icon: Clock, title: '12-Hour 3D Mockup', sub: 'Free digital proof' },
-    { icon: Factory, title: 'Sialkot Factory Direct', sub: 'Since 2011 • 15 Sports' },
-    { icon: Users, title: '35+ Countries', sub: 'Teams & schools served' },
-    { icon: CheckCircle, title: '15-Set Team MOQ', sub: 'Re-orders supported' },
-    { icon: Truck, title: '3–5 Day Express Air', sub: 'DHL / FedEx (rates apply)' },
-    { icon: RefreshCw, title: 'Free Remake Policy', sub: 'If we make an error' },
-    { icon: Shield, title: 'OEKO-TEX Inks', sub: 'Non-toxic, vivid' }
+  const trustItems = [
+    { icon: Clock, text: 'Free 24-48h Digital Mockups' },
+    { icon: CheckCircle, text: 'No Minimum Order (1 Piece+)' },
+    { icon: Factory, text: '10-Day Sample / 15-25d Bulk' },
+    { icon: Truck, text: 'Free Express Shipping & Duty' },
+    { icon: Award, text: '4-7 Day DHL / FedEx / UPS' },
+    { icon: Shield, text: '50% Deposit / 50% Dispatch' },
+    { icon: RefreshCw, text: '30-Day Quote Validity' },
   ];
 
   return (
-    <section className="w-full bg-[var(--secondary)] border-y border-white/10 py-6 sm:py-8 text-white">
-      <div className="w-[96%] max-w-[1800px] mx-auto">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4 sm:gap-6 text-center">
-          {points.map((p, idx) => {
-            const Icon = p.icon;
-            return (
-              <div key={idx} className="flex flex-col items-center">
-                <Icon size={20} className="text-[var(--accent)] mb-2" />
-                <span className="text-[11px] font-black uppercase tracking-wider text-white">
-                  {p.title}
-                </span>
-                <span className="text-[9px] text-white/60 font-light mt-0.5">
-                  {p.sub}
-                </span>
-              </div>
-            );
-          })}
-        </div>
+    <div className="w-full bg-neutral-100 border-y border-neutral-200 py-3 overflow-hidden">
+      <div className="w-[96%] max-w-[1800px] mx-auto flex flex-wrap items-center justify-center lg:justify-between gap-4 sm:gap-6">
+        {trustItems.map((item, idx) => {
+          const Icon = item.icon;
+          return (
+            <div key={idx} className="flex items-center gap-2 text-xs font-semibold text-[var(--secondary)]/85 whitespace-nowrap">
+              <Icon size={15} className="text-[var(--accent)] flex-shrink-0" />
+              <span>{item.text}</span>
+            </div>
+          );
+        })}
       </div>
-    </section>
+    </div>
   );
 }
-

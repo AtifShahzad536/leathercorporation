@@ -12,7 +12,7 @@ export default function HowToOrderPage({ onNavigateInquiry = () => {} }) {
     },
     {
       num: '02',
-      title: 'Get Free 3D Proofs Within 12 Hours',
+      title: 'Get Free 3D Proofs Within 24-48 hours',
       desc: 'Our in-house design artists generate a multi-angle 3D digital mockup showing front, back, and detail closeups in your exact pantone shades.',
       badge: 'Zero Obligation'
     },
@@ -26,7 +26,7 @@ export default function HowToOrderPage({ onNavigateInquiry = () => {} }) {
       num: '04',
       title: 'Factory-Direct Sialkot Production',
       desc: 'Your uniforms enter dye-sublimation, computerized cutting, and heavy-duty 4-thread coverstitching in our own export facility in Sialkot, Pakistan.',
-      badge: '2 to 3 Weeks'
+      badge: '15 to 25 days bulk (10-day sample)'
     },
     {
       num: '05',

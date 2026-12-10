@@ -133,31 +133,29 @@ export default function SportsCategoryHubPage({
   const careInstructions = useMemo(() => getCareInstructions(activeSport), [activeSport]);
   const programEditorial = useMemo(() => getSportProgramEditorial(activeSport), [activeSport]);
 
-  const [calcQty, setCalcQty] = useState(15);
+  const [calcQty, setCalcQty] = useState(1);
   const [calcProductType, setCalcProductType] = useState('set');
+  const parseTier = (val, fallback) => parseFloat(String(val || fallback).replace(/[^0-9.]/g, '')) || fallback;
   const getCalcRate = () => {
     const pkg1 = sportPricing.packages[0];
-    const pkgSet = sportPricing.packages[sportPricing.packages.length - 1];
+    const pkgSet = sportPricing.packages.find(p => p.name.toLowerCase().includes('set')) || sportPricing.packages[1] || pkg1;
+    const activePkg = calcProductType === 'set' ? pkgSet : pkg1;
 
-    if (calcProductType === 'set') {
-      const u1 = parseFloat(pkgSet.t1.replace('$', '')) || 79.99;
-      const u2 = parseFloat(pkgSet.t2.replace('$', '')) || 74.99;
-      const u3 = parseFloat(pkgSet.t3.replace('$', '')) || 72.99;
-      const u4 = parseFloat(pkgSet.t4.replace('$', '')) || 69.99;
-      if (calcQty >= 101) return { unit: u4, total: (calcQty * u4).toFixed(2) };
-      if (calcQty >= 51) return { unit: u3, total: (calcQty * u3).toFixed(2) };
-      if (calcQty >= 25) return { unit: u2, total: (calcQty * u2).toFixed(2) };
-      return { unit: u1, total: (calcQty * u1).toFixed(2) };
-    } else {
-      const u1 = parseFloat(pkg1.t1.replace('$', '')) || 49.99;
-      const u2 = parseFloat(pkg1.t2.replace('$', '')) || 44.99;
-      const u3 = parseFloat(pkg1.t3.replace('$', '')) || 42.99;
-      const u4 = parseFloat(pkg1.t4.replace('$', '')) || 39.99;
-      if (calcQty >= 101) return { unit: u4, total: (calcQty * u4).toFixed(2) };
-      if (calcQty >= 51) return { unit: u3, total: (calcQty * u3).toFixed(2) };
-      if (calcQty >= 25) return { unit: u2, total: (calcQty * u2).toFixed(2) };
-      return { unit: u1, total: (calcQty * u1).toFixed(2) };
-    }
+    const u1 = parseTier(activePkg.t1, 19.36);
+    const u2 = parseTier(activePkg.t2, 17.64);
+    const u3 = parseTier(activePkg.t3, 16.00);
+    const u4 = parseTier(activePkg.t4, 15.20);
+    const u5 = parseTier(activePkg.t5, 13.00);
+    const u6 = parseTier(activePkg.t6, 11.66);
+
+    let unit = u1;
+    if (calcQty >= 501) unit = u6;
+    else if (calcQty >= 201) unit = u5;
+    else if (calcQty >= 101) unit = u4;
+    else if (calcQty >= 51) unit = u3;
+    else if (calcQty >= 21) unit = u2;
+
+    return { unit: unit.toFixed(2), total: (calcQty * unit).toFixed(2) };
   };
   const calcRate = getCalcRate();
 
@@ -165,23 +163,23 @@ export default function SportsCategoryHubPage({
   const getApprovalCutoff = () => {
     if (!gameDate) return null;
     const d = new Date(gameDate);
-    d.setDate(d.getDate() - 26);
+    d.setDate(d.getDate() - 30);
     return d.toDateString();
   };
 
   // 5. Expandable FAQs (Section 12)
   const [openFaq, setOpenFaq] = useState(null);
-  const firstJerseyPkg = sportPricing.packages[0] || { t1: '$41.99', t4: '$29.99' };
-  const completeSetPkg = sportPricing.packages[sportPricing.packages.length - 1] || { t1: '$79.99', t4: '$64.99' };
+  const firstJerseyPkg = sportPricing.packages[0] || { t1: '$19.36', t6: '$11.66' };
+  const completeSetPkg = sportPricing.packages.find(p => p.name.toLowerCase().includes('set')) || sportPricing.packages[1] || firstJerseyPkg;
   const faqs = [
-    { q: `HOW MUCH DOES EACH ${activeSport} JERSEY COST PER PLAYER?`, a: `Game jerseys start at ${firstJerseyPkg.t1} (15-24 tier), down to ${firstJerseyPkg.t4} at 101+ quantities. Complete sets range from ${completeSetPkg.t1} down to ${completeSetPkg.t4}. Sublimated player names, numbers, and team logos are included.` },
-    { q: `IS THERE A MINIMUM ORDER QUANTITY (MOQ)?`, a: `Yes, our standard minimum order quantity is 15 sets per design for initial team orders. Once your design is on file, single replacement jerseys and mid-season roster additions are supported at your locked-in team tier.` },
-    { q: `HOW LONG DOES AN ORDER TAKE TO DELIVER?`, a: `Free 3D digital mockups are ready within 12 business hours. Once you approve your artwork and size breakdown, standard factory production is 2 to 3 weeks, followed by 3 to 5 business days for express DHL/FedEx air shipping (shipping charges apply).` },
-    { q: `CAN YOU RUSH OUR ORDER FOR AN UPCOMING TOURNAMENT?`, a: `Yes! When factory capacity allows, we offer priority rush production (rush fees may apply). Let us know your tournament date and our scheduling desk will confirm availability.` },
-    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our export manufacturing facility in Sialkot, Pakistan: serving teams across 35+ countries since 2011.` },
-    { q: `WILL THE UNIFORMS LOOK LIKE WHAT I PICTURED?`, a: `Yes. We produce multi-angle 3D digital mockups before cutting or printing. Nothing enters production until you give written approval.` },
-    { q: `WHAT IF SOMETHING IS WRONG WITH OUR ORDER?`, a: `Our Free Remake Guarantee covers you. If there is any spelling error, incorrect number, wrong size, or factory defect, report it within 30 days and we will remake and ship the replacements free of charge.` },
-    { q: `DO YOU ACCEPT SCHOOL PURCHASE ORDERS (POs)?`, a: `Yes. We work with high schools, booster clubs, universities, and club associations. We accept official Purchase Orders with Net 30 terms.` }
+    { q: `HOW MUCH DOES EACH ${activeSport} ITEM COST?`, a: `Prices start at ${firstJerseyPkg.t1} (1-20 pieces) down to ${firstJerseyPkg.t6} (501-1000 pieces), with sets from ${completeSetPkg.t1} down to ${completeSetPkg.t6}. All prices are all-inclusive: fabric, cut & sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty.` },
+    { q: `IS THERE A MINIMUM ORDER QUANTITY (MOQ)?`, a: `No minimum order. You can order one single piece at the 1-20 price if that is all you need, and reorders also have no minimum.` },
+    { q: `HOW LONG DO SAMPLES, PRODUCTION, AND SHIPPING TAKE?`, a: `Free digital mockups are ready within 24-48 hours with unlimited revisions. Samples take 10 days (charged at the 1-20 price and credited in full against your bulk order). Bulk production takes 15-25 days after mockup approval, followed by free 4-7 day express shipping via DHL, FedEx, or UPS to 50+ countries (duty paid).` },
+    { q: `WHAT ARE YOUR PAYMENT AND QUOTE TERMS?`, a: `50% deposit and 50% before dispatch. Orders under $500 are paid in full upfront. Quotes are valid for 30 days, with zero design, setup, or labelling fees.` },
+    { q: `WHERE ARE YOUR UNIFORMS MANUFACTURED?`, a: `Direct from our export manufacturing facility in Sialkot, Pakistan, serving teams and clubs across 50+ countries.` },
+    { q: `WILL THE UNIFORMS LOOK LIKE WHAT I PICTURED?`, a: `Yes. We provide a free digital mockup within 24-48 hours with unlimited revisions. Nothing enters production until you give written approval.` },
+    { q: `WHAT IF SOMETHING IS WRONG WITH OUR ORDER?`, a: `Our Free Remake Guarantee covers you. If there is any spelling error, incorrect number, wrong size, or factory defect, report it within 30 days and we will remake and ship replacements free of charge.` },
+    { q: `ARE IMPORT DUTIES OR FREIGHT BILLED SEPARATELY?`, a: `No. Every price includes free express shipping and import duty with no surprise bill on delivery.` }
   ];
 
   // 6. Quote Form State (Section 14)
@@ -223,7 +221,7 @@ export default function SportsCategoryHubPage({
     <>
       <SEO
         title={`Custom ${activeSport} Uniforms by HAMLO SPORTS`}
-        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. 15-set team MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit.`}
+        description={`Factory-direct custom ${activeSport.toLowerCase()} uniforms and sublimated team apparel manufactured in Sialkot, Pakistan. No Minimum Order, 24-48 hour 3D mockups, 15-25 days bulk production (10-day sample), 3-5 day air transit.`}
         canonical={canonicalUrl}
         keywords={`custom ${activeSport.toLowerCase()} uniforms, custom ${activeSport.toLowerCase()} jerseys, sublimated ${activeSport.toLowerCase()} uniforms, team sportswear manufacturer Sialkot`}
         ogImage={sportProducts[0]?.image || '/hamlo-athletes-lineup.png'}
@@ -235,7 +233,7 @@ export default function SportsCategoryHubPage({
         <div className="w-[96%] max-w-[1800px] mx-auto text-center flex flex-col items-center">
           
           <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[var(--accent)] mb-3">
-            <span>15-SET TEAM MOQ • SIALKOT FACTORY DIRECT</span>
+            <span>NO MINIMUM ORDER • FREE EXPRESS DUTY-PAID SHIPPING</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-white mb-3 leading-tight">
@@ -243,22 +241,22 @@ export default function SportsCategoryHubPage({
           </h1>
 
           <p className="text-base sm:text-xl font-bold text-white/90 max-w-2xl mb-3">
-            15-set minimum order. {activeSport} jerseys ready for your opening game.
+            No minimum order. Order one piece if that is all you need.
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Jerseys and complete team sets for school, travel, and tournament leagues. Ready 2 to 3 weeks after you approve your free design proof. Custom {activeSport.toLowerCase()} jerseys starting from <strong>{firstJerseyPkg.t1}</strong> (15-24 tier) or <strong>{firstJerseyPkg.t4}</strong> (101+) with sublimated names, numbers, and team logos included.
+            All-inclusive pricing covering fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping (4-7 days), and import duty. Starting from <strong>{firstJerseyPkg.t6}</strong> (501-1000) or <strong>{firstJerseyPkg.t1}</strong> (1-20).
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Free mockup within 12 hours
+              <Check size={14} className="text-[var(--accent)]" /> Free mockup in 24-48h (unlimited revisions)
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Mix items to reach your volume tier
+              <Check size={14} className="text-[var(--accent)]" /> 10-day sample credited to bulk order
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> Express 3-5 day air freight (rates apply)
+              <Check size={14} className="text-[var(--accent)]" /> Free express 4-7 day duty-paid shipping
             </span>
           </div>
 
@@ -325,10 +323,12 @@ export default function SportsCategoryHubPage({
                 <div className="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
                   <div>
                     <span className="text-[9px] uppercase tracking-wider text-neutral-400 font-bold block leading-none mb-1">
-                      Starting at
+                      {cut.quoteOnly || cut.price === 'Quote' ? 'Custom Quote' : 'From (501-1000)'}
                     </span>
                     <strong className="text-base sm:text-lg font-black text-[var(--secondary)] leading-none block">
-                      {cut.price}
+                      {cut.quoteOnly || cut.price === 'Quote'
+                        ? 'Quote on Request'
+                        : `From $${Number(String(cut.price).replace(/[^0-9.]/g, '')).toFixed(2)}`}
                     </strong>
                   </div>
 
@@ -364,21 +364,25 @@ export default function SportsCategoryHubPage({
           <table className="w-full text-left border-collapse text-xs sm:text-sm">
             <thead>
               <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
-                <th className="py-4 px-6 w-2/5">PRODUCT</th>
-                <th className="py-4 px-4">15 TO 24</th>
-                <th className="py-4 px-4">25 TO 50</th>
-                <th className="py-4 px-4">51 TO 100</th>
-                <th className="py-4 px-4 bg-[var(--accent)] text-white font-black">101+</th>
+                <th className="py-4 px-5 w-1/3">PRODUCT</th>
+                <th className="py-4 px-3">1-20</th>
+                <th className="py-4 px-3">21-50</th>
+                <th className="py-4 px-3">51-100</th>
+                <th className="py-4 px-3">101-200</th>
+                <th className="py-4 px-3">201-500</th>
+                <th className="py-4 px-3 bg-[var(--accent)] text-white font-black">501-1000</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--secondary)]/10 font-medium">
               {sportPricing.packages.map((pkg, pIdx) => (
                 <tr key={pIdx} className={pIdx % 2 === 1 ? 'hover:bg-neutral-50 bg-neutral-50/50' : 'hover:bg-neutral-50'}>
-                  <td className="py-4 px-6 font-bold text-[var(--secondary)]">{pkg.name}</td>
-                  <td className="py-4 px-4">{pkg.t1}</td>
-                  <td className="py-4 px-4">{pkg.t2}</td>
-                  <td className="py-4 px-4">{pkg.t3}</td>
-                  <td className="py-4 px-4 font-bold text-[var(--accent)]">{pkg.t4}</td>
+                  <td className="py-4 px-5 font-bold text-[var(--secondary)]">{pkg.name}</td>
+                  <td className="py-4 px-3">{pkg.t1}</td>
+                  <td className="py-4 px-3">{pkg.t2}</td>
+                  <td className="py-4 px-3">{pkg.t3}</td>
+                  <td className="py-4 px-3">{pkg.t4}</td>
+                  <td className="py-4 px-3">{pkg.t5}</td>
+                  <td className="py-4 px-3 font-bold text-[var(--accent)]">{pkg.t6}</td>
                 </tr>
               ))}
             </tbody>
@@ -473,22 +477,22 @@ export default function SportsCategoryHubPage({
 
                 <div>
                   <label className="block text-[11px] font-bold uppercase text-neutral-600 mb-1">
-                    Roster Count: ({calcQty} players)
+                    Quantity: ({calcQty} {calcQty === 1 ? 'piece' : 'pieces'})
                   </label>
                   <input
                     type="range"
-                    min="15"
-                    max="150"
+                    min="1"
+                    max="600"
                     step="1"
                     value={calcQty}
                     onChange={(e) => setCalcQty(Number(e.target.value))}
                     className="w-full accent-[var(--accent)] cursor-pointer"
                   />
                   <div className="flex justify-between text-[10px] text-neutral-400 mt-1">
-                    <span>15 Min</span>
-                    <span>50</span>
-                    <span>100</span>
-                    <span>150+</span>
+                    <span>1 (No Min)</span>
+                    <span>51</span>
+                    <span>201</span>
+                    <span>501-1000</span>
                   </div>
                 </div>
               </div>
@@ -542,7 +546,7 @@ export default function SportsCategoryHubPage({
             </div>
 
             <div className="pt-4 border-t border-neutral-100 flex items-center justify-between text-xs">
-              <span className="text-neutral-500 font-medium">12-Hour 3D mockups.</span>
+              <span className="text-neutral-500 font-medium">24-48 hour 3D mockups.</span>
               <a
                 href="#quote-form"
                 className="text-[var(--accent)] font-bold uppercase tracking-wider hover:underline"
@@ -589,7 +593,7 @@ export default function SportsCategoryHubPage({
                 Varsity and JV athletic programs can bundle primary home kits, road away jerseys, training pullovers, and sideline warmups onto a single HAMLO SPORTS order so all rosters maximize bulk pricing together. We gladly accept official school district and booster club Purchase Orders (POs) with standard Net 30 terms.
               </p>
               <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
-                A standard high school program package includes home and away match jerseys, sublimated socks, and reversible scrimmage tops for daily practice. Submit your official school pantone colors and vector crest, and our design team will render high-definition 3D proofs within 12 hours.
+                A standard high school program package includes home and away match jerseys, sublimated socks, and reversible scrimmage tops for daily practice. Submit your official school pantone colors and vector crest, and our design team will render high-definition 3D proofs within 24-48 hours.
               </p>
             </div>
           </div>
@@ -650,7 +654,7 @@ export default function SportsCategoryHubPage({
               </h3>
             </div>
             <p className="text-xs text-white/70 max-w-md">
-              Approve your design with HAMLO SPORTS at least 33 days before your tournament or playoff date. Standard production takes 2 to 3 weeks, express air shipping takes 3 to 5 days, keeping a week margin for late roster additions.
+              Approve your design with HAMLO SPORTS at least 33 days before your tournament or playoff date. Standard production takes 15 to 25 days bulk (10-day sample), express air shipping takes 3 to 5 days, keeping a week margin for late roster additions.
             </p>
           </div>
 
@@ -700,7 +704,7 @@ export default function SportsCategoryHubPage({
             <div className="space-y-3 text-xs sm:text-sm text-neutral-600 leading-relaxed">
               <div className="flex items-start gap-2.5">
                 <Check size={16} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                <span><strong>Nothing is made until you approve it:</strong> A free 3D digital proof within 12 hours and unlimited changes. If we make a mistake, report it within 30 days of delivery and we remake it free.</span>
+                <span><strong>Nothing is made until you approve it:</strong> A free 3D digital proof within 24-48 hours and unlimited changes. If we make a mistake, report it within 30 days of delivery and we remake it free.</span>
               </div>
               <div className="flex items-start gap-2.5">
                 <Check size={16} className="text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -951,7 +955,7 @@ export default function SportsCategoryHubPage({
           </div>
           <div className="bg-white p-4 rounded-[3px] border border-[var(--secondary)]/10 text-center shadow-xs">
             <Clock size={20} className="text-[var(--accent)] mx-auto mb-1.5" />
-            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">Free 12-Hour</strong>
+            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">Free 24-48 hour</strong>
             <span className="text-[10px] text-neutral-500 uppercase font-semibold">Design Mockups</span>
           </div>
           <div className="bg-white p-4 rounded-[3px] border border-[var(--secondary)]/10 text-center shadow-xs">
@@ -961,7 +965,7 @@ export default function SportsCategoryHubPage({
           </div>
           <div className="bg-white p-4 rounded-[3px] border border-[var(--secondary)]/10 text-center shadow-xs">
             <Award size={20} className="text-[var(--accent)] mx-auto mb-1.5" />
-            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">15-Set Minimum</strong>
+            <strong className="text-xs font-black uppercase text-[var(--secondary)] block">No minimum order</strong>
             <span className="text-[10px] text-neutral-500 uppercase font-semibold">Team Order (MOQ)</span>
           </div>
         </div>
@@ -977,13 +981,13 @@ export default function SportsCategoryHubPage({
             <tbody className="divide-y divide-neutral-100">
               <tr className="bg-neutral-50/50">
                 <td className="py-3 px-4 font-bold text-[var(--secondary)] w-1/3">Price Per Player</td>
-                <td className="py-3 px-4 text-neutral-700">Jerseys from {sportPricing.packages[0].t1} (15-24) down to {sportPricing.packages[0].t4} (101+). Names, numbers, and logos included.</td>
+                <td className="py-3 px-4 text-neutral-700">Jerseys from {sportPricing.packages[0].t1} (1-20) down to {sportPricing.packages[0].t4} (101+). Names, numbers, and logos included.</td>
               </tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Minimum Order</td><td className="py-3 px-4 text-neutral-700">15 sets minimum for initial team orders. Single replacement re-orders supported for existing teams.</td></tr>
-              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Production Timing</td><td className="py-3 px-4 text-neutral-700">Ready 2 to 3 weeks after you approve your design, plus 3 to 5 business days express air shipping (shipping charges apply).</td></tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">3D Mockup</td><td className="py-3 px-4 text-neutral-700">Free, within 12 business hours, with unlimited changes.</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Minimum Order</td><td className="py-3 px-4 text-neutral-700">No minimum order for initial team orders. Single replacement re-orders supported for existing teams.</td></tr>
+              <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Production Timing</td><td className="py-3 px-4 text-neutral-700">Ready 15 to 25 days bulk (10-day sample) after you approve your design, plus 4 to 7 days express air shipping (free express shipping, duty included).</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">3D Mockup</td><td className="py-3 px-4 text-neutral-700">Free, within 24-48 hours, with unlimited changes.</td></tr>
               <tr className="bg-neutral-50/50"><td className="py-3 px-4 font-bold text-[var(--secondary)]">Rush Orders</td><td className="py-3 px-4 text-neutral-700">Available upon request when production capacity allows (rush fees may apply).</td></tr>
-              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Origin</td><td className="py-3 px-4 text-neutral-700">Sialkot Factory Direct. Exported to 35+ countries since 2011.</td></tr>
+              <tr><td className="py-3 px-4 font-bold text-[var(--secondary)]">Origin</td><td className="py-3 px-4 text-neutral-700">Sialkot Factory Direct. Exported to 50+ countries since 2011.</td></tr>
             </tbody>
           </table>
         </div>
@@ -1030,7 +1034,7 @@ export default function SportsCategoryHubPage({
             READY TO OUTFIT YOUR {activeSport} TEAM?
           </h2>
           <p className="text-xs sm:text-sm text-white/90 mb-6">
-            15-set minimum order. Free professional 3D digital mockup within 12 business hours.
+            No minimum order order. Free professional 3D digital mockup within 24-48 hours.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="#quote-form" className="px-8 py-3.5 bg-[var(--secondary)] text-white font-black text-xs uppercase tracking-widest rounded-[3px] hover:opacity-90 shadow-xl cursor-pointer">
@@ -1093,7 +1097,7 @@ export default function SportsCategoryHubPage({
 
               {/* Badges */}
               <div className="pt-4 border-t border-white/10 flex flex-wrap gap-4 text-xs font-semibold text-white/80">
-                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 15-Set Team MOQ</span>
+                <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> No Minimum Order</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free 3D Mockups</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> 2-3 Wk Prod + 3-5d Air</span>
                 <span className="flex items-center gap-1.5"><Check size={14} className="text-orange-400" /> Free Remake Guarantee</span>

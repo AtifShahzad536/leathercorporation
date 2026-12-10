@@ -249,7 +249,7 @@ export default function ProductsPage({
               <span className="text-[9px] font-bold text-[var(--accent)] uppercase tracking-wider block">
                 SIALKOT FACTORY DIRECT
               </span>
-              <h3 className="text-xs font-black uppercase">Free 3D Mockup in 12 Hours</h3>
+              <h3 className="text-xs font-black uppercase">Free 3D Mockup in 24-48 hours</h3>
               <p className="text-[10px] text-white/70 leading-relaxed">
                 Send your team logos & colors. Our design engineers will generate a multi-angle 3D proof before production.
               </p>

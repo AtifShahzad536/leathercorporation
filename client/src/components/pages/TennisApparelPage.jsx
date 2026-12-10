@@ -39,7 +39,7 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Tennis Apparel, Polos & Skirts by HAMLO SPORTS"
-        description="Custom tennis apparel for varsity high school teams, collegiate clubs, and academies. Sublimated performance polos, tennis skirts, warmups, and jackets. 15-set MOQ, 2–3 week production, 3–5 day air transit."
+        description="Custom tennis apparel for varsity teams, collegiate clubs, and academies. Sublimated team polos from $11.57 (501-1000). No minimum order, free express duty-paid shipping."
         canonical="https://www.hamlosportswear.site/custom-tennis-apparel/"
         keywords="custom tennis apparel usa, custom tennis polos, custom tennis team uniforms, custom tennis skirts, collegiate tennis apparel, tennis warm-up jackets"
       />
@@ -53,17 +53,17 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
             CUSTOM TENNIS APPAREL & TEAM POLOS USA
           </h1>
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Equip your tennis roster with lightweight 160 GSM micro-pique sublimated polos, 4-way stretch skirts, and sideline track warmups. 15-set minimum order, 12-hour 3D proof turnaround, and 3–5 day express air transit (shipping charges apply).
+            Equip your tennis roster with lightweight 160 GSM micro-pique sublimated polos, 4-way stretch skirts, and sideline warmups. No minimum order, free 24-48h digital mockup, and free 4-7 day express duty-paid shipping.
           </p>
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> 15-Set Team MOQ
+              <Check size={14} className="text-[var(--accent)]" /> No Minimum Order (1 Pc+)
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Clock size={14} className="text-[var(--accent)]" /> 12h Free 3D Proof
+              <Clock size={14} className="text-[var(--accent)]" /> Free 24-48h Digital Mockup
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <ShieldCheck size={14} className="text-[var(--accent)]" /> UV 50+ Sun Protection
+              <ShieldCheck size={14} className="text-[var(--accent)]" /> Free Express Duty-Paid Shipping
             </span>
           </div>
         </div>
@@ -76,17 +76,17 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Custom Sublimated Team Polos</h2>
             <p className="text-xs text-neutral-600 mb-4 leading-relaxed">160 GSM moisture-wicking micro-pique fabric with self-fabric collar, 3-button placket, and sublimated team colors.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $32.99 / each</div>
+            <div className="text-sm font-black text-[var(--accent)]">From $11.57 (501-1000)</div>
           </div>
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Custom Tennis Skirts & Skorts</h2>
             <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Built-in compression shorts with ball pockets, wide non-rolling elastic waistband, and anti-chafing flatlock seams.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $28.99 / each</div>
+            <div className="text-sm font-black text-[var(--accent)]">Quote on Request</div>
           </div>
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
-            <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Tennis Sideline Warm-Up Jackets</h2>
-            <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Water-resistant, breathable windbreaker jackets with full-zip front, raglan sleeves, and custom embroidered club crests.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $46.99 / each</div>
+            <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Tennis Sideline Track Jackets</h2>
+            <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Water-resistant, breathable jackets with full-zip front, raglan sleeves, and custom club crests.</p>
+            <div className="text-sm font-black text-[var(--accent)]">From $17.72 (501-1000)</div>
           </div>
         </div>
       </section>
@@ -94,10 +94,8 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
       <SportPricingMatrixAndCalculator
         sportLabel="Tennis"
         packages={[
-          { name: 'Custom Sublimated Team Polo', t1: '$32.99', t2: '$29.99', t3: '$26.99', t4: '$23.99' },
-          { name: 'Custom Tennis Skirt / Skort', t1: '$28.99', t2: '$25.99', t3: '$23.99', t4: '$20.99' },
-          { name: 'Complete Match Kit (Polo + Skirt / Short)', t1: '$58.99', t2: '$53.99', t3: '$48.99', t4: '$42.99' },
-          { name: 'Tennis Sideline Warm-Up Jacket', t1: '$46.99', t2: '$42.99', t3: '$38.99', t4: '$34.99' },
+          { name: 'Custom Sublimated Team Polo', t1: '$18.00', t2: '$17.10', t3: '$16.20', t4: '$15.30', t5: '$13.00', t6: '$11.57' },
+          { name: 'Tennis Sideline Track Jacket', t1: '$29.40', t2: '$26.79', t3: '$24.30', t4: '$23.09', t5: '$19.74', t6: '$17.72' },
         ]}
       />
 
@@ -107,7 +105,7 @@ Product: Custom Sublimated Tennis Polos & Team Apparel`,
         </h2>
         {submitted ? (
           <div className="p-4 bg-emerald-50 text-emerald-800 text-center rounded text-xs font-bold">
-            Thank you! Your tennis apparel inquiry is logged. A specialist will send your 3D proof within 12 hours.
+            Thank you! Your tennis apparel inquiry is logged. A specialist will send your 3D proof within 24-48 hours.
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">

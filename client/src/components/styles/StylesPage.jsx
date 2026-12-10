@@ -10,7 +10,7 @@ export const athleticStylesData = [
     description: 'Molecular dye-sublimation locks team colors, player names, numbers, and sponsor crests permanently into the polyester fibers: zero cracking, peeling, or fading.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'BASEBALL',
-    features: ['15-Set Minimum Order (MOQ)', '160-220 GSM Pro-Cool Poly', 'Names & Numbers Included', 'Youth YS to Adult 4XL'],
+    features: ['No minimum order Order (MOQ)', '160-220 GSM Pro-Cool Poly', 'Names & Numbers Included', 'Youth YS to Adult 4XL'],
     popularFor: 'Baseball, Soccer, Basketball, Softball, Esports'
   },
   {
@@ -20,7 +20,7 @@ export const athleticStylesData = [
     description: 'Two complete uniform colorways engineered into a single breathable garment with reinforced necklines and zero ink bleed-through between layers.',
     image: '/hamlo-athletes-lineup.png',
     sportParam: 'BASKETBALL',
-    features: ['Home & Away Dual Colorways', 'Zero Bleed-Through Layers', '15-Piece Minimum Order', '2-3 Week Production'],
+    features: ['Home & Away Dual Colorways', 'Zero Bleed-Through Layers', '15-Piece Minimum Order', '15-25 days bulk production (10-day sample)'],
     popularFor: 'Basketball, Lacrosse Pinnies, Ice Hockey Practice'
   },
   {
@@ -99,7 +99,7 @@ export default function StylesPage({
     <div className="w-full bg-[#f8f9fa] min-h-screen text-[var(--secondary)] py-8">
       <SEO
         title="Custom Sportswear Styles & Cuts by HAMLO SPORTS"
-        description="Explore HAMLO SPORTS custom uniform styles: dye-sublimated jerseys, reversible kits, heavy-duty tackle & wrestling gear, sideline warmups, and team bags. 15-set MOQ."
+        description="Explore HAMLO SPORTS custom uniform styles: dye-sublimated jerseys, reversible kits, heavy-duty tackle & wrestling gear, sideline warmups, and team bags. No minimum order."
         canonical="/styles/"
       />
       <div className="w-[96%] max-w-[1800px] mx-auto space-y-8">
@@ -120,7 +120,7 @@ export default function StylesPage({
               CUSTOM UNIFORM STYLES & PERFORMANCE CUTS
             </h1>
             <p className="text-xs sm:text-sm text-white/75 leading-relaxed max-w-2xl">
-              Explore HAMLO SPORTS uniform silhouettes manufactured in Sialkot, Pakistan: from 160 GSM breathable sublimated jerseys to 280 GSM contact-grade tackle gear. 15-set minimum order with 2-3 week production turnaround.
+              Explore HAMLO SPORTS uniform silhouettes manufactured in Sialkot, Pakistan: from 160 GSM breathable sublimated jerseys to 280 GSM contact-grade tackle gear. No minimum order order with 15-25 days bulk production (10-day sample) turnaround.
             </p>
           </div>
         </div>

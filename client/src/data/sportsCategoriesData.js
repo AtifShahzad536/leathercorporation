@@ -152,7 +152,7 @@ export const sampleSportsProducts = [
     sizes: ['YS', 'YM', 'YL', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'],
     image: 'https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=720&q=65',
     placeholder: 'https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=40&q=20',
-    leadTime: '2-3 Weeks',
+    leadTime: '15-25 days bulk (10-day sample)',
     features: ['100% Full Custom Sublimation', 'Moisture-Wicking & Anti-Bacterial', 'Optional Tackle Twill Embroidery', 'Custom Name & Numbering Included']
   },
   {
@@ -168,7 +168,7 @@ export const sampleSportsProducts = [
     sizes: ['YS', 'YM', 'YL', 'S', 'M', 'L', 'XL', '2XL', '3XL'],
     image: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=720&q=65',
     placeholder: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=40&q=20',
-    leadTime: '2-3 Weeks',
+    leadTime: '15-25 days bulk (10-day sample)',
     features: ['Single-Ply Lightweight Reversible', 'Reinforced Armhole & Neck Seams', 'Interior Drawstring Waistband', 'Fade-Resistant Sublimation']
   },
   {

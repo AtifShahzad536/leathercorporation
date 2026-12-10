@@ -118,7 +118,7 @@ export default function PortfolioPage({ onNavigateInquiry = () => {}, onNavigate
               Want our designers to build a mockup with your team logo?
             </h3>
             <p className="text-xs text-white/70 mt-1">
-              Send your colors and emblem. We reply with high-resolution 3D proofs within 12 hours.
+              Send your colors and emblem. We reply with high-resolution 3D proofs within 24-48 hours.
             </p>
           </div>
           <button

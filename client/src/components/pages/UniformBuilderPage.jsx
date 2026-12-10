@@ -463,7 +463,7 @@ Estimated Unit Price: $${unitRate.toFixed(2)} ($${totalEstimate.toFixed(2)} tota
             <div className="px-6 py-4 bg-slate-50 text-slate-800 flex items-center justify-between border-b border-slate-200">
               <div>
                 <span className="text-[10px] font-medium text-[var(--accent)] block">
-                  Factory Direct Sialkot • 12-Hour Mockup
+                  Factory Direct Sialkot • 24-48 hour Mockup
                 </span>
                 <h3 className="text-sm font-semibold text-slate-900">
                   Request 3D Custom Uniform Mockup
@@ -551,7 +551,7 @@ Estimated Unit Price: $${unitRate.toFixed(2)} ($${totalEstimate.toFixed(2)} tota
               </div>
 
               <span className="text-[11px] text-slate-500 text-center block font-normal">
-                No upfront commitment. Official 3D production mockup sent to email & WhatsApp within 12 hours.
+                No upfront commitment. Official 3D production mockup sent to email & WhatsApp within 24-48 hours.
               </span>
             </form>
 
@@ -576,7 +576,7 @@ Estimated Unit Price: $${unitRate.toFixed(2)} ($${totalEstimate.toFixed(2)} tota
             </div>
 
             <p className="text-xs text-slate-600 leading-relaxed bg-slate-50 p-3 rounded border border-slate-200 font-normal">
-              Your custom <strong>{submittedDesign.sport} ({submittedDesign.cut})</strong> design has been assigned to our Sialkot pattern team. You will receive your official 3D production mockup within 12 business hours.
+              Your custom <strong>{submittedDesign.sport} ({submittedDesign.cut})</strong> design has been assigned to our Sialkot pattern team. You will receive your official 3D production mockup within 24-48 hours.
             </p>
 
             <div className="flex items-center justify-end gap-2.5 pt-1 flex-wrap">

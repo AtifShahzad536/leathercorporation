@@ -16,7 +16,7 @@ const blogs = [
     tag: "TEAM PRICING",
     title: "How Much Do Custom Team Uniforms Really Cost in 2026?",
     excerpt:
-      "Understand factory-direct volume tier pricing (starting at 15 sets), setup clarity, hidden middleman markups, and calculated air shipping.",
+      "Understand 6-tier all-inclusive pricing (1-20 up to 501-1000 pieces), no minimum order, and free duty-paid express shipping.",
     date: "Feb 02, 2026",
     image: "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&q=80",
   },
@@ -87,21 +87,21 @@ export default function BlogSection() {
   const getArticleBody = (id) => {
     if (id === 1) {
       return [
-        "Sublimation vs. Tackle Twill comes down to fabric weight, breathability, and league aesthetics. At HAMLO SPORTS, our sublimated baseball and softball jerseys use 160 GSM micro-mesh interlock polyester with full dye-infused graphics that never crack, peel, or add weight.",
-        "For collegiate, travel, and pro-style clubs wanting stitched dimensionality, our 180 GSM tackle-twill jerseys pair laser-cut twill lettering with reinforced zig-zag lockstitching. Both options start at our 15-set team minimum order (with single re-orders supported for returning rosters).",
-        "Production runs 2 to 3 weeks from 3D mockup approval, followed by 3 to 5 business days express air shipping (calculated shipping charges apply)."
+        "Sublimation vs. Tackle Twill comes down to fabric weight, breathability, and league aesthetics. At HAMLO SPORTS, our sublimated baseball and softball jerseys start from $11.66 (501-1000 tier) up to $19.36 (1-20 tier) with no minimum order.",
+        "Every price is all-inclusive: fabric, cut & sew, names, numbers, logos, private labelling, packaging, free express shipping (4-7 days via DHL/FedEx/UPS), and import duty.",
+        "Free digital mockups arrive within 24-48 hours with unlimited revisions. Samples take 10 days (credited in full against bulk) and bulk takes 15-25 days after mockup approval."
       ];
     }
     if (id === 2) {
       return [
-        "Factory-direct team uniforms eliminate distributor markups. Initial custom team orders start at a 15-set minimum order quantity (15-24, 25-50, 51-100, and 101+ volume tiers) with zero hidden artwork fees: 3D digital mockups are delivered within 12 business hours.",
-        "Jerseys start from $38.99 to $54.99 depending on sport and fabric GSM (from 160 GSM soccer/baseball/volleyball kits up to 220-280 GSM football, rugby, and ice hockey gear).",
-        "All orders ship internationally via DHL/FedEx express air in 3 to 5 business days after 2 to 3 weeks of Sialkot manufacturing. Calculated shipping charges and applicable local import duties apply."
+        "Every product uses six transparent quantity brackets: 1-20, 21-50, 51-100, 101-200, 201-500, and 501-1000 pieces. Order one piece at the 1-20 tier if that is all you need, and reorders also have no minimum.",
+        "Category cards show the 'From $' price at the 501-1000 tier — such as Baseball/Softball jerseys from $11.66, Soccer sets from $19.45, Basketball sets from $20.19, and Football Pro-Cut sets from $36.44.",
+        "Payment is 50% deposit and 50% before dispatch (orders under $500 paid in full upfront), with 30-day quote validity and zero setup or labelling fees."
       ];
     }
     return [
-      "Accurate roster sizing starts with chest circumference (1 inch below the underarm) and jersey length rather than relying on retail t-shirt sizes. For padded sports like American Football (220-260 GSM) or Ice Hockey (240-280 GSM), always measure over shoulder pads.",
-      "Once your initial 15-set team order is produced, your club patterns and Pantone colors are archived in our Sialkot facility so single-piece replacement or mid-season call-up re-orders match seamlessly."
+      "Accurate roster sizing starts with chest circumference (1 inch below the underarm) and jersey length rather than relying on retail t-shirt sizes. Custom sizing is included at no extra cost.",
+      "Because there is no minimum order on initial orders or reorders, you can order a 10-day sample at the 1-20 price (credited in full against your bulk order) to verify fit before bulk production."
     ];
   };
 
@@ -163,7 +163,7 @@ export default function BlogSection() {
                 ))}
               </div>
               <div className="pt-4 border-t border-neutral-100 flex flex-wrap items-center justify-between gap-3 text-xs text-neutral-500">
-                <span>MOQ: 15 Sets • 2-3 Wk Production • 3-5 Day Air (Shipping Applies)</span>
+                <span>No Minimum Order • 10-Day Sample / 15-25d Bulk • Free 4-7d Express Shipping</span>
                 <button
                   onClick={() => setActiveBlog(null)}
                   className="px-4 py-2 bg-[var(--secondary)] text-white font-bold uppercase tracking-wider rounded-[2px] hover:bg-[var(--accent)] transition-colors cursor-pointer"

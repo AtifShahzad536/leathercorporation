@@ -146,7 +146,7 @@ export default function InquiryPage({
                 Reference ID: {inquiryId}
               </h2>
               <p className="text-xs sm:text-sm text-[var(--secondary)]/70 max-w-md mx-auto mt-2">
-                Thank you, <strong>{formData.fullName}</strong>. Our dedicated sportswear production desk will send your customized volume proposal and digital mockup within <strong>12 hours</strong>.
+                Thank you, <strong>{formData.fullName}</strong>. Our dedicated sportswear production desk will send your customized volume proposal and digital mockup within <strong>24-48 hours</strong>.
               </p>
             </div>
 
@@ -330,14 +330,14 @@ export default function InquiryPage({
 
                     <div>
                       <label className="text-[10px] font-bold uppercase tracking-wider block mb-1">
-                        Estimated Batch Quantity (Min 15 Sets)
+                        Estimated Batch Quantity (No Minimum)
                       </label>
                       <select
                         value={formData.quantityTier}
                         onChange={(e) => setFormData({ ...formData, quantityTier: e.target.value })}
                         className="w-full px-3 py-2 text-xs border border-gray-300 rounded-[3px] focus:outline-none focus:border-[var(--accent)] bg-white"
                       >
-                        <option value="15 to 24 Sets (Minimum Team Order)">15 to 24 Sets (Minimum Team Order)</option>
+                        <option value="1 to 20 Pieces (No Minimum)">1 to 20 Pieces (No Minimum)</option>
                         <option value="25 to 50 Sets (Standard Team)">25 to 50 Sets (Standard Team - Volume Discount)</option>
                         <option value="51 to 100 Sets (Multiple Squads)">51 to 100 Sets (Multiple Squads)</option>
                         <option value="101+ Sets (Full League / Best Value)">101+ Sets (Full League / Best Value)</option>
@@ -455,11 +455,11 @@ export default function InquiryPage({
                 <ul className="space-y-2.5 text-xs text-[var(--secondary)]/80">
                   <li className="flex items-start gap-2">
                     <ShieldCheck size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>Free 12-Hour 3D Mockup</strong> with custom team roster & sponsor logos.</span>
+                    <span><strong>Free 24-48 hour 3D Mockup</strong> with custom team roster & sponsor logos.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <Clock size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>2–3 Weeks Production</strong> + 3–5 business days air transit (shipping charges apply).</span>
+                    <span><strong>15-25 days bulk (10-day sample) Production</strong> + 3–5 business days air transit (free express shipping, duty included).</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <ShieldCheck size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -484,7 +484,7 @@ export default function InquiryPage({
                 </a>
                 <div className="flex items-center gap-2 text-[var(--secondary)]/70">
                   <Globe size={13} className="text-[var(--accent)]" />
-                  <span>Sialkot, Pakistan • Exporting to 35+ Countries</span>
+                  <span>Sialkot, Pakistan • Exporting to 50+ countries</span>
                 </div>
               </div>
 

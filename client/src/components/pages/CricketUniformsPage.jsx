@@ -2,38 +2,37 @@ import React, { useState } from 'react';
 import { Check, Clock, ShieldCheck, ArrowRight, Award, MessageSquare, Send } from 'lucide-react';
 import SEO from '../common/SEO';
 import TrustBar from '../common/TrustBar';
-import SportPricingMatrixAndCalculator from '../common/SportPricingMatrixAndCalculator';
 import { useCMS } from '../../context/CMSContext';
 
 const CRICKET_PRODUCTS = [
   {
     name: 'Custom Sublimated T20 Cricket Jerseys',
-    price: '$34.99',
-    moq: '15 Sets',
+    price: 'Quote on Request',
+    moq: 'No Minimum Order',
     fabric: '160 GSM Micro-Mesh Poly Interlock',
     desc: 'Lightweight, ultra-breathable moisture-wicking cricket jerseys with mandarin or polo collar. Unlimited vibrant sublimated colors, sponsor logos, and player numbers.',
     img: 'https://images.unsplash.com/photo-1531415074868-036b107e775a?auto=format&fit=crop&w=600&q=80'
   },
   {
     name: 'Custom Cricket Match Trousers & Pants',
-    price: '$29.99',
-    moq: '15 Pairs',
+    price: 'Quote on Request',
+    moq: 'No Minimum Order',
     fabric: '220 GSM 4-Way Stretch Performance Knit',
     desc: 'Ergonomic cricket match pants with deep side pockets, elastic drawstring waistband, reinforced knee panels, and custom team side trim piping.',
     img: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=600&q=80'
   },
   {
     name: 'Traditional Custom Cricket Test Whites Set',
-    price: '$59.99',
-    moq: '15 Sets',
+    price: 'Quote on Request',
+    moq: 'No Minimum Order',
     fabric: '180 GSM Premium Anti-Pilling Poly Blend',
     desc: 'Classic cream or pristine white cricket polo jersey and matching pants with embroidered club chest crest and contrast collar tipping.',
     img: 'https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=600&q=80'
   },
   {
     name: 'Custom Sleeveless Cricket Slipover Sweaters',
-    price: '$38.99',
-    moq: '15 Pcs',
+    price: 'Quote on Request',
+    moq: 'No Minimum Order',
     fabric: '260 GSM Cable-Knit Thermal Polyester',
     desc: 'Traditional V-neck cable knit cricket slipover vests for chilly morning overs. Ribbed waistband and neckband with your team accent stripes.',
     img: 'https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=600&q=80'
@@ -81,7 +80,7 @@ Requirements: ${formData.notes}`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Cricket Uniforms & T20 Jerseys by HAMLO SPORTS"
-        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. 15-set low MOQ, 12-hour 3D mockups, 2-3 week production, 3-5 day air transit."
+        description="Custom cricket uniforms, sublimated T20 jerseys, and traditional match whites for American cricket clubs and leagues. No minimum order, 24-48 hour 3D mockups, 15-25 days bulk production (10-day sample), 3-5 day air transit."
         canonical="https://www.hamlosportswear.site/custom-cricket-uniforms/"
         keywords="custom cricket uniforms usa, custom cricket jerseys usa, custom cricket whites, t20 cricket uniforms, cricket team apparel manufacturer, sialkot cricket uniforms"
       />
@@ -102,15 +101,15 @@ Requirements: ${formData.notes}`,
           </p>
 
           <p className="text-xs sm:text-sm text-white/70 max-w-2xl font-light leading-relaxed mb-6">
-            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. 15-set minimum order, 12-hour 3D proofs, and 2-3 week production.
+            Equipping adult recreational cricket leagues, Major League Cricket (MLC) academies, and collegiate cricket clubs across California, Texas, New York, Florida, and nationwide. No minimum order order, 24-48 hour 3D proofs, and 15-25 days bulk production (10-day sample).
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 text-[11px] font-semibold text-white/80 mb-8">
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Check size={14} className="text-[var(--accent)]" /> 15-Set Team MOQ
+              <Check size={14} className="text-[var(--accent)]" /> No Minimum Order
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Clock size={14} className="text-[var(--accent)]" /> 12-Hour 3D CAD Mockup
+              <Clock size={14} className="text-[var(--accent)]" /> 24-48 hour 3D CAD Mockup
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
               <ShieldCheck size={14} className="text-[var(--accent)]" /> Express Air Freight (3-5 Days)
@@ -178,77 +177,6 @@ Requirements: ${formData.notes}`,
         </div>
       </section>
 
-      {/* Pricing Table */}
-      <section className="w-[96%] max-w-[1800px] mx-auto my-14 sm:my-20">
-        <div className="text-center mb-8">
-          <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--accent)]">
-            FACTORY-DIRECT TRANSPARENCY
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-black uppercase text-[var(--secondary)] mt-1">
-            USA Cricket Volume Pricing (Per Player)
-          </h2>
-        </div>
-
-        <div className="overflow-x-auto bg-white rounded-[4px] border border-[var(--secondary)]/15 shadow-lg">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
-                <th className="py-4 px-6 w-2/5">CRICKET GARMENT</th>
-                <th className="py-4 px-4">15 TO 24</th>
-                <th className="py-4 px-4">25 TO 50</th>
-                <th className="py-4 px-4">51 TO 100</th>
-                <th className="py-4 px-4 bg-[var(--accent)] text-white font-black">101+</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-neutral-200 font-medium">
-              <tr>
-                <td className="py-4 px-6 font-bold text-[var(--secondary)]">Sublimated T20 Jersey (Short or Long Sleeve)</td>
-                <td className="py-4 px-4">$34.99</td>
-                <td className="py-4 px-4">$31.99</td>
-                <td className="py-4 px-4">$28.99</td>
-                <td className="py-4 px-4 font-bold text-[var(--accent)]">$24.99</td>
-              </tr>
-              <tr className="bg-neutral-50/50">
-                <td className="py-4 px-6 font-bold text-[var(--secondary)]">Full T20 Kit (Sublimated Jersey + Match Pants)</td>
-                <td className="py-4 px-4">$59.99</td>
-                <td className="py-4 px-4">$54.99</td>
-                <td className="py-4 px-4">$49.99</td>
-                <td className="py-4 px-4 font-bold text-[var(--accent)]">$42.99</td>
-              </tr>
-              <tr>
-                <td className="py-4 px-6 font-bold text-[var(--secondary)]">Traditional Test Whites Set (Embroidered Polo + Pants)</td>
-                <td className="py-4 px-4">$59.99</td>
-                <td className="py-4 px-4">$54.99</td>
-                <td className="py-4 px-4">$49.99</td>
-                <td className="py-4 px-4 font-bold text-[var(--accent)]">$42.99</td>
-              </tr>
-              <tr className="bg-neutral-50/50">
-                <td className="py-4 px-6 font-bold text-[var(--secondary)]">Cable Knit Sleeveless Slipover Vest</td>
-                <td className="py-4 px-4">$38.99</td>
-                <td className="py-4 px-4">$34.99</td>
-                <td className="py-4 px-4">$31.99</td>
-                <td className="py-4 px-4 font-bold text-[var(--accent)]">$26.99</td>
-              </tr>
-            </tbody>
-          </table>
-          <div className="p-4 bg-neutral-100 text-[11.5px] text-[var(--secondary)]/85 border-t border-[var(--secondary)]/10">
-            * All cricket jerseys include unlimited sublimated team colors, sponsor chest logos, club badges, player names and numbers with zero setup charges. Express air freight & applicable local import duties apply.
-          </div>
-        </div>
-      </section>
-
-      <SportPricingMatrixAndCalculator
-        sportLabel="Cricket"
-        showMatrix={false}
-        packages={[
-          { name: 'Sublimated T20 Jersey (Short or Long Sleeve)', t1: '$34.99', t2: '$31.99', t3: '$28.99', t4: '$24.99' },
-          { name: 'Full T20 Kit (Sublimated Jersey + Match Pants)', t1: '$59.99', t2: '$54.99', t3: '$49.99', t4: '$42.99' },
-          { name: 'Traditional Test Whites Set (Embroidered Polo + Pants)', t1: '$59.99', t2: '$54.99', t3: '$49.99', t4: '$42.99' },
-          { name: 'Cable Knit Sleeveless Slipover Vest', t1: '$38.99', t2: '$34.99', t3: '$31.99', t4: '$26.99' },
-        ]}
-      />
-
-      {/* Quote Form */}
       <section id="cricket-quote" className="w-[96%] max-w-[900px] mx-auto my-14 sm:my-20 bg-white p-8 sm:p-12 rounded-[5px] border border-[var(--secondary)]/15 shadow-xl">
         <div className="text-center mb-8">
           <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--accent)]">
@@ -258,7 +186,7 @@ Requirements: ${formData.notes}`,
             Request Cricket Team Mockup & Price Quote
           </h2>
           <p className="text-xs text-neutral-600 mt-2">
-            Our Sialkot design desk returns your official 3D cricket proof within 12 hours.
+            Our Sialkot design desk returns your official 3D cricket proof within 24-48 hours.
           </p>
         </div>
 
@@ -266,7 +194,7 @@ Requirements: ${formData.notes}`,
           <div className="p-6 bg-emerald-50 border border-emerald-300 rounded text-center">
             <Check className="mx-auto text-emerald-600 mb-2" size={32} />
             <h3 className="text-base font-black uppercase text-emerald-900">Inquiry Dispatched Successfully!</h3>
-            <p className="text-xs text-emerald-800 mt-1">A cricket uniform specialist will email your free 3D mockups and locked volume invoice within 12 hours.</p>
+            <p className="text-xs text-emerald-800 mt-1">A cricket uniform specialist will email your free 3D mockups and locked volume invoice within 24-48 hours.</p>
           </div>
         ) : (
           <form onSubmit={handleCricketQuote} className="space-y-4">

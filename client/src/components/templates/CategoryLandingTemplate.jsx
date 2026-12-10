@@ -5,7 +5,7 @@ import QuoteFormBlock from '../common/QuoteFormBlock';
 
 export default function CategoryLandingTemplate({
   sportName = 'Soccer',
-  heroHeadline = '15-Set Minimum. Custom Soccer Uniforms Before Your First Whistle.',
+  heroHeadline = 'No minimum order. Custom Soccer Uniforms Before Your First Whistle.',
   startingJerseyPrice = '$34.99',
   startingSetPrice = '$69.99',
   onNavigateInquiry = () => {},
@@ -56,7 +56,7 @@ export default function CategoryLandingTemplate({
   const faqs = [
     {
       q: `What is the turnaround time for custom ${sportName} uniforms?`,
-      a: `Free 3D digital mockups are ready within 12 hours. Standard factory production is 2 to 3 weeks following design approval. Rush options available.`
+      a: `Free 3D digital mockups are ready within 24-48 hours. Standard factory production is 15 to 25 days bulk (10-day sample) following design approval. Rush options available.`
     },
     {
       q: `Do you charge extra for custom names, player numbers, or sponsor logos?`,
@@ -89,10 +89,10 @@ export default function CategoryLandingTemplate({
 
           <div className="flex flex-wrap justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold text-white/80 mb-6">
             <span className="flex items-center gap-1.5">
-              <Check size={16} className="text-[var(--accent)]" /> Free 3D Mockup within 12 Hours
+              <Check size={16} className="text-[var(--accent)]" /> Free 3D Mockup within 24-48 hours
             </span>
             <span className="flex items-center gap-1.5">
-              <Check size={16} className="text-[var(--accent)]" /> Production Ready in 2-3 Weeks
+              <Check size={16} className="text-[var(--accent)]" /> Production Ready in 15-25 days bulk (10-day sample)
             </span>
             <span className="flex items-center gap-1.5">
               <Check size={16} className="text-[var(--accent)]" /> Factory Direct Pricing
@@ -137,7 +137,7 @@ export default function CategoryLandingTemplate({
             CUSTOM {sportName.toUpperCase()} UNIFORM PRICING
           </h2>
           <p className="text-xs text-[var(--secondary)]/60 mt-1">
-            Factory direct pricing per player. Shipping charges apply, duties paid.
+            Factory direct pricing per player. free express shipping, duty included, duties paid.
           </p>
         </div>
 
@@ -298,7 +298,7 @@ export default function CategoryLandingTemplate({
 
             <div className="pt-4 border-t border-neutral-100 flex items-center justify-between">
               <span className="text-xs text-neutral-500">
-                12-Hour 3D Proof turnaround.
+                24-48 hour 3D Proof turnaround.
               </span>
               <a
                 href="#quote-form-section"

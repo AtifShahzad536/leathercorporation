@@ -42,7 +42,7 @@ export default function QuoteFormBlock({ defaultSport = 'Soccer', defaultProduct
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-[var(--accent)] text-[10px] sm:text-xs font-bold uppercase tracking-widest mb-3">
             <Sparkles size={13} />
-            <span>FREE 3D DIGITAL MOCKUP IN 12 HOURS</span>
+            <span>FREE 3D DIGITAL MOCKUP IN 24-48 hours</span>
           </div>
           <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight text-white">
             GET YOUR FACTORY DIRECT QUOTE

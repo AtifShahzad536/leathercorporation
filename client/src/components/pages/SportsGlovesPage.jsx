@@ -38,7 +38,7 @@ Product: Pro German Latex Match Goalkeeper Gloves`,
     <div className="w-full bg-[var(--primary)] text-[var(--secondary)] min-h-screen">
       <SEO
         title="Custom Sports & Goalkeeper Gloves by HAMLO SPORTS"
-        description="Custom goalkeeper gloves and athletic sports gloves manufactured factory-direct in Sialkot, Pakistan. 4mm German Contact Latex, negative cut, sublimated wrist straps. 15-pair MOQ, 3–5 day air transit."
+        description="Custom goalkeeper gloves and athletic sports gloves manufactured factory-direct in Sialkot, Pakistan. No minimum order, free 24-48h mockup, free express duty-paid shipping."
         canonical="https://www.hamlosportswear.site/custom-sports-gloves/"
         keywords="custom sports gloves, goalkeeper gloves, custom soccer goalkeeper gloves, custom batting gloves, factory direct sports gloves Sialkot"
       />
@@ -59,7 +59,7 @@ Product: Pro German Latex Match Goalkeeper Gloves`,
               <Check size={14} className="text-[var(--accent)]" /> 4mm German Contact Latex
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
-              <Clock size={14} className="text-[var(--accent)]" /> Low 15-Pair MOQ
+              <Clock size={14} className="text-[var(--accent)]" /> No Minimum Order (1 Pair+)
             </span>
             <span className="px-3 py-1 rounded-[3px] bg-white/10 border border-white/15 flex items-center gap-1.5">
               <ShieldCheck size={14} className="text-[var(--accent)]" /> Removable Finger Protection
@@ -75,17 +75,17 @@ Product: Pro German Latex Match Goalkeeper Gloves`,
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Pro Match Goalkeeper Gloves</h2>
             <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Negative cut or roll finger palm with 4mm German Contact Latex, 3D embossed silicone punch zone, and sublimated latex wrist strap.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $36.99 / pair</div>
+            <div className="text-sm font-black text-[var(--accent)]">Quote on Request</div>
           </div>
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Custom Football Receiver Gloves</h2>
             <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Ultra-tack silicone palms, 4-way stretch poly-spandex backhand, and interlocking team logo graphics across both palms.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $24.99 / pair</div>
+            <div className="text-sm font-black text-[var(--accent)]">Quote on Request</div>
           </div>
           <div className="bg-white p-6 rounded-[4px] border border-[var(--secondary)]/10 shadow-sm">
             <h2 className="text-base font-black uppercase text-[var(--secondary)] mb-2">Custom Batting & Equipment Gloves</h2>
             <p className="text-xs text-neutral-600 mb-4 leading-relaxed">Pittards sheepskin leather palms with reinforced thumb padding, neoprene wrist cuffs, and embroidered club logos.</p>
-            <div className="text-sm font-black text-[var(--accent)]">From $26.99 / pair</div>
+            <div className="text-sm font-black text-[var(--accent)]">From $12.79 (501-1000) / Quote</div>
           </div>
         </div>
       </section>
@@ -96,7 +96,7 @@ Product: Pro German Latex Match Goalkeeper Gloves`,
         </h2>
         {submitted ? (
           <div className="p-4 bg-emerald-50 text-emerald-800 text-center rounded text-xs font-bold">
-            Sports glove inquiry dispatched! Our glove master will email sample specifications and 3D mockups within 12 hours.
+            Sports glove inquiry dispatched! Our glove master will email sample specifications and 3D mockups within 24-48 hours.
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">

@@ -341,7 +341,7 @@ function resolveCurrentRoute(pathname = '', hash = '') {
 
   if (routeString.startsWith('inquiry') || routeString.startsWith('checkout') || routeString.startsWith('request-a-quote') || routeString.startsWith('contact')) {
     result.page = 'inquiry';
-    result.title = 'Request a 12-Hour 3D Mockup & Quote by HAMLO SPORTS';
+    result.title = 'Request a 24-48 hour 3D Mockup & Quote by HAMLO SPORTS';
     const searchStr = routeString.includes('?') ? routeString.split('?')[1] : '';
     const params = new URLSearchParams(searchStr);
     if (params.get('product')) {

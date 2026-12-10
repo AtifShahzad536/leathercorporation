@@ -3,12 +3,12 @@ import { Check, Send, Sparkles } from 'lucide-react';
 import { useCMS } from '../../context/CMSContext';
 
 const HOMEPAGE_PRICING_TIERS = [
-  { sport: 'Baseball / Softball', jerseyFrom: '$41.99', kitFrom: '$92.99', gsm: '160–220 GSM' },
-  { sport: 'Basketball / Volleyball', jerseyFrom: '$38.99', kitFrom: '$64.99', gsm: '160–180 GSM' },
-  { sport: 'American Football', jerseyFrom: '$54.99', kitFrom: '$99.99', gsm: '220–260 GSM' },
-  { sport: 'Soccer', jerseyFrom: '$39.99', kitFrom: '$79.99', gsm: '160 GSM' },
-  { sport: 'Ice Hockey / Rugby', jerseyFrom: '$49.99', kitFrom: '$89.99', gsm: '240–280 GSM' },
-  { sport: 'Cricket / Tennis / Field Hockey', jerseyFrom: '$32.99', kitFrom: '$58.99', gsm: '160–220 GSM' },
+  { sport: 'Baseball / Softball', jerseyFrom: 'From $11.66', kitFrom: 'From $24.42/set', terms: '1-1000+ pcs • Free Shipping' },
+  { sport: 'Basketball / Volleyball', jerseyFrom: 'From $9.27 / $10.19', kitFrom: 'From $20.19/set', terms: '1-1000+ pcs • Free Shipping' },
+  { sport: 'American Football', jerseyFrom: 'From $16.24', kitFrom: 'From $36.44/set', terms: '1-1000+ pcs • Free Shipping' },
+  { sport: 'Soccer / Lacrosse', jerseyFrom: 'From $10.19', kitFrom: 'From $19.45 / $19.24', terms: '1-1000+ pcs • Free Shipping' },
+  { sport: 'Ice Hockey / Rugby', jerseyFrom: 'From $11.66 / $10.92', kitFrom: 'Full 6-Tier Table', terms: '1-1000+ pcs • Free Shipping' },
+  { sport: 'Wrestling / Esports / Flag', jerseyFrom: 'From $13.78 / $10.19', kitFrom: 'Full 6-Tier Table', terms: '1-1000+ pcs • Free Shipping' },
 ];
 
 export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
@@ -17,7 +17,7 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
     name: '',
     email: '',
     sport: 'Baseball',
-    quantity: '15',
+    quantity: '1',
     notes: ''
   });
   const [submitting, setSubmitting] = useState(false);
@@ -32,8 +32,8 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
         email: formData.email,
         phone: 'Homepage Quick Quote',
         sport: formData.sport,
-        quantity: parseInt(formData.quantity, 10) || 15,
-        message: `HOMEPAGE QUICK QUOTE:\nSport: ${formData.sport}\nQuantity: ${formData.quantity} sets\nNotes: ${formData.notes || 'Requesting 12h 3D mockup & volume quote'}`,
+        quantity: parseInt(formData.quantity, 10) || 1,
+        message: `HOMEPAGE QUICK QUOTE:\nSport: ${formData.sport}\nQuantity: ${formData.quantity} pieces\nNotes: ${formData.notes || 'Requesting 24-48h free digital mockup & 6-tier quote'}`,
         source: 'homepage_quick_quote'
       });
       setSubmitted(true);
@@ -47,17 +47,16 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
   return (
     <section className="w-full bg-white py-14 sm:py-20 border-t border-[var(--secondary)]/10">
       <div className="w-[96%] max-w-[1800px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Left: Factory-Direct Pricing Summary */}
         <div className="lg:col-span-7 space-y-5">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--accent)] flex items-center gap-1.5">
-              <Sparkles size={12} /> FACTORY-DIRECT VOLUME PRICING (15-SET MOQ)
+              <Sparkles size={12} /> NO MINIMUM ORDER • ALL-INCLUSIVE PRICING
             </span>
             <h2 className="text-2xl sm:text-4xl font-black uppercase text-[var(--secondary)] tracking-tight mt-1">
-              Transparent Team Uniform Rates
+              Transparent 6-Tier Team Rates
             </h2>
             <p className="text-xs sm:text-sm text-neutral-600 mt-2 max-w-2xl">
-              Initial custom team orders start at 15 sets (single re-orders supported for existing teams). Production runs 2–3 weeks in Sialkot, followed by 3–5 business days express air transit (shipping charges &amp; applicable local duties apply).
+              No minimum order: order one piece if that is all you need, and reorders also have no minimum. All prices include fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free 4-7 day express shipping (DHL/FedEx/UPS), and import duty.
             </p>
           </div>
 
@@ -66,9 +65,9 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
               <thead>
                 <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
                   <th className="py-3.5 px-4">Sport Discipline</th>
-                  <th className="py-3.5 px-4">Jersey From (15–24)</th>
-                  <th className="py-3.5 px-4">Full Kit From</th>
-                  <th className="py-3.5 px-4">Fabric Spec</th>
+                  <th className="py-3.5 px-4">Jersey (501-1000)</th>
+                  <th className="py-3.5 px-4">Full Set (501-1000)</th>
+                  <th className="py-3.5 px-4">Inclusions</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-neutral-200 font-medium">
@@ -81,7 +80,7 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
                     <td className="py-3.5 px-4 font-bold text-[var(--secondary)]">{row.sport}</td>
                     <td className="py-3.5 px-4 font-bold text-[var(--accent)]">{row.jerseyFrom}</td>
                     <td className="py-3.5 px-4">{row.kitFrom}</td>
-                    <td className="py-3.5 px-4 text-neutral-500 text-xs">{row.gsm}</td>
+                    <td className="py-3.5 px-4 text-neutral-500 text-xs">{row.terms}</td>
                   </tr>
                 ))}
               </tbody>
@@ -89,16 +88,15 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
           </div>
         </div>
 
-        {/* Right: Quick 3D Mockup & Quote Form */}
         <div className="lg:col-span-5 bg-[var(--primary)] p-6 sm:p-8 rounded-[4px] border border-[var(--secondary)]/15 shadow-lg">
           <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--accent)] block mb-1">
-            12-HOUR 3D MOCKUP DESK
+            FREE 24-48H DIGITAL MOCKUP
           </span>
           <h3 className="text-xl sm:text-2xl font-black uppercase text-[var(--secondary)] mb-2">
-            Start Your Team Quote
+            Start Your Custom Order
           </h3>
           <p className="text-xs text-neutral-600 mb-5">
-            Get a free 3D digital uniform proof &amp; exact air-freight quote within 12 business hours.
+            Free digital mockup within 24-48 hours with unlimited revisions. 10-day sample (credited to bulk), 15-25 days bulk production. Quote valid 30 days.
           </p>
 
           {submitted ? (
@@ -106,7 +104,7 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
               <Check className="mx-auto text-emerald-600" size={28} />
               <div className="text-sm font-black uppercase text-emerald-900">Quote Request Received</div>
               <p className="text-xs text-emerald-800">
-                Our Sialkot design desk will email your 3D mockup and locked volume pricing within 12 business hours.
+                Our design desk will email your free digital mockup and 6-tier quote within 24-48 hours.
               </p>
             </div>
           ) : (
@@ -146,16 +144,16 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
                   <option>Rugby</option>
                   <option>Volleyball</option>
                   <option>Wrestling</option>
+                  <option>Esports</option>
                   <option>Cricket</option>
                   <option>Tennis</option>
                   <option>Field Hockey</option>
-                  <option>Esports</option>
                 </select>
                 <input
                   type="number"
-                  min="15"
+                  min="1"
                   required
-                  placeholder="Quantity (Min 15 Sets) *"
+                  placeholder="Quantity (No Minimum) *"
                   value={formData.quantity}
                   onChange={(e) => setFormData((p) => ({ ...p, quantity: e.target.value }))}
                   className="w-full px-3 py-2.5 bg-white border border-[var(--secondary)]/20 rounded text-xs"
@@ -163,7 +161,7 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
               </div>
               <textarea
                 rows={3}
-                placeholder="Colors, team name, jersey + pants or jersey only..."
+                placeholder="Colors, team name, jersey + pants or sample request..."
                 value={formData.notes}
                 onChange={(e) => setFormData((p) => ({ ...p, notes: e.target.value }))}
                 className="w-full px-3 py-2.5 bg-white border border-[var(--secondary)]/20 rounded text-xs"
@@ -174,7 +172,7 @@ export default function HomePricingQuoteSection({ onSelectSport = () => {} }) {
                 className="w-full py-3 bg-[var(--accent)] text-white font-black text-xs uppercase tracking-widest rounded hover:opacity-95 transition flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Send size={14} />
-                {submitting ? 'Sending...' : 'Request Free 3D Proof & Quote'}
+                {submitting ? 'Sending...' : 'Request Free 24-48h Mockup'}
               </button>
             </form>
           )}

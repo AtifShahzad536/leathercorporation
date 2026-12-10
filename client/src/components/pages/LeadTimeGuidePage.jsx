@@ -48,7 +48,7 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
             Quick Answer for Coaches & Athletic Directors:
           </strong>
           <p>
-            Standard custom sublimated team uniforms take <strong>2 to 3 weeks</strong> in Sialkot factory production from signed design proof, followed by <strong>3 to 5 business days</strong> of express DHL/FedEx air transit (calculated shipping charges &amp; applicable local duties apply).
+            Free digital mockups are delivered within <strong>24 to 48 hours</strong> with unlimited revisions. One sample takes <strong>10 days</strong> (at the 1-20 piece price, credited in full against your bulk order). Bulk production takes <strong>15 to 25 days</strong> after mockup approval, followed by <strong>4 to 7 days</strong> of free express duty-paid shipping via DHL, FedEx, or UPS to 50+ countries.
           </p>
         </div>
 
@@ -62,10 +62,10 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
             <div className="p-4 bg-neutral-50 rounded border border-neutral-200">
               <h3 className="font-black text-base text-[var(--secondary)] mb-1 flex items-center gap-2">
                 <span className="w-6 h-6 rounded-full bg-[var(--secondary)] text-white flex items-center justify-center text-xs">1</span>
-                Stage 1: Digital 3D Mockup & Art Approval (12 to 24 Hours)
+                Stage 1: Free Digital Mockup &amp; Revisions (24 to 48 Hours)
               </h3>
               <p className="text-xs text-neutral-600">
-                You submit your team colors, vector crest, and sponsor logos. Our Sialkot design desk drafts a comprehensive 3D vector proof within 12 hours. Any adjustments to font, sleeve striping, or color codes are handled same-day until you give final approval.
+                You submit your team colors, crest, and sponsor logos. Our design desk drafts a free digital mockup within 24 to 48 hours with unlimited revisions and no design or setup fees until you give written approval.
               </p>
             </div>
 
@@ -92,10 +92,10 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
             <div className="p-4 bg-neutral-50 rounded border border-neutral-200">
               <h3 className="font-black text-base text-[var(--secondary)] mb-1 flex items-center gap-2">
                 <span className="w-6 h-6 rounded-full bg-[var(--secondary)] text-white flex items-center justify-center text-xs">4</span>
-                Stage 4: Quality Inspection, Sorting &amp; Express Air Shipping (3 to 5 Days)
+                Stage 4: Free Express Duty-Paid Shipping (4 to 7 Days)
               </h3>
               <p className="text-xs text-neutral-600">
-                Every jersey is inspected against your roster size sheet for correct spelling, number placement, and seam tensile strength. Kits are individually bagged by player name and shipped via DHL/FedEx express air freight (shipping charges &amp; applicable local import duties apply).
+                Every garment is inspected, privately labelled, and packaged at zero extra cost, then shipped via free express courier (DHL, FedEx, or UPS) with import duty paid and no surprise bill on delivery to 50+ countries.
               </p>
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
         {/* Comparison: Broker vs Factory Direct */}
         <div className="space-y-4">
           <h2 className="text-2xl font-black uppercase text-[var(--secondary)]">
-            Why US Dealers Take 5–6 Weeks While Hamlo Delivers in 2–3 Weeks
+            Why US Dealers Take 5–6 Weeks While Hamlo Delivers in 15-25 days bulk (10-day sample)
           </h2>
 
           <div className="overflow-x-auto border border-neutral-200 rounded">
@@ -120,7 +120,7 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
                 <tr>
                   <td className="p-3 font-bold">Art Proofing</td>
                   <td className="p-3 text-neutral-500">3 to 5 days (sales rep queues to graphic department)</td>
-                  <td className="p-3 font-semibold text-emerald-800">12 hours (direct to export art desk)</td>
+                  <td className="p-3 font-semibold text-emerald-800">24-48 hours (direct to export art desk)</td>
                 </tr>
                 <tr className="bg-neutral-50">
                   <td className="p-3 font-bold">Factory Queue</td>
@@ -161,13 +161,13 @@ export default function LeadTimeGuidePage({ onNavigateInquiry = () => {} }) {
         <div className="p-6 bg-gradient-to-r from-[var(--secondary)] to-[#15124b] text-white rounded text-center space-y-3">
           <h3 className="text-lg font-black uppercase">Need Uniforms Fast for Opening Day?</h3>
           <p className="text-xs text-white/80 max-w-md mx-auto">
-            Free rush production is available for qualifying teams when factory schedule permits. Send your roster today for a free 12-hour 3D proof.
+            Free rush production is available for qualifying teams when factory schedule permits. Send your roster today for a free 24-48 hour 3D proof.
           </p>
           <button
             onClick={() => onNavigateInquiry('Rush Order Uniform Request')}
             className="px-6 py-3 bg-[var(--accent)] text-white text-xs font-black uppercase tracking-wider rounded hover:opacity-90 transition cursor-pointer"
           >
-            Request Free 12-Hour 3D Proof & Timeline &rarr;
+            Request Free 24-48 hour 3D Proof & Timeline &rarr;
           </button>
         </div>
 

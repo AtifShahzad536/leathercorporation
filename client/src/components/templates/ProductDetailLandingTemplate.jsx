@@ -64,15 +64,16 @@ export default function ProductDetailLandingTemplate({
 
   // Unit Label next to Base Price (completely eliminates "per complete set (Jersey + Pant / Shorts)" confusion)
   const priceUnitLabel = useMemo(() => {
-    if (isSet) return 'per complete uniform set (15-24 tier)';
-    if (isPractice) return 'per practice jersey (15-24 tier)';
-    if (lowerName.includes('pant')) return 'per pant (15-24 tier)';
-    if (lowerName.includes('short')) return 'per shorts (15-24 tier)';
-    if (lowerName.includes('hoodie') || lowerName.includes('jacket') || lowerName.includes('parka')) return 'per piece (15-24 tier)';
-    if (lowerName.includes('sock')) return 'per pair (15-24 tier)';
-    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (15-24 tier)';
-    return 'per piece (15-24 tier)';
-  }, [isSet, isPractice, lowerName]);
+    if (product?.quoteOnly || product?.price === 'Quote') return 'Quote on Request (No Minimum)';
+    if (isSet) return 'per complete set (501-1000 From price)';
+    if (isPractice) return 'per practice jersey (501-1000 From price)';
+    if (lowerName.includes('pant')) return 'per pant (501-1000 From price)';
+    if (lowerName.includes('short')) return 'per shorts (501-1000 From price)';
+    if (lowerName.includes('hoodie') || lowerName.includes('jacket')) return 'per piece (501-1000 From price)';
+    if (lowerName.includes('sock')) return 'per pair (501-1000 From price)';
+    if (lowerName.includes('jersey') || lowerName.includes('sweater') || lowerName.includes('shirt')) return 'per jersey (501-1000 From price)';
+    return 'per piece (501-1000 From price)';
+  }, [product, isSet, isPractice, lowerName]);
 
   // Dynamic Volume Pricing Table column headers
   const singleItemColLabel = useMemo(() => {
@@ -115,8 +116,8 @@ export default function ProductDetailLandingTemplate({
       'Technical moisture-wicking athletic polyester wicks perspiration away instantaneously',
       'Reinforced flat-lock seams eliminate friction and underarm skin chafing',
       'Inclusive sizing spectrum spanning Youth YS through Adult 4XL',
-      '15-set team minimum; volume pricing scaled for team rosters',
-      'Rapid 12-hour 3D digital mockup turnaround before production begins'
+      'No minimum order; volume pricing scaled for team rosters',
+      'Rapid 24-48 hour 3D digital mockup turnaround before production begins'
     ];
   }, [product, productData]);
 
@@ -202,70 +203,52 @@ export default function ProductDetailLandingTemplate({
   // Safe active image index
   const safeActiveImageIdx = activeImageIdx < displayImages.length ? activeImageIdx : 0;
 
-  // 1. Dynamic Volume Price Table (Block 7) based on this specific product's exact published tiers
-  const parsedPrice = parseFloat(String(product?.price || basePrice).replace(/[^0-9.]/g, '')) || 49.99;
+  const isQuoteOnly = Boolean(product?.quoteOnly || product?.price === 'Quote' || !product?.tierPrices);
+  const parsedPrice = parseFloat(String(product?.tierPrices?.tier1 || product?.price || basePrice).replace(/[^0-9.]/g, '')) || 19.36;
 
   const volumeTiers = useMemo(() => {
-    // If product has exact 4-tier volume prices from DB / catalog:
-    const t1Jersey = product?.tierPrices?.tier1 ?? product?.volumeTiers?.[0]?.price ?? parsedPrice;
-    const t2Jersey = product?.tierPrices?.tier2 ?? product?.volumeTiers?.[1]?.price ?? (
-      // fallback calculation
-      Math.abs(t1Jersey - 49.99) < 1 ? 44.99 :
-      Math.abs(t1Jersey - 89.99) < 1 ? 84.99 :
-      Math.abs(t1Jersey - 44.99) < 1 ? 42.99 :
-      Math.max(12, Math.round((t1Jersey * 0.90) * 100) / 100)
-    );
-    const t3Jersey = product?.tierPrices?.tier3 ?? product?.volumeTiers?.[2]?.price ?? (
-      Math.abs(t1Jersey - 49.99) < 1 ? 42.99 :
-      Math.abs(t1Jersey - 89.99) < 1 ? 82.99 :
-      Math.abs(t1Jersey - 44.99) < 1 ? 41.99 :
-      Math.max(10, Math.round((t1Jersey * 0.85) * 100) / 100)
-    );
-    const t4Jersey = product?.tierPrices?.tier4 ?? product?.volumeTiers?.[3]?.price ?? (
-      Math.abs(t1Jersey - 49.99) < 1 ? 39.99 :
-      Math.abs(t1Jersey - 89.99) < 1 ? 79.99 :
-      Math.abs(t1Jersey - 44.99) < 1 ? 36.99 :
-      Math.max(8, Math.round((t1Jersey * 0.78) * 100) / 100)
-    );
-
-    const t1Set = Math.round((t1Jersey * 1.75) * 100) / 100;
-    const t2Set = Math.round((t2Jersey * 1.75) * 100) / 100;
-    const t3Set = Math.round((t3Jersey * 1.75) * 100) / 100;
-    const t4Set = Math.round((t4Jersey * 1.75) * 100) / 100;
+    if (isQuoteOnly) return [];
+    const tp = product?.tierPrices || {};
+    const t1 = Number(tp.tier1 ?? parsedPrice);
+    const t2 = Number(tp.tier2 ?? (t1 * 0.911));
+    const t3 = Number(tp.tier3 ?? (t1 * 0.826));
+    const t4 = Number(tp.tier4 ?? (t1 * 0.785));
+    const t5 = Number(tp.tier5 ?? (t1 * 0.671));
+    const t6 = Number(tp.tier6 ?? (t1 * 0.602));
 
     return [
-      { qty: '15 to 24', jersey: `$${t1Jersey.toFixed(2)}`, set: `$${t1Set.toFixed(2)}`, save: 'Base price', note: '-' },
-      { qty: '25 to 50', jersey: `$${t2Jersey.toFixed(2)}`, set: `$${t2Set.toFixed(2)}`, save: t1Jersey > t2Jersey ? `Save $${(t1Jersey - t2Jersey).toFixed(2)} / each` : 'Standard', note: '-' },
-      { qty: '51 to 100', jersey: `$${t3Jersey.toFixed(2)}`, set: `$${t3Set.toFixed(2)}`, save: t1Jersey > t3Jersey ? `Save $${(t1Jersey - t3Jersey).toFixed(2)} / each` : 'Standard', note: '-' },
-      { qty: '101+', jersey: `$${t4Jersey.toFixed(2)}`, set: `$${t4Set.toFixed(2)}`, save: t1Jersey > t4Jersey ? `Save $${(t1Jersey - t4Jersey).toFixed(2)} / each` : 'Standard', note: 'Best Value' }
+      { qty: '1-20', raw: t1, unit: `$${t1.toFixed(2)}`, save: 'Sample / Small Order', note: '-' },
+      { qty: '21-50', raw: t2, unit: `$${t2.toFixed(2)}`, save: `Save $${(t1 - t2).toFixed(2)} / ea`, note: '-' },
+      { qty: '51-100', raw: t3, unit: `$${t3.toFixed(2)}`, save: `Save $${(t1 - t3).toFixed(2)} / ea`, note: '-' },
+      { qty: '101-200', raw: t4, unit: `$${t4.toFixed(2)}`, save: `Save $${(t1 - t4).toFixed(2)} / ea`, note: '-' },
+      { qty: '201-500', raw: t5, unit: `$${t5.toFixed(2)}`, save: `Save $${(t1 - t5).toFixed(2)} / ea`, note: '-' },
+      { qty: '501-1000', raw: t6, unit: `$${t6.toFixed(2)}`, save: `Save $${(t1 - t6).toFixed(2)} / ea`, note: 'Best Value' }
     ];
-  }, [parsedPrice, product]);
+  }, [isQuoteOnly, parsedPrice, product]);
 
-  // 2. Dynamic In-Page Price Calculator (Block 18)
-  const [calcQty, setCalcQty] = useState(15);
+  // 2. Dynamic In-Page Price Calculator matching exact 6-tier table
+  const [calcQty, setCalcQty] = useState(1);
   const [calcFormat, setCalcFormat] = useState(isSet ? 'set' : 'jersey');
 
-  // Keep calcFormat in sync when product changes
   useEffect(() => {
     setCalcFormat(isSet ? 'set' : 'jersey');
   }, [isSet]);
 
   const getCalcRate = () => {
-    let rate = 0;
-    if (calcFormat === 'set') {
-      if (calcQty >= 101) rate = parseFloat(volumeTiers[3].set.replace('$', ''));
-      else if (calcQty >= 51) rate = parseFloat(volumeTiers[2].set.replace('$', ''));
-      else if (calcQty >= 25) rate = parseFloat(volumeTiers[1].set.replace('$', ''));
-      else rate = parseFloat(volumeTiers[0].set.replace('$', ''));
-    } else {
-      if (calcQty >= 101) rate = parseFloat(volumeTiers[3].jersey.replace('$', ''));
-      else if (calcQty >= 51) rate = parseFloat(volumeTiers[2].jersey.replace('$', ''));
-      else if (calcQty >= 25) rate = parseFloat(volumeTiers[1].jersey.replace('$', ''));
-      else rate = parseFloat(volumeTiers[0].jersey.replace('$', ''));
+    if (isQuoteOnly || volumeTiers.length === 0) {
+      return { unit: 'Quote', total: 'Quote on Request', tierLabel: 'Custom Quote' };
     }
+    let tier = volumeTiers[0];
+    if (calcQty >= 501) tier = volumeTiers[5];
+    else if (calcQty >= 201) tier = volumeTiers[4];
+    else if (calcQty >= 101) tier = volumeTiers[3];
+    else if (calcQty >= 51) tier = volumeTiers[2];
+    else if (calcQty >= 21) tier = volumeTiers[1];
+
     return {
-      unit: rate.toFixed(2),
-      total: (calcQty * rate).toFixed(2)
+      unit: tier.raw.toFixed(2),
+      total: (calcQty * tier.raw).toFixed(2),
+      tierLabel: `${tier.qty} pcs`
     };
   };
   const calcResult = getCalcRate();
@@ -274,7 +257,7 @@ export default function ProductDetailLandingTemplate({
   const invoiceData = useMemo(() => {
     const isSetOrder = isSet;
     const itemLabel = isSetOrder ? '25 Match Uniform Sets' : (isPractice ? '25 Practice Jerseys' : (lowerName.includes('pant') ? '25 Team Pants' : '25 Game Jerseys'));
-    const unitPrice = parseFloat(String(volumeTiers[1] ? (isSetOrder ? volumeTiers[1].set : volumeTiers[1].jersey) : parsedPrice).replace(/[^0-9.]/g, '')) || 42.99;
+    const unitPrice = Number(volumeTiers[1]?.raw ?? parsedPrice) || 17.64;
     const hamloTotal = (25 * unitPrice).toFixed(2);
     const resellerUnit = (unitPrice + 12.00).toFixed(2);
     const resellerBase = (25 * parseFloat(resellerUnit)).toFixed(2);
@@ -307,13 +290,13 @@ export default function ProductDetailLandingTemplate({
       title: 'Pro Tackle Twill',
       desc: 'Heavy-duty stitched fabric lettering and numbers offering authentic collegiate 3D texture.',
       bestFor: 'Back numbers, front team script, captain badges',
-      priceStatus: '+$5/name, +$5/number'
+      priceStatus: 'Upgrade Quoted'
     },
     {
       title: 'High-Density Embroidery',
-      desc: 'Raised multi-thread needlework with over 15,000 stitches for durable, prominent texture.',
+      desc: 'Raised multi-thread needlework for durable, prominent chest crests and patches.',
       bestFor: 'Left chest club crests, sleeve tournament patches',
-      priceStatus: 'From $3.50 / crest'
+      priceStatus: 'Up to 15,000 Stitches Included'
     },
     {
       title: 'Silicone Screen Printing',
@@ -409,7 +392,7 @@ export default function ProductDetailLandingTemplate({
     return [
       {
         q: `What is the exact turnaround time for this ${sport} uniform set?`,
-        a: `Free 3D digital mockups are delivered within 12 hours. Once your design proof and roster size sheet are approved, standard factory production is 10 to 12 working days, followed by 3 to 5 business days express DHL/FedEx shipping directly to your doorstep.`
+        a: `Free 3D digital mockups are delivered within 24-48 hours. Once your design proof and roster size sheet are approved, standard factory production is 10 to 12 working days, followed by 4 to 7 days express DHL/FedEx shipping directly to your doorstep.`
       },
       {
         q: `Are player names, numbers, and sponsor logos included in the base price?`,
@@ -425,7 +408,7 @@ export default function ProductDetailLandingTemplate({
       },
       {
         q: `How does international air shipping and import duty work?`,
-        a: `Orders ship via express DHL/FedEx air freight (3-5 business days after 2-3 week Sialkot production). Calculated shipping charges apply, and buyers are responsible for applicable local import duties unless arranged in writing.`
+        a: `Orders ship via express DHL/FedEx air freight (4-7 days after 2-3 week Sialkot production). Calculated free express shipping, duty included, and buyers are responsible for applicable local import duties unless arranged in writing.`
       },
       {
         q: `Do you accept official School or University Purchase Orders (POs)?`,
@@ -536,7 +519,7 @@ export default function ProductDetailLandingTemplate({
     <>
       <SEO
         title={`${productName} by HAMLO SPORTS`}
-        description={`Custom ${sport.toLowerCase()} ${productName.toLowerCase()} with team names, numbers and logos included. 15-set MOQ, free 12-hour 3D mockup, sizes YS-4XL.`}
+        description={`Custom ${sport.toLowerCase()} ${productName.toLowerCase()} with team names, numbers and logos included. No minimum order, free 24-48 hour 3D mockup, sizes YS-4XL.`}
         canonical={productCanonical}
         ogImage={images?.[0] || product?.image}
       />
@@ -547,7 +530,7 @@ export default function ProductDetailLandingTemplate({
         <div className="w-full bg-[var(--secondary)] text-white py-2 text-[10px] sm:text-xs uppercase font-bold tracking-widest text-center border-b border-white/10">
           <div className="w-[96%] max-w-[1800px] mx-auto flex items-center justify-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[var(--accent)] animate-pulse" />
-            <span>SIALKOT FACTORY DIRECT • 15-SET MOQ • FREE 12-HOUR 3D MOCKUP • EXPRESS AIR FREIGHT</span>
+            <span>SIALKOT FACTORY DIRECT • No minimum order • FREE 24-48 hour 3D MOCKUP • EXPRESS AIR FREIGHT</span>
           </div>
         </div>
 
@@ -692,56 +675,65 @@ export default function ProductDetailLandingTemplate({
         <section className="w-[96%] max-w-[1800px] mx-auto my-12 sm:my-16">
           <div className="text-center mb-8">
             <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--accent)]">
-              TRANSPARENT VOLUME TIERS
+              TRANSPARENT 6-TIER PRICING
             </span>
             <h2 className="text-2xl sm:text-3xl font-black uppercase text-[var(--secondary)] mt-1">
-              PER-PLAYER VOLUME PRICING
+              ALL-INCLUSIVE VOLUME PRICING (USD {isSet ? 'PER SET' : 'PER PIECE'})
             </h2>
             <p className="text-xs text-[var(--secondary)]/60 mt-1">
-              All prices include sublimated names, numbers, and sponsor logos. Shipping charges apply (duties pre-paid).
+              No minimum order (order 1 piece, reorders also no minimum). Includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4-7 days), and import duty.
             </p>
           </div>
 
-          <div className="overflow-x-auto bg-white rounded-[3px] border border-[var(--secondary)]/10 shadow-lg">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
-                  <th className="py-4 px-6">Quantity Roster Tier</th>
-                  <th className="py-4 px-4">{singleItemColLabel}</th>
-                  <th className="py-4 px-4">{setColLabel}</th>
-                  <th className="py-4 px-4">You Save</th>
-                  <th className="py-4 px-4">Status</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[var(--secondary)]/10 font-medium">
-                {volumeTiers.map((tier, idx) => (
-                  <tr key={idx} className={`hover:bg-neutral-50 ${tier.note === 'Best Value' ? 'bg-amber-50/50' : ''}`}>
-                    <td className="py-4 px-6 font-bold text-[var(--secondary)]">{tier.qty} Players</td>
-                    <td className="py-4 px-4">{tier.jersey}</td>
-                    <td className="py-4 px-4 font-black text-[var(--secondary)]">{tier.set}</td>
-                    <td className="py-4 px-4 text-emerald-600 font-semibold">{tier.save}</td>
-                    <td className="py-4 px-4">
-                      {tier.note === 'Best Value' ? (
-                        <span className="bg-[var(--accent)] text-white text-[9px] font-black uppercase px-2 py-0.5 rounded">
-                          Best Value
-                        </span>
-                      ) : (
-                        <span className="text-neutral-400 text-xs">-</span>
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <div className="p-4 bg-neutral-100/70 text-[11px] text-[var(--secondary)]/70 flex flex-wrap justify-between items-center border-t border-[var(--secondary)]/10">
-              {isPractice ? (
-                <span>✓ 100% Molecular Dye-Sublimation Included (Zero setup fees, lightweight breathable mesh for daily training)</span>
-              ) : (
-                <span>✓ Optional Pro Tackle Twill (Game Jerseys): +$5 per player name, +$5 per number</span>
-              )}
-              <span>✓ Permanent vector storage for single-player reorders</span>
+          {isQuoteOnly ? (
+            <div className="bg-white rounded-[3px] border border-[var(--secondary)]/15 p-8 text-center shadow-lg">
+              <div className="text-lg font-black uppercase text-[var(--secondary)] mb-2">Quote on Request</div>
+              <p className="text-xs text-neutral-600 max-w-xl mx-auto mb-4">
+                This specialty item is quoted per custom specification. Free 24-48 hour digital mockup with unlimited revisions and no design or setup fees.
+              </p>
+              <a
+                href="#quote-form"
+                className="inline-block px-6 py-2.5 bg-[var(--accent)] text-white text-xs font-black uppercase tracking-wider rounded-[3px]"
+              >
+                Request Custom Quote
+              </a>
             </div>
-          </div>
+          ) : (
+            <div className="overflow-x-auto bg-white rounded-[3px] border border-[var(--secondary)]/10 shadow-lg">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-[var(--secondary)] text-white text-[11px] uppercase tracking-wider">
+                    <th className="py-4 px-6">Quantity Tier</th>
+                    <th className="py-4 px-4">{isSet ? 'Price Per Set (USD)' : 'Price Per Piece (USD)'}</th>
+                    <th className="py-4 px-4">Savings vs 1-20</th>
+                    <th className="py-4 px-4">Status</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[var(--secondary)]/10 font-medium">
+                  {volumeTiers.map((tier, idx) => (
+                    <tr key={idx} className={`hover:bg-neutral-50 ${tier.note === 'Best Value' ? 'bg-amber-50/50' : ''}`}>
+                      <td className="py-4 px-6 font-bold text-[var(--secondary)]">{tier.qty} Pieces</td>
+                      <td className="py-4 px-4 font-black text-[var(--secondary)]">{tier.unit}</td>
+                      <td className="py-4 px-4 text-emerald-600 font-semibold">{tier.save}</td>
+                      <td className="py-4 px-4">
+                        {tier.note === 'Best Value' ? (
+                          <span className="bg-[var(--accent)] text-white text-[9px] font-black uppercase px-2 py-0.5 rounded">
+                            From Price
+                          </span>
+                        ) : (
+                          <span className="text-neutral-400 text-xs">-</span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <div className="p-4 bg-neutral-100/70 text-[11px] text-[var(--secondary)]/70 flex flex-wrap justify-between items-center gap-2 border-t border-[var(--secondary)]/10">
+                <span>✓ 10-day sample at 1-20 price (credited in full against bulk order)</span>
+                <span>✓ Free 24-48h digital mockup, zero setup/labelling fees, 50% deposit / 50% before dispatch</span>
+              </div>
+            </div>
+          )}
         </section>
 
         {/* ── BLOCK 8: REAL-COST COMPARISON (2 INVOICES - PAGE 5 SPEC) ─────────── */}
@@ -963,24 +955,28 @@ export default function ProductDetailLandingTemplate({
 
               <input
                 type="range"
-                min="15"
-                max="150"
+                min="1"
+                max="600"
                 step="1"
                 value={calcQty}
                 onChange={(e) => setCalcQty(Number(e.target.value))}
                 className="w-full accent-[var(--accent)] cursor-pointer"
               />
               <div className="flex justify-between text-[10px] text-neutral-400 mt-1">
-                <span>15 Players (MOQ)</span>
-                <span>{calcQty} Roster</span>
-                <span>150+ Players</span>
+                <span>1 (No Min)</span>
+                <span>{calcQty} Pcs ({calcResult.tierLabel})</span>
+                <span>501-1000</span>
               </div>
             </div>
 
             <div className="w-full md:w-auto p-6 bg-neutral-50 rounded border border-neutral-200 text-center flex flex-col items-center">
-              <span className="text-[10px] font-bold uppercase text-neutral-500">Estimated Total:</span>
-              <span className="text-3xl font-black text-[var(--secondary)] mb-1">${calcResult.total}</span>
-              <span className="text-xs font-bold text-emerald-600 mb-4">(${calcResult.unit} per player)</span>
+              <span className="text-[10px] font-bold uppercase text-neutral-500">All-Inclusive Total:</span>
+              <span className="text-3xl font-black text-[var(--secondary)] mb-1">
+                {isQuoteOnly ? 'Quote' : `$${calcResult.total}`}
+              </span>
+              <span className="text-xs font-bold text-emerald-600 mb-4">
+                {isQuoteOnly ? 'Custom Quote on Request' : `($${calcResult.unit} per ${isSet ? 'set' : 'piece'} • Free Shipping & Duty)`}
+              </span>
 
               <div className="flex flex-col gap-2 w-full">
                 <button
@@ -1051,7 +1047,7 @@ export default function ProductDetailLandingTemplate({
                   Varsity and JV athletic programs can bundle primary home kits, road away jerseys, training pullovers, and sideline warmups onto a single HAMLO SPORTS order so all rosters maximize bulk pricing together. We gladly accept official school district and booster club Purchase Orders (POs) with standard Net 30 terms.
                 </p>
                 <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
-                  A standard high school program package includes home and away match jerseys, sublimated socks, and reversible scrimmage tops for daily practice. Submit your official school pantone colors and vector crest, and our design team will render high-definition 3D proofs within 12 hours.
+                  A standard high school program package includes home and away match jerseys, sublimated socks, and reversible scrimmage tops for daily practice. Submit your official school pantone colors and vector crest, and our design team will render high-definition 3D proofs within 24-48 hours.
                 </p>
               </div>
             </div>
@@ -1112,7 +1108,7 @@ export default function ProductDetailLandingTemplate({
                 </h3>
               </div>
               <p className="text-xs text-white/70 max-w-md">
-                Approve your design with HAMLO SPORTS at least 33 days before your tournament or playoff date. Standard production takes 2 to 3 weeks, express air shipping takes 3 to 5 days, keeping a week margin for late roster additions.
+                Approve your design with HAMLO SPORTS at least 33 days before your tournament or playoff date. Standard production takes 15 to 25 days bulk (10-day sample), express air shipping takes 3 to 5 days, keeping a week margin for late roster additions.
               </p>
             </div>
 

@@ -38,7 +38,7 @@ function resolveImageUrl(img) {
 
 const SEO = memo(({
   title = 'Custom Team Uniforms by HAMLO SPORTS Sialkot',
-  description = 'Factory direct custom team sports uniforms and sublimated athletic apparel manufactured in Sialkot, Pakistan. 12-hour free 3D mockups, 15-set team MOQ, and 3–5 day express air shipping (shipping charges apply).',
+  description = 'Factory direct custom team uniforms and sublimated athletic apparel from Sialkot, Pakistan. No minimum order, free 24-48h mockups, free express duty-paid shipping (4-7 days).',
   canonical,
   keywords = 'custom sports uniforms, custom baseball jerseys, basketball uniforms, soccer kits, sublimation sportswear, athletic wear manufacturer Sialkot',
   ogImage = '/favicon.svg',

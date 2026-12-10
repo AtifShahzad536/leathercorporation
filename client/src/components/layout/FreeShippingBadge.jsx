@@ -20,10 +20,10 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
   }, []);
 
   const rotatingBenefits = [
-    '3-5 DAY AIR',
-    '12H 3D PROOF',
-    'SIALKOT DIRECT',
-    '15 SPORTS'
+    'NO MINIMUM ORDER',
+    'FREE EXPRESS',
+    'DUTY INCLUDED',
+    '24-48H MOCKUP'
   ];
 
   useEffect(() => {
@@ -85,10 +85,10 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
               </div>
 
               <div className="text-center mt-2 space-y-0.5 relative z-10">
-                <span className="text-[9px] font-black tracking-widest text-orange-300 block leading-none uppercase">15-SET</span>
-                <span className="text-[11px] font-black tracking-wider text-white block leading-tight uppercase">MOQ</span>
+                <span className="text-[9px] font-black tracking-widest text-orange-300 block leading-none uppercase">NO MIN</span>
+                <span className="text-[11px] font-black tracking-wider text-white block leading-tight uppercase">1 PC+</span>
                 <div className="w-6 h-[2px] bg-orange-400/80 mx-auto my-1 rounded-full" />
-                <span className="text-[7.5px] font-bold tracking-wider text-white/85 block leading-none uppercase">2-3 WK PROD</span>
+                <span className="text-[7.5px] font-bold tracking-wider text-white/85 block leading-none uppercase">4-7 DAY DHL</span>
               </div>
 
               <div className="mt-2.5 w-full bg-black/40 py-1 px-1 rounded text-center border border-white/15 relative z-10 h-[20px] flex items-center justify-center overflow-hidden">
@@ -135,10 +135,10 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
                   <Plane size={13} /> FACTORY PRODUCTION & EXPRESS AIR
                 </div>
                 <h2 className="text-2xl font-black uppercase tracking-tight leading-tight">
-                  15-SET MOQ & DELIVERY TIMELINE
+                  No minimum order & DELIVERY TIMELINE
                 </h2>
                 <p className="text-xs text-white/75 mt-1 leading-relaxed">
-                  Custom orders ship worldwide via DHL Express & FedEx Priority (calculated shipping charges apply).
+                  Custom orders ship worldwide via DHL Express & FedEx Priority (calculated free express shipping, duty included).
                 </p>
               </div>
 
@@ -150,15 +150,15 @@ export default function FreeShippingBadge({ onNavigateInquiry = () => {} }) {
                   <ul className="space-y-2 text-[11px] text-slate-700">
                     <li className="flex items-start gap-2">
                       <Check size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                      <span><strong>15-Set Minimum Order (MOQ):</strong> Initial team orders start at 15 sets per design.</span>
+                      <span><strong>No Minimum Order:</strong> Order 1 piece if that is all you need; reorders also have no minimum.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Check size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                      <span><strong>2–3 Weeks Production:</strong> Tailored in Sialkot after you approve your 12-hour 3D mockup.</span>
+                      <span><strong>15-25 days bulk (10-day sample) Production:</strong> Tailored in Sialkot after you approve your 24-48 hour 3D mockup.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Check size={14} className="text-emerald-600 flex-shrink-0 mt-0.5" />
-                      <span><strong>3–5 Business Days Air Transit:</strong> Tracked DHL/FedEx shipping (shipping charges & local duties apply).</span>
+                      <span><strong>3–5 Business Days Air Transit:</strong> Tracked DHL/FedEx shipping (free express shipping & duty included).</span>
                     </li>
                   </ul>
                 </div>

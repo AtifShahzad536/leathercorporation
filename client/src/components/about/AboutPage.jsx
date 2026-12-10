@@ -44,7 +44,7 @@ export default function AboutPage({
     { year: '2011', title: 'Founding of Sialkot Athletic Workshop', desc: 'Established in Sialkot, Pakistan, crafting custom stitched athletic uniforms and teamwear for regional clubs.' },
     { year: '2015', title: 'Industrial Wide-Format Dye-Sublimation', desc: 'Introduced high-definition wide-format sublimation printers, eliminating cracking screen prints for breathable performance wear.' },
     { year: '2020', title: 'Laser Tackle Twill & Collegiate Expansion', desc: 'Integrated multi-head laser cutting systems to manufacture authentic zigzag tackle twill uniforms for US & international teams.' },
-    { year: '2026', title: 'HAMLO SPORTS Factory Direct to 35+ Countries', desc: '296 verified product designs across 15 athletic disciplines, serving high schools, colleges, and club directors with a 15-set team MOQ.' }
+    { year: '2026', title: 'HAMLO SPORTS Factory Direct to 50+ countries', desc: '296 verified product designs across 15 athletic disciplines, serving high schools, colleges, and club directors with a No Minimum Order.' }
   ];
 
   const stats = [
@@ -65,7 +65,7 @@ export default function AboutPage({
     {
       date: 'February 2026',
       tag: 'TECH UPGRADE',
-      title: 'HAMLO SPORTS Expands 12-Hour 3D Digital Mockup Engine for Coaches',
+      title: 'HAMLO SPORTS Expands 24-48 hour 3D Digital Mockup Engine for Coaches',
       desc: 'Enabling athletic directors and league organizers to approve photorealistic 3D uniform renders, roster spelling, and Pantone color accuracy before fabric cutting.'
     },
     {
@@ -112,7 +112,7 @@ export default function AboutPage({
               ABOUT HAMLO SPORTS
             </h1>
             <p className="text-xs sm:text-sm text-white/75 leading-relaxed max-w-2xl font-light">
-              Since 2011, HAMLO SPORTS has engineered, manufactured, and exported custom sublimated athletic uniforms and teamwear from Sialkot, Pakistan to champions, collegiate programs, and sports leagues across 35+ countries.
+              Since 2011, HAMLO SPORTS has engineered, manufactured, and exported custom sublimated athletic uniforms and teamwear from Sialkot, Pakistan to champions, collegiate programs, and sports leagues across 50+ countries.
             </p>
           </div>
           <div className="absolute right-[-40px] bottom-[-40px] opacity-10 pointer-events-none">
@@ -187,8 +187,8 @@ export default function AboutPage({
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-4">
               <div className="p-5 border border-neutral-200 rounded-[3px]">
                 <Zap size={22} className="text-[var(--accent)] mb-2" />
-                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">12-Hour Mockup Turnaround</h3>
-                <p className="text-xs text-neutral-600">Digital artwork teams render accurate team crests, player names, and Pantone swatches within 12 hours.</p>
+                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">24-48 hour Mockup Turnaround</h3>
+                <p className="text-xs text-neutral-600">Digital artwork teams render accurate team crests, player names, and Pantone swatches within 24-48 hours.</p>
               </div>
               <div className="p-5 border border-neutral-200 rounded-[3px]">
                 <ShieldCheck size={22} className="text-[var(--accent)] mb-2" />
@@ -197,8 +197,8 @@ export default function AboutPage({
               </div>
               <div className="p-5 border border-neutral-200 rounded-[3px]">
                 <Layers size={22} className="text-[var(--accent)] mb-2" />
-                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">15-Set Team Minimum (MOQ)</h3>
-                <p className="text-xs text-neutral-600">Initial custom orders start at 15 sets per design, with re-order support for existing rosters.</p>
+                <h3 className="font-bold text-sm uppercase text-[var(--secondary)] mb-1">No minimum order (MOQ)</h3>
+                <p className="text-xs text-neutral-600">No minimum order: order one piece if that is all you need, and reorders also have no minimum.</p>
               </div>
             </div>
           </div>

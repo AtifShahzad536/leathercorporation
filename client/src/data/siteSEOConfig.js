@@ -6,22 +6,22 @@
 export const siteSEOConfig = {
   brandName: 'HAMLO SPORTS',
   factoryLocation: 'Sialkot, Pakistan',
-  differentiator: 'Factory Direct, No Middleman • Free Mockup in 12 Hours',
-  shippingPolicy: 'Shipping charges apply - DDP delivery with duties paid',
+  differentiator: 'Factory Direct, No Middleman • Free Mockup in 24-48 hours',
+  shippingPolicy: 'free express shipping, duty included - DDP delivery with duties paid',
 
   // Page-Specific Meta & Keywords Map
   pages: {
     home: {
       title: 'Custom Team Sports Uniforms - Factory Direct, No Middleman | HAMLO SPORTS',
-      description: 'Factory-direct custom team uniforms shipped door-to-door to the USA. Free 12-hour mockup, DDP delivery with duties paid, low minimums. Get a free quote.',
+      description: 'Factory-direct custom team uniforms shipped door-to-door to the USA. Free 24-48 hour mockup, DDP delivery with duties paid, low minimums. Get a free quote.',
       h1: 'Custom Team Uniforms, Factory Direct to the USA',
       primaryKeyword: 'custom team uniforms',
       supportingKeywords: ['custom sports uniforms', 'custom team sportswear', 'factory direct team uniforms USA'],
       canonical: '/'
     },
     soccer: {
-      title: 'Custom Soccer Jerseys & Uniforms - Free Mockup in 12 Hours | HAMLO SPORTS',
-      description: 'Custom sublimated soccer jerseys and full kits for youth, high school, club and travel teams. Free 12-hour mockup, NFHS/NCAA compliant, DDP delivery to the USA.',
+      title: 'Custom Soccer Jerseys & Uniforms - Free Mockup in 24-48 hours | HAMLO SPORTS',
+      description: 'Custom sublimated soccer jerseys and full kits for youth, high school, club and travel teams. Free 24-48 hour mockup, NFHS/NCAA compliant, DDP delivery to the USA.',
       h1: 'Custom Soccer Jerseys & Uniforms',
       primaryKeyword: 'custom soccer jerseys',
       supportingKeywords: ['custom soccer uniforms', 'sublimated soccer jerseys', 'youth soccer uniforms', 'club soccer uniforms', 'high school soccer jerseys'],
@@ -29,7 +29,7 @@ export const siteSEOConfig = {
     },
     basketball: {
       title: 'Custom Basketball Jerseys & Uniforms - AAU, School & Youth | HAMLO SPORTS',
-      description: 'Custom basketball jerseys, reversible tops and mesh shorts for AAU, high school and youth teams. Free 12-hour mockup and fast DDP shipping to the USA.',
+      description: 'Custom basketball jerseys, reversible tops and mesh shorts for AAU, high school and youth teams. Free 24-48 hour mockup and fast DDP shipping to the USA.',
       h1: 'Custom Basketball Jerseys & Uniforms',
       primaryKeyword: 'custom basketball jerseys',
       supportingKeywords: ['custom basketball uniforms', 'AAU basketball jerseys', 'reversible basketball jerseys', 'youth basketball uniforms', 'basketball uniform packages'],
@@ -45,7 +45,7 @@ export const siteSEOConfig = {
     },
     volleyball: {
       title: 'Custom Volleyball Jerseys & Uniforms - Club, School, Libero | HAMLO SPORTS',
-      description: 'Custom volleyball jerseys, spandex shorts and libero jerseys for club, high school and youth teams. Vibrant sublimation, free 12-hour mockup, DDP USA delivery.',
+      description: 'Custom volleyball jerseys, spandex shorts and libero jerseys for club, high school and youth teams. Vibrant sublimation, free 24-48 hour mockup, DDP USA delivery.',
       h1: 'Custom Volleyball Jerseys & Uniforms',
       primaryKeyword: 'custom volleyball jerseys',
       supportingKeywords: ['custom volleyball uniforms', 'volleyball libero jerseys', 'club volleyball jerseys', 'high school volleyball uniforms'],
@@ -61,7 +61,7 @@ export const siteSEOConfig = {
     },
     goalkeeper: {
       title: 'Custom Goalkeeper Jerseys & Gloves - Padded Kits | HAMLO SPORTS',
-      description: 'Custom goalkeeper jerseys, padded shorts and German-latex gloves for youth, high school and club keepers. Free 12-hour mockup, DDP delivery to the USA.',
+      description: 'Custom goalkeeper jerseys, padded shorts and German-latex gloves for youth, high school and club keepers. Free 24-48 hour mockup, DDP delivery to the USA.',
       h1: 'Custom Goalkeeper Jerseys, Kits & Gloves',
       primaryKeyword: 'custom goalkeeper jerseys',
       supportingKeywords: ['soccer goalkeeper gloves', 'goalkeeper uniform sets', 'padded goalkeeper jerseys'],

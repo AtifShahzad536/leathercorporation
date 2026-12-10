@@ -78,7 +78,7 @@ export default function ReviewsPage({ onNavigateInquiry = () => {} }) {
             HAMLO SPORTS Customer Reviews
           </h1>
           <p className="text-xs sm:text-sm text-white/70 max-w-xl mx-auto">
-            Serving youth clubs, varsity athletic directors, and team associations across 35+ countries since 2011.
+            Serving youth clubs, varsity athletic directors, and team associations across 50+ countries since 2011.
           </p>
 
           <div className="flex items-center justify-center gap-2 mt-6">
@@ -139,7 +139,7 @@ export default function ReviewsPage({ onNavigateInquiry = () => {} }) {
               Ready to outfit your team factory-direct?
             </h3>
             <p className="text-xs text-white/70 mt-1">
-              Get a custom 3D design proof within 12 business hours. 15-set team minimum order (single re-orders supported).
+              Get a custom 3D design proof within 24-48 hours. No minimum order (single re-orders supported).
             </p>
           </div>
           <button

@@ -87,7 +87,7 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
             <div>
               <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. How We Use Your Information</h2>
               <p>
-                Your information is used strictly to prepare free 12-hour 3D design proofs, process factory production orders, coordinate DHL/FedEx door-to-door freight, and archive your vector designs for effortless single-player reorders in future seasons. We never sell, rent, or trade your data to third-party marketing brokers.
+                Your information is used strictly to prepare free 24-48 hour 3D design proofs, process factory production orders, coordinate DHL/FedEx door-to-door freight, and archive your vector designs for effortless single-player reorders in future seasons. We never sell, rent, or trade your data to third-party marketing brokers.
               </p>
             </div>
             <div>
@@ -109,27 +109,27 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
         {activeTab === 'terms' && (
           <div className="space-y-6">
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Order Agreement & Production Approval</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Order Agreement, Mockups &amp; Samples</h2>
               <p>
-                Nothing enters physical fabric cutting, digital dye-sublimation, or embroidery until you provide signed written approval of your multi-angle 3D digital proof and final roster breakdown (sizes, names, numbers). Once approved, changes to sizes or artwork cannot be made without incurring factory setup costs.
+                Nothing enters physical cutting or printing until you provide written approval of your free digital mockup (delivered within 24 to 48 hours with unlimited revisions and no design or setup fees). One sample is available at the 1-20 piece price in 10 days and credited in full against your bulk order. Bulk production takes 15 to 25 days after mockup approval.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Pricing, Volume Tiers & Invoicing</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. 6-Tier All-Inclusive Pricing &amp; Payment</h2>
               <p>
-                Published unit rates are based on cumulative roster counts per order. All 4 volume brackets (1-24, 25-50, 51-100, 101+) apply across uniform packages. Base dye-sublimated lettering, numbers, and sponsor crests are 100% included with zero setup surcharges. Optional premium tackle twill stitching is priced at +$5 per name and +$5 per number.
+                All prices are quoted in USD across six quantity brackets (1-20, 21-50, 51-100, 101-200, 201-500, 501-1000) and include fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping, and import duty. Payment is 50% deposit and 50% before dispatch (orders under $500 paid in full upfront). Quotes are valid for 30 days.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. School & University Purchase Orders (POs)</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. No Minimum Order &amp; Tolerances</h2>
               <p>
-                We gladly accept official School District, University, Booster Club, and Military Recreational Purchase Orders with standard Net 30 terms. Production commences immediately upon receipt of the official PO document and signed proof.
+                There is no minimum order quantity: you can order one single piece at the 1-20 price, and reorders also have no minimum. Quantities within 10% are treated as fulfilled, with the balance refunded or credited.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Vector Artwork & Storage</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Vector Artwork &amp; Reorders</h2>
               <p>
-                We maintain vector artwork templates and color formulas permanently in our factory database. Single-player replacement jerseys or add-ons throughout the season are honored at your team's volume rate.
+                We maintain vector artwork templates and color formulas permanently in our factory database so reorders have no minimum.
               </p>
             </div>
           </div>
@@ -171,27 +171,27 @@ export default function LegalPolicyPage({ initialTab = 'privacy', onNavigateInqu
         {activeTab === 'shipping' && (
           <div className="space-y-6">
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Turnaround Timelines</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">1. Sample &amp; Bulk Production Timelines</h2>
               <p>
-                Standard factory production is <strong>2 to 3 weeks</strong> following your final 3D proof approval, followed by <strong>3 to 5 business days</strong> for express international air transit via DHL Express or FedEx Priority.
+                Free digital mockups are delivered within <strong>24 to 48 hours</strong> with unlimited revisions and no design or setup fees. One sample is available at the 1-20 piece price in <strong>10 days</strong> (credited in full against your bulk order). Bulk production takes <strong>15 to 25 days</strong> after written mockup approval.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Shipping Charges & Customs Duties</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">2. Free Express Shipping &amp; Import Duty Included</h2>
               <p>
-                Shipping is <strong>not free</strong>: international air freight charges apply and are calculated transparently on your B2B invoice based on total package weight and destination zip code. Any applicable local import duties or customs tariffs are the buyer&apos;s responsibility unless explicitly arranged in writing on a custom wholesale contract.
+                <strong>Free express shipping on every order</strong> with no minimum order, duty paid, and no surprise bill on delivery. All published prices are all-inclusive (fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping, and import duty).
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. US, Canadian & International Teams</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">3. 4 to 7 Days Transit to 50+ Countries</h2>
               <p>
-                We supply teams, clubs, and schools across the United States, Canada, Europe, Australia, and worldwide via tracked DHL and FedEx air courier. Tracking numbers are emailed upon factory dispatch.
+                Orders ship worldwide to <strong>50+ countries</strong> via <strong>DHL, FedEx, or UPS</strong> with <strong>4 to 7 days</strong> express transit. Tracking numbers are emailed upon factory dispatch.
               </p>
             </div>
             <div>
-              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. Minimum Order & Expedited Production</h2>
+              <h2 className="text-xl font-black uppercase text-[var(--secondary)] mb-2">4. No Minimum Order &amp; Payment Terms</h2>
               <p>
-                Initial custom team orders require a <strong>15-set minimum</strong> per style. If your tournament or opening game day is approaching sooner than our standard 2-3 week production window, notify our scheduling desk on your quote to check rush line availability (rush fees may apply depending on capacity).
+                <strong>No minimum order:</strong> order one single piece at the 1-20 tier price if that is all you need, and reorders also have no minimum. Payment is <strong>50% deposit and 50% before dispatch</strong> (orders under $500 are paid in full upfront). Quotes are valid for <strong>30 days</strong>.
               </p>
             </div>
           </div>

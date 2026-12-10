@@ -106,7 +106,7 @@ const SitemapPage = memo(({ onNavigateHome, onNavigateCategory, onNavigateProduc
                 <Shirt className="text-[var(--accent)]" size={22} />
                 Primary Sport Uniform Category Hubs (12 Sports)
               </h2>
-              <p className="text-xs text-neutral-600 mt-1">High-competition team uniform categories engineered factory-direct with low 15-set MOQs and 12-hour 3D proofs.</p>
+              <p className="text-xs text-neutral-600 mt-1">High-competition team uniform categories engineered factory-direct with low No minimum orders and 24-48 hour 3D proofs.</p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
               {coreCategories.map((c) => (
@@ -254,7 +254,7 @@ const SitemapPage = memo(({ onNavigateHome, onNavigateCategory, onNavigateProduc
                               {p.name}
                             </span>
                             <span className="text-[10px] text-neutral-500 block mt-0.5">
-                              Starting at ${p.price || '34.99'} • Min 15 Sets
+                              {p.quoteOnly || p.price === 'Quote' ? 'Quote on Request' : `From $${p.price}`} • No Minimum Order
                             </span>
                           </a>
                         );

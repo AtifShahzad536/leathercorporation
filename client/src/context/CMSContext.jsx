@@ -119,22 +119,22 @@ export const CMSProvider = ({ children }) => {
         {
           year: "2020",
           title: "GLOBAL AIR CORRIDORS",
-          subtitle: "EXPRESS AIR TO 35+ COUNTRIES",
-          description: "Launched direct door-to-door express air freight via DHL and FedEx. Delivering custom sublimated uniform sets to US high schools, colleges, and club directors in 3 to 5 business days after production (shipping charges apply).",
+          subtitle: "EXPRESS AIR TO 50+ countries",
+          description: "Launched direct door-to-door express air freight via DHL and FedEx. Delivering custom sublimated uniform sets to US high schools, colleges, and club directors in 4 to 7 days after production (free express shipping, duty included).",
           image: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1000&q=80"
         },
         {
           year: "2024",
           title: "12H 3D MOCKUP LAB",
           subtitle: "PRECISION DIGITAL ARTWORK",
-          description: "Revolutionized team uniform ordering with our 12-hour 3D digital mockup turnaround. Coaches inspect true-scale typography, roster numbering, and Pantone color accuracy before a single stitch is sewn.",
+          description: "Revolutionized team uniform ordering with our 24-48 hour 3D digital mockup turnaround. Coaches inspect true-scale typography, roster numbering, and Pantone color accuracy before a single stitch is sewn.",
           image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=80"
         },
         {
           year: "2026",
           title: "HAMLO PRO FACTORY",
           subtitle: "COMPLETE TEAM DIRECT OUTFITTER",
-          description: "Full 15-discipline sport production spanning Baseball, Basketball, Football, Soccer, Cricket, Tennis, Field Hockey, Wrestling, and Ice Hockey. Over 296 verified performance cuts delivered factory-direct with a 15-set team minimum.",
+          description: "Full 15-discipline sport production spanning Baseball, Basketball, Football, Soccer, Cricket, Tennis, Field Hockey, Wrestling, and Ice Hockey. Over 296 verified performance cuts delivered factory-direct with a No minimum order.",
           image: "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=80"
         }
       ]
