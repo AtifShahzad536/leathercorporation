@@ -1,4 +1,5 @@
-import React, { useState, useEffect, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useMemo, lazy, Suspense } from 'react';
+import { Routes, Route, useLocation, useNavigate } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Hero from './components/home/Hero';
 import Ticker from './components/home/Ticker';
@@ -353,59 +354,50 @@ function resolveCurrentRoute(pathname = '', hash = '') {
 }
 
 function MainApp() {
-  const [initialRoute] = useState(() => {
-    if (typeof window === 'undefined') return { page: 'home', sport: 'BASEBALL' };
-    return resolveCurrentRoute(window.location.pathname, window.location.hash);
-  });
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const [currentPage, setCurrentPage] = useState(initialRoute.page || 'home'); 
-  const [activeSport, setActiveSport] = useState(initialRoute.sport || 'BASEBALL');
+  const route = useMemo(
+    () => resolveCurrentRoute(`${location.pathname}${location.search}`, location.hash),
+    [location.pathname, location.search, location.hash]
+  );
+
+  const currentPage = route.page || 'home';
+  const activeSport = route.sport || 'BASEBALL';
   const [searchQuery, setSearchQuery] = useState('');
-  const [inquiryProductSlug, setInquiryProductSlug] = useState(initialRoute.inquiryProductSlug || '');
-  const [exploreTab, setExploreTab] = useState(initialRoute.exploreTab || 'fabrics');
-  const [aboutTab, setAboutTab] = useState(initialRoute.aboutTab || 'story');
-  const [stylesFilter, setStylesFilter] = useState(initialRoute.stylesFilter || 'ALL');
-  const [policyTab, setPolicyTab] = useState(initialRoute.policyTab || 'privacy');
-  const [activeProductDetail, setActiveProductDetail] = useState(initialRoute.product || null);
+  const [selectedProductOverride, setSelectedProductOverride] = useState(null);
+  const [stylesFilterOverride, setStylesFilterOverride] = useState(null);
+  const [exploreTabOverride, setExploreTabOverride] = useState(null);
+  const [aboutTabOverride, setAboutTabOverride] = useState(null);
+  const [policyTabOverride, setPolicyTabOverride] = useState(null);
+  const [inquiryProductOverride, setInquiryProductOverride] = useState(null);
 
-  // Sync state with URL pathname & hash
-  const parseRoute = () => {
-    const route = resolveCurrentRoute(window.location.pathname, window.location.hash);
-    setCurrentPage(route.page);
-    setActiveSport(route.sport);
-    if (route.product) setActiveProductDetail(route.product);
-    if (route.exploreTab) setExploreTab(route.exploreTab);
-    if (route.aboutTab) setAboutTab(route.aboutTab);
-    if (route.stylesFilter) setStylesFilter(route.stylesFilter);
-    if (route.policyTab) setPolicyTab(route.policyTab);
-    if (route.inquiryProductSlug) setInquiryProductSlug(route.inquiryProductSlug);
-    if (route.title) document.title = route.title;
-  };
+  const activeProductDetail = currentPage === 'product-detail' ? (route.product || selectedProductOverride) : null;
+  const stylesFilter = stylesFilterOverride ?? route.stylesFilter ?? 'ALL';
+  const exploreTab = exploreTabOverride ?? route.exploreTab ?? 'fabrics';
+  const aboutTab = aboutTabOverride ?? route.aboutTab ?? 'story';
+  const policyTab = policyTabOverride ?? route.policyTab ?? 'privacy';
+  const inquiryProductSlug = inquiryProductOverride ?? route.inquiryProductSlug ?? '';
 
   useEffect(() => {
-    parseRoute();
-    window.addEventListener('hashchange', parseRoute);
-    window.addEventListener('popstate', parseRoute);
-    return () => {
-      window.removeEventListener('hashchange', parseRoute);
-      window.removeEventListener('popstate', parseRoute);
-    };
-  }, []);
+    setSelectedProductOverride(null);
+    setStylesFilterOverride(null);
+    setExploreTabOverride(null);
+    setAboutTabOverride(null);
+    setPolicyTabOverride(null);
+    setInquiryProductOverride(null);
+    if (route.title) {
+      document.title = route.title;
+    }
+  }, [location.pathname, location.search, location.hash, route.title]);
 
   const navigateTo = (page, param1 = '', param2 = '') => {
-    setCurrentPage(page);
-
     if (page === 'product-detail') {
       const product = param1;
-      setActiveProductDetail(product);
-      setCurrentPage('product-detail');
+      setSelectedProductOverride(product);
       const catSlug = product.categorySlug || categoryToSportSlug[product.category] || categoryToSportSlug[activeSport] || 'custom-baseball-uniforms';
       const prodSlug = product.slug || 'custom-game-jersey';
-      
-      // Update clean HTML5 History URL + Title
-      const cleanPath = `/${catSlug}/${prodSlug}/`;
-      window.history.pushState({}, '', cleanPath);
-      document.title = ` by HAMLO SPORTS`;
+      navigate(`/${catSlug}/${prodSlug}/`);
     } else if (page === 'sports-hub' || page === 'products') {
       let targetSport = 'BASEBALL';
       if (param1) {
@@ -423,47 +415,32 @@ function MainApp() {
         else if (raw.includes('LACROSSE')) targetSport = 'LACROSSE';
         else targetSport = 'BASEBALL';
       }
-      setActiveSport(targetSport);
-      setCurrentPage('sports-hub');
       const catSlug = categoryToSportSlug[targetSport] || 'custom-baseball-uniforms';
-      
-      // Push clean path like /custom-baseball-uniforms/
-      const cleanPath = `/${catSlug}/`;
-      window.history.pushState({}, '', cleanPath);
-      document.title = `Custom  Uniforms by HAMLO SPORTS`;
+      navigate(`/${catSlug}/`);
     } else if (page === 'styles') {
       const styleParam = param1 || 'ALL';
-      setStylesFilter(styleParam);
-      const url = styleParam && styleParam !== 'ALL' ? `/styles/?style=${encodeURIComponent(styleParam)}` : '/styles/';
-      window.history.pushState({}, '', url);
-      document.title = 'Sportswear Styles & Cuts by HAMLO SPORTS';
+      setStylesFilterOverride(styleParam);
+      navigate(styleParam && styleParam !== 'ALL' ? `/styles/?style=${encodeURIComponent(styleParam)}` : '/styles/');
     } else if (page === 'explore') {
       const tab = mapExploreTab(param1);
       if (tab === 'guide') {
-        window.history.pushState({}, '', '/sizing-chart/');
-        document.title = 'Sports Uniform Sizing Chart by HAMLO SPORTS';
-        setCurrentPage('sizing-chart');
+        navigate('/sizing-chart/');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
         return;
       }
-      setExploreTab(tab);
-      const url = `/explore/?tab=${tab}`;
-      window.history.pushState({}, '', url);
-      document.title = 'Explore Performance Materials by HAMLO SPORTS';
+      setExploreTabOverride(tab);
+      navigate(`/explore/?tab=${tab}`);
     } else if (page === 'compliance') {
-      window.history.pushState({}, '', '/compliance/');
-      document.title = 'Compliance & Ethical Factory Standards by HAMLO SPORTS';
+      navigate('/compliance/');
     } else if (page === 'certification') {
-      window.history.pushState({}, '', '/certification/');
-      document.title = 'Quality Assurance & Standards by HAMLO SPORTS';
+      navigate('/certification/');
     } else if (page === 'about') {
       const tab = mapAboutTab(param1);
-      setAboutTab(tab);
-      const url = `/about/?tab=${tab}`;
-      window.history.pushState({}, '', url);
-      document.title = 'About HAMLO SPORTS Sialkot Manufacturing';
+      setAboutTabOverride(tab);
+      navigate(`/about-us/?tab=${tab}`);
     } else if (page === 'legal-policy') {
       const tab = param1 || 'privacy';
-      setPolicyTab(tab);
+      setPolicyTabOverride(tab);
       const pathMap = {
         privacy: '/privacy-policy/',
         terms: '/terms-conditions/',
@@ -471,52 +448,37 @@ function MainApp() {
         shipping: '/shipping-policy/',
         disclaimer: '/disclaimer/'
       };
-      window.history.pushState({}, '', pathMap[tab] || '/privacy-policy/');
-      document.title = 'Legal & Order Policies by HAMLO SPORTS';
+      navigate(pathMap[tab] || '/privacy-policy/');
     } else if (page === 'sizing-chart') {
-      window.history.pushState({}, '', '/sizing-chart/');
-      document.title = 'Sports Uniform Sizing Chart by HAMLO SPORTS';
+      navigate('/sizing-chart/');
     } else if (page === 'reviews') {
-      window.history.pushState({}, '', '/reviews/');
-      document.title = 'Customer Reviews & Testimonials by HAMLO SPORTS';
+      navigate('/reviews/');
     } else if (page === 'how-to-order') {
-      window.history.pushState({}, '', '/start-custom-orders/');
-      document.title = 'How to Start Custom Orders by HAMLO SPORTS';
+      navigate('/start-custom-orders/');
     } else if (page === 'team-name-generator') {
-      window.history.pushState({}, '', '/team-name-generator/');
-      document.title = 'Free Team Name Generator by HAMLO SPORTS';
+      navigate('/team-name-generator/');
     } else if (page === 'portfolio') {
-      window.history.pushState({}, '', '/portfolio/');
-      document.title = 'Custom Team Uniform Portfolio by HAMLO SPORTS';
+      navigate('/portfolio/');
     } else if (page === 'builder') {
-      window.history.pushState({}, '', '/builder/');
-      document.title = '3D Custom Sports Jersey Builder by HAMLO SPORTS';
+      navigate('/builder/');
     } else if (page === 'cricket') {
-      window.history.pushState({}, '', '/custom-cricket-uniforms/');
-      document.title = 'Custom Cricket Uniforms & T20 Jerseys by HAMLO SPORTS';
+      navigate('/custom-cricket-uniforms/');
     } else if (page === 'tennis') {
-      window.history.pushState({}, '', '/custom-tennis-apparel/');
-      document.title = 'Custom Tennis Apparel & Polos by HAMLO SPORTS';
+      navigate('/custom-tennis-apparel/');
     } else if (page === 'field-hockey') {
-      window.history.pushState({}, '', '/custom-field-hockey-uniforms/');
-      document.title = 'Custom Field Hockey Uniforms & Kilts by HAMLO SPORTS';
+      navigate('/custom-field-hockey-uniforms/');
     } else if (page === 'gloves') {
-      window.history.pushState({}, '', '/custom-sports-gloves/');
-      document.title = 'Custom Sports & Goalkeeper Gloves by HAMLO SPORTS';
+      navigate('/custom-sports-gloves/');
     } else if (page === 'lead-time') {
-      window.history.pushState({}, '', '/how-long-do-custom-uniforms-take/');
-      document.title = 'Custom Uniform Production & Lead Times by HAMLO SPORTS';
+      navigate('/how-long-do-custom-uniforms-take/');
     } else if (page === 'sitemap') {
-      window.history.pushState({}, '', '/sitemap/');
-      document.title = 'Complete HTML Sitemap & Product Directory by HAMLO SPORTS';
+      navigate('/sitemap/');
     } else if (page === 'inquiry' || page === 'checkout') {
       const productSlug = typeof param1 === 'object' ? (param1.slug || param1.name) : param1;
-      setInquiryProductSlug(productSlug || '');
-      window.history.pushState({}, '', productSlug ? `/inquiry/?product=${encodeURIComponent(productSlug)}` : '/inquiry/');
-      document.title = 'Request a 12-Hour 3D Mockup & Quote by HAMLO SPORTS';
+      setInquiryProductOverride(productSlug || '');
+      navigate(productSlug ? `/inquiry/?product=${encodeURIComponent(productSlug)}` : '/inquiry/');
     } else {
-      window.history.pushState({}, '', '/');
-      document.title = 'Custom Team Uniforms by HAMLO SPORTS Sialkot';
+      navigate('/');
     }
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -526,205 +488,211 @@ function MainApp() {
     <div className={`flex flex-col bg-[var(--primary)] ${currentPage === 'builder' ? 'h-screen overflow-hidden' : 'min-h-screen'}`}>
       <Navbar onNavigate={navigateTo} />
 
-      {/* ── SUBPAGES SUSPENSE CONTAINER (LAZY LOADED) ── */}
-      <Suspense fallback={<div className="min-h-[60vh] flex items-center justify-center"><div className="w-8 h-8 border-2 border-[var(--accent)] border-t-transparent rounded-full animate-spin" /></div>}>
-        {/* ── 1. PRODUCT DETAIL PAGE (HAMCO AUDIT REAL-COST COMPARISON & 3 VIEWS) ── */}
-        {currentPage === 'product-detail' && (
-          <ProductDetailLandingTemplate
-            key={activeProductDetail?.slug || 'product-detail'}
-            product={activeProductDetail}
-            productName={activeProductDetail?.name || 'Pro Custom Athletic Game Jersey'}
-            sport={activeProductDetail?.sport || activeProductDetail?.category || activeSport || 'Baseball'}
-            basePrice={activeProductDetail?.price ? (String(activeProductDetail.price).startsWith('$') ? activeProductDetail.price : `$${activeProductDetail.price}`) : '$41.99'}
-            images={activeProductDetail?.images && activeProductDetail.images.length > 0
-              ? activeProductDetail.images.map(img => typeof img === 'string' ? img : img.url)
-              : [activeProductDetail?.image].filter(Boolean)
+      <Suspense fallback={null}>
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <main className="flex-1">
+                <Hero onExplore={() => navigateTo('sports-hub', 'BASEBALL')} />
+                <Ticker />
+                <ProductShowcase
+                  onSeeAll={(sport) => navigateTo('sports-hub', sport || 'BASEBALL')}
+                  onSelectCategory={(sport) => navigateTo('sports-hub', sport)}
+                  onSelectProduct={(p) => navigateTo('product-detail', p)}
+                />
+                <ProSpecsSection onExplore={(category) => navigateTo('sports-hub', category || 'BASEBALL')} />
+                <MyTraining />
+                <GoalkeeperGlovesSection onExplore={() => navigateTo('sports-hub', 'SOCCER')} />
+                <ClothingSection onExplore={(productTitle) => navigateTo('inquiry', productTitle)} />
+                <SizeChartSection onNavigateInquiry={(productTitle) => navigateTo('inquiry', productTitle)} />
+                <TextSlider />
+                <SustainabilitySection />
+                <FootballHistorySlider />
+                <HomePricingQuoteSection onSelectSport={(sport) => navigateTo('sports-hub', sport)} />
+                <BlogSection />
+                <FAQSection />
+              </main>
             }
-            onNavigateInquiry={(prod) => navigateTo('inquiry', prod)}
-            onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
           />
-        )}
+          <Route
+            path="*"
+            element={
+              <>
+                {currentPage === 'product-detail' && (
+                  <ProductDetailLandingTemplate
+                    key={activeProductDetail?.slug || 'product-detail'}
+                    product={activeProductDetail}
+                    productName={activeProductDetail?.name || 'Pro Custom Athletic Game Jersey'}
+                    sport={activeProductDetail?.sport || activeProductDetail?.category || activeSport || 'Baseball'}
+                    basePrice={activeProductDetail?.price ? (String(activeProductDetail.price).startsWith('$') ? activeProductDetail.price : `$${activeProductDetail.price}`) : '$41.99'}
+                    images={activeProductDetail?.images && activeProductDetail.images.length > 0
+                      ? activeProductDetail.images.map(img => typeof img === 'string' ? img : img.url)
+                      : [activeProductDetail?.image].filter(Boolean)
+                    }
+                    onNavigateInquiry={(prod) => navigateTo('inquiry', prod)}
+                    onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
+                  />
+                )}
 
-        {/* ── 2. NEW COMPLETE SPORTS CATEGORY HUB (EXACT HAMCO SCREENSHOT BENCHMARK) ── */}
-        {currentPage === 'sports-hub' && (
-          <SportsCategoryHubPage
-            key={activeSport}
-            activeSport={activeSport}
-            onSelectSport={(sport) => {
-              navigateTo('sports-hub', sport);
-            }}
-            onSelectProduct={(p) => navigateTo('product-detail', p)}
-            onNavigateInquiry={(item) => navigateTo('inquiry', item)}
+                {currentPage === 'sports-hub' && (
+                  <SportsCategoryHubPage
+                    key={activeSport}
+                    activeSport={activeSport}
+                    onSelectSport={(sport) => navigateTo('sports-hub', sport)}
+                    onSelectProduct={(p) => navigateTo('product-detail', p)}
+                    onNavigateInquiry={(item) => navigateTo('inquiry', item)}
+                  />
+                )}
+
+                {currentPage === 'styles' && (
+                  <StylesPage
+                    initialStyle={stylesFilter}
+                    onFilterChange={(f) => setStylesFilterOverride(f)}
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateProducts={(cat) => navigateTo('sports-hub', cat)}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'explore' && (
+                  <ExplorePage
+                    key={exploreTab}
+                    initialTab={exploreTab}
+                    onTabChange={(tab) => {
+                      setExploreTabOverride(tab);
+                      navigate(`/explore/?tab=${tab}`);
+                    }}
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateProducts={() => navigateTo('sports-hub')}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'compliance' && (
+                  <CompliancePage
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'certification' && (
+                  <CertificationPage
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'about' && (
+                  <AboutPage
+                    key={aboutTab}
+                    initialTab={aboutTab}
+                    onTabChange={(tab) => {
+                      setAboutTabOverride(tab);
+                      navigate(`/about-us/?tab=${tab}`);
+                    }}
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateProducts={() => navigateTo('sports-hub')}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'inquiry' && (
+                  <InquiryPage
+                    initialProductSlug={inquiryProductSlug}
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateProducts={() => navigateTo('sports-hub')}
+                  />
+                )}
+
+                {currentPage === 'legal-policy' && (
+                  <LegalPolicyPage
+                    initialTab={policyTab}
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'sizing-chart' && (
+                  <SizingChartPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'reviews' && (
+                  <ReviewsPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'how-to-order' && (
+                  <HowToOrderPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'team-name-generator' && (
+                  <TeamNameGeneratorPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'portfolio' && (
+                  <PortfolioPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                    onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
+                  />
+                )}
+
+                {currentPage === 'builder' && (
+                  <div className="flex-1 min-h-0 flex flex-col overflow-hidden">
+                    <UniformBuilderPage
+                      onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                    />
+                  </div>
+                )}
+
+                {currentPage === 'cricket' && (
+                  <CricketUniformsPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'tennis' && (
+                  <TennisApparelPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'field-hockey' && (
+                  <FieldHockeyPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'gloves' && (
+                  <SportsGlovesPage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'lead-time' && (
+                  <LeadTimeGuidePage
+                    onNavigateInquiry={(p) => navigateTo('inquiry', p)}
+                  />
+                )}
+
+                {currentPage === 'sitemap' && (
+                  <SitemapPage
+                    onNavigateHome={() => navigateTo('home')}
+                    onNavigateCategory={(cat) => navigateTo('sports-hub', cat)}
+                    onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
+                  />
+                )}
+              </>
+            }
           />
-        )}
-
-        {currentPage === 'styles' && (
-          <StylesPage
-            initialStyle={stylesFilter}
-            onFilterChange={(f) => setStylesFilter(f)}
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateProducts={(cat) => navigateTo('sports-hub', cat)}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'explore' && (
-          <ExplorePage
-            key={exploreTab}
-            initialTab={exploreTab}
-            onTabChange={(tab) => {
-              setExploreTab(tab);
-              window.history.pushState({}, '', `/explore/?tab=${tab}`);
-            }}
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateProducts={() => navigateTo('sports-hub')}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'compliance' && (
-          <CompliancePage
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'certification' && (
-          <CertificationPage
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'about' && (
-          <AboutPage
-            key={aboutTab}
-            initialTab={aboutTab}
-            onTabChange={(tab) => {
-              setAboutTab(tab);
-              window.history.pushState({}, '', `/about/?tab=${tab}`);
-            }}
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateProducts={() => navigateTo('sports-hub')}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'inquiry' && (
-          <InquiryPage
-            initialProductSlug={inquiryProductSlug}
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateProducts={() => navigateTo('sports-hub')}
-          />
-        )}
-
-        {currentPage === 'legal-policy' && (
-          <LegalPolicyPage
-            initialTab={policyTab}
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'sizing-chart' && (
-          <SizingChartPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'reviews' && (
-          <ReviewsPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'how-to-order' && (
-          <HowToOrderPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'team-name-generator' && (
-          <TeamNameGeneratorPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'portfolio' && (
-          <PortfolioPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-            onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
-          />
-        )}
-
-        {currentPage === 'builder' && (
-          <div className="flex-1 min-h-0 flex flex-col overflow-hidden">
-            <UniformBuilderPage
-              onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-            />
-          </div>
-        )}
-
-        {currentPage === 'cricket' && (
-          <CricketUniformsPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'tennis' && (
-          <TennisApparelPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'field-hockey' && (
-          <FieldHockeyPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'gloves' && (
-          <SportsGlovesPage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'lead-time' && (
-          <LeadTimeGuidePage
-            onNavigateInquiry={(p) => navigateTo('inquiry', p)}
-          />
-        )}
-
-        {currentPage === 'sitemap' && (
-          <SitemapPage
-            onNavigateHome={() => navigateTo('home')}
-            onNavigateCategory={(cat) => navigateTo('sports-hub', cat)}
-            onNavigateProduct={(prod) => navigateTo('product-detail', prod)}
-          />
-        )}
+        </Routes>
       </Suspense>
-
-      {currentPage === 'home' && (
-        <main className="flex-1">
-          <Hero onExplore={() => navigateTo('sports-hub', 'BASEBALL')} />
-          <Ticker />
-          <ProductShowcase 
-            onSeeAll={(sport) => navigateTo('sports-hub', sport || 'BASEBALL')} 
-            onSelectCategory={(sport) => navigateTo('sports-hub', sport)}
-            onSelectProduct={(p) => navigateTo('product-detail', p)}
-          />
-          <ProSpecsSection onExplore={(category) => navigateTo('sports-hub', category || 'BASEBALL')} />
-          <MyTraining />
-          <GoalkeeperGlovesSection onExplore={() => navigateTo('sports-hub', 'SOCCER')} />
-          <ClothingSection onExplore={(productTitle) => navigateTo('inquiry', productTitle)} />
-          <SizeChartSection onNavigateInquiry={(productTitle) => navigateTo('inquiry', productTitle)} />
-          <TextSlider />
-          <SustainabilitySection />
-          <FootballHistorySlider />
-          <HomePricingQuoteSection onSelectSport={(sport) => navigateTo('sports-hub', sport)} />
-          <BlogSection />
-          <FAQSection />
-        </main>
-      )}
 
       {currentPage !== 'builder' && <Footer onNavigate={navigateTo} />}
       {currentPage !== 'builder' && <CookieConsent />}
