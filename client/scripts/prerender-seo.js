@@ -328,7 +328,7 @@ function generateHtml({
 
   // Inject Rich Semantic Body Content for Search Engine Crawlers & Accessibility (Visible to Search Bots)
   if (semanticBodyHtml) {
-    const semanticWrapped = `<!-- SEO_SEMANTIC_BODY_START -->\n    <div class="prerendered-content" style="max-width: 1200px; margin: 0 auto; padding: 24px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1e293b; line-height: 1.6;">\n${semanticBodyHtml}\n    </div>\n    <!-- SEO_SEMANTIC_BODY_END -->`;
+    const semanticWrapped = `<!-- SEO_SEMANTIC_BODY_START -->\n    <div class="prerendered-content" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">\n${semanticBodyHtml}\n    </div>\n    <!-- SEO_SEMANTIC_BODY_END -->`;
 
     if (html.includes('<!-- SEO_SEMANTIC_BODY_START -->')) {
       html = html.replace(

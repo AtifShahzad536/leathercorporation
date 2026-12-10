@@ -67,11 +67,12 @@
   <!-- Preconnect & Asynchronous Non-Render-Blocking Google Fonts (Saves 750ms Mobile FCP/LCP Delay) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
-    as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
-  </noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+  <style>
+    :root { --primary: #FAF9F6; --secondary: #1E1B6E; --accent: #F26522; }
+    html, body { margin: 0; padding: 0; background-color: #FAF9F6; color: #1E1B6E; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .prerendered-content { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
+  </style>
 
   <!-- Structured Data JSON-LD (Master Connected Entity Graph for Google Rich Results & GEO) -->
   <script type="application/ld+json">
