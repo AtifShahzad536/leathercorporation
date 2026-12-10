@@ -150,20 +150,24 @@ export default function ProductDetailLandingTemplate({
   const sportProducts = useMemo(() => {
     if (dbProducts && dbProducts.length > 0) {
       return dbProducts.map(p => {
-        const catMatch = fullCatalog296.find(c => c.slug === p.slug);
-        const resolvedPrice = catMatch ? catMatch.price : p.price;
-        const isQuote = catMatch ? Boolean(catMatch.quoteOnly) : false;
+        const pSlug = (p.slug || '').toLowerCase().trim();
+        const pName = (p.name || '').toLowerCase().trim();
+        const catMatch = fullCatalog296.find(
+          c => (c.slug || '').toLowerCase().trim() === pSlug || (c.name || '').toLowerCase().trim() === pName
+        );
+        const isQuote = catMatch ? Boolean(catMatch.quoteOnly) : true;
+        const resolvedPrice = catMatch ? catMatch.price : 'Quote';
         return {
           id: p._id || p.id,
-          name: p.name,
-          slug: p.slug,
+          name: catMatch?.name || p.name,
+          slug: catMatch?.slug || p.slug,
           sport: p.sport || normSport,
           category: p.category || normSport,
-          price: isQuote ? 'Quote' : (typeof resolvedPrice === 'number' ? `$${resolvedPrice.toFixed(2)}` : (resolvedPrice || '$11.66')),
+          price: isQuote ? 'Quote' : `$${Number(resolvedPrice).toFixed(2)}`,
           quoteOnly: isQuote,
-          tierPrices: catMatch?.tierPrices || p.tierPrices,
-          volumeTiers: catMatch?.volumeTiers || p.volumeTiers,
-          rawPrice: isQuote ? 0 : (typeof resolvedPrice === 'number' ? resolvedPrice : parseFloat(String(resolvedPrice).replace(/[^0-9.]/g, '')) || 11.66),
+          tierPrices: catMatch?.tierPrices || null,
+          volumeTiers: catMatch?.volumeTiers || [],
+          rawPrice: isQuote ? 0 : Number(resolvedPrice) || 11.66,
           image: p.images?.[0]?.url || p.images?.[0] || p.image,
           images: (p.images && p.images.length > 0) ? p.images.map(img => typeof img === 'string' ? img : img.url) : [p.image]
         };
